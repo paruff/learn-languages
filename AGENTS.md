@@ -11,7 +11,7 @@
 The learning loop is the product. A feature must strengthen one of these mechanisms (or remove friction from it); anything else is polish, and polish waits (intent P1). Requirements are in `spec.md` §2; evidence in `docs/learning-science-references.md`.
 
 - **Retrieval:** prompt → attempt → reveal → self-grade; the answer never shows first (L1, `review.astro`)
-- **Spacing:** FSRS-6 in `src/utils/srs.ts` (L22; it replaced SM-2, L2)
+- **Spacing:** FSRS-6 in `src/utils/srs.ts` (L22)
 - **Interleaving:** the due queue is round-robined across nodes (L3, `src/lib/reviewSession.ts`)
 - **Generation:** opt-in typed recall (L4, L26)
 - **Calibration:** confident grades soon followed by Again/Hard are flagged (L5)
@@ -33,15 +33,18 @@ Pre-validation: no persona-matched learner has been observed yet, and the bigges
 - Work traces to a plan row (issue + milestone) and a `spec.md` ID; add them first if they're missing. Behaviour changes update `spec.md` in the same PR.
 - Detail plans go in `plans/YYYY-MM-DD-<topic>.md`; finished ones move to `plans/archive/`.
 - Questions for the owner are `question` issues (§12.5), never lists in docs.
+- Item-by-item audits of vocabulary content follow the `content-audit` skill (`.claude/skills/content-audit/SKILL.md`).
 
-Use the Superpowers skills in this order (installed by `opencode/sync.sh`, see `opencode/README.md`):
+Use the Superpowers skills in this order. Claude Code gets them from the superpowers plugin; OpenCode loads them through the config that `opencode/sync.sh` installs (`opencode/README.md`):
 
 | Task                 | Skills                                                                                                                              |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | New feature / design | brainstorming → writing-plans → executing-plans → test-driven-development → verification-before-completion → requesting-code-review |
-| Bug fix              | systematic-debugging → writing-plans → test-driven-development → verification-before-completion → requesting-code-review            |
-| Refactor             | writing-plans → test-driven-development → verification-before-completion → requesting-code-review                                   |
-| Documentation        | writing-plans → executing-plans → verification-before-completion                                                                    |
+| Bug fix              | systematic-debugging → test-driven-development → verification-before-completion → requesting-code-review                            |
+| Refactor             | test-driven-development → verification-before-completion → requesting-code-review                                                   |
+| Documentation        | verification-before-completion                                                                                                      |
+
+For a bug fix, refactor or docs change that needs several dependent steps, write a plan first (writing-plans → executing-plans).
 
 Non-negotiable: root cause before a bug fix, a failing test before production code, evidence before "done", review before merge.
 
@@ -85,17 +88,18 @@ Every PR runs all of these, and any failure blocks merge (no `continue-on-error`
 | ------------------- | ----------------------------------------------------------------------------------------------- |
 | Typecheck, lint     | 0 errors, 0 warnings (`npm run typecheck`, `npm run lint`: ESLint + Prettier on `src`, `tests`) |
 | Content             | `npm run validate:content` passes; `npm audit --omit=dev --audit-level=high` is clean           |
+| Item IDs            | `npm run check:item-ids` passes: released item IDs are immutable (spec C12)                     |
 | CEFR coverage       | `npm run check:coverage` holds the committed baseline                                           |
 | Unit coverage       | ≥90% lines, functions and statements, ≥80% branches (`vitest.config.ts`)                        |
-| Build               | `astro build` succeeds                                                                          |
+| Build               | `astro build` succeeds and `npm run check:links` passes                                         |
 | E2E + accessibility | Playwright on five browser projects, axe on every page                                          |
 | Lighthouse          | The budgets in spec Q5 (`lighthouserc.json`)                                                    |
 | Empty diff guard    | A PR changes at least one file                                                                  |
+| Main Guard script   | `bash scripts/main-guard.test.sh` passes (a step in the Lint job)                               |
 
 ## 6. Testing
 
 - **Unit:** Vitest, `src/**/*.test.ts`, mostly `src/lib/`. `schedule()` keeps 100% coverage.
-- **Integration:** `npm run test:integration` (`vitest.integration.config.ts`).
 - **E2E:** Playwright in `tests/e2e/`, run against the built `dist/` (`npm run test:e2e` builds first); axe in `a11y.spec.ts`.
 
 ### 6.2 TDD
@@ -131,7 +135,7 @@ Conventional Commits: `<type>(<scope>): <summary>`, imperative, ≤72 characters
 - **pre-commit:** Prettier and ESLint on staged `src/` and `tests/` files (lint-staged), and `tsc --noEmit`.
 - **pre-push:** `npm run validate:content` and the unit tests. E2E runs in CI.
 - lefthook is the only hook manager: no `.husky/` and no `core.hooksPath`. If hooks stop running, `git config --unset core.hooksPath && npx lefthook install`.
-- The hooks only see staged files. For a whole-repo check run `npm run lint && npm run typecheck` (`lefthook run pre-commit --all-files` still checks nothing unstaged).
+- pre-commit runs only when matching files are staged: lint-staged checks just those files, and `tsc` checks the whole project when a `.ts` or `.tsx` file is staged (an `.astro` file alone doesn't trigger it). pre-push checks the whole repo. To lint and typecheck everything on demand, run `npm run lint && npm run typecheck`; `lefthook run pre-commit --all-files` still lints only staged files.
 - **`.pre-commit-config.yaml`** is the full, deterministic whole-repo gate (`pre-commit run --all-files`: lint, types, content, unit tests, `npm audit`, gitleaks; `--hook-stage manual` adds trivy and semgrep). It calls the same npm scripts as CI and is run before a PR. Set up a machine once with `npm run setup:checks` (brew bottles only, `npm ci`, `colima start`; `npm run check:prereqs` only checks). It is not a git hook: never run `pre-commit install`, because lefthook owns `.git/hooks`.
 - Never use `--no-verify`. The hooks don't check docs outside `src/` and `tests/`: run `npx prettier --write <file>` on them yourself.
 
@@ -209,14 +213,6 @@ A question only the owner can answer is an issue: the `question` label, assigned
 ## 14. Key commands
 
 ```bash
-npm run dev               # Astro dev server (background)
-npm run build             # static build to dist/
-npm run typecheck         # tsc --noEmit
-npm run lint              # ESLint + Prettier check on src/ and tests/
-npm run validate:content  # Zod schemas + content integrity
-npm test                  # unit tests with coverage gate
-npm run test:integration  # integration tests
-npm run test:e2e          # builds, then Playwright (E2E + axe)
 npm run check:coverage    # CEFR concept-coverage gate; report:coverage for details
 npm run install:browsers  # Playwright browsers through a local relay
 bash opencode/sync.sh     # install the opencode config from opencode/
