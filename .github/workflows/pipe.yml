@@ -91,6 +91,8 @@ jobs:
           cache: 'npm'
       - run: npm ci
       - run: npm run lint
+      - name: Main Guard script tests
+        run: bash scripts/main-guard.test.sh
 
   unit-test:
     name: Unit Tests

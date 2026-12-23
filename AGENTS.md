@@ -75,6 +75,10 @@ Static HTML by default. Interactivity is vanilla TypeScript in component `<scrip
 
 Every PR runs all of these, and any failure blocks merge (no `continue-on-error`). On `main` the site then deploys to GitHub Pages, and smoke tests plus Lighthouse run against the live URL (spec D1).
 
+### 5.1 Main Guard
+
+`main-guard.yml` sets a **Main Guard** status on every open PR: red while the latest finished `pipe.yml` run on `main` failed, green otherwise. It updates when a PR changes and when a `main` run finishes. When `main` is red, fix it first: put the `fixes-main` label on the PR that repairs it, and on no other. A newly published `npm audit` advisory can turn `main` red with no code change.
+
 ### 5.2 Thresholds
 
 | Gate                | Passes when                                                                                     |
