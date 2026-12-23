@@ -67,4 +67,15 @@ else
   echo "ok   API error: exits non-zero and posts nothing"
 fi
 
+# The workflow must start on its own for every PR push. GitHub blocks pull_request_target by
+# default in public repos (since 2026-12-02): such runs fail at startup and post no status.
+workflow=$here/../.github/workflows/main-guard.yml
+if grep -qE '^ *pull_request_target:' "$workflow" || ! grep -qE '^ *types: .*requested' "$workflow" ||
+  grep -qE '^ *branches:' "$workflow"; then
+  echo "FAIL workflow: must run when any branch's pipeline starts, without pull_request_target"
+  failures=$((failures + 1))
+else
+  echo "ok   workflow: runs when any branch's pipeline starts"
+fi
+
 [ "$failures" -eq 0 ]
