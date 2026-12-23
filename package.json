@@ -63,5 +63,11 @@
     "{src,tests}/**/*.{ts,tsx,astro}": [
       "eslint --max-warnings 0"
     ]
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
