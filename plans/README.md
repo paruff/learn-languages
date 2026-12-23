@@ -6,7 +6,7 @@
 > Flow: [`intent.md`](../intent.md) (why) → [`spec.md`](../spec.md) (what the product must do) → **this file** (what's next, in what order) → issues and PRs (how).
 > Detail plans for a single piece of work sit next to this file as `plans/YYYY-MM-DD-<topic>.md`. Finished ones move to [`plans/archive/`](archive/).
 
-**Last updated:** 2026-11-13
+**Last updated:** 2026-12-23
 
 ## Decisions waiting on the owner
 
@@ -15,10 +15,49 @@ Each is a GitHub issue labelled `question`, assigned to the owner, in _Needs hum
 ## Where we are
 
 - Engineering is ahead of evidence: the review loop, SRS, interleaving, typed recall, calibration, exercises, multi-language pairing and tester-readiness fixes are shipped and tested (spec §2 and §4, almost all ✅).
-- Content runs A1–C2 across all six languages, but not evenly: of 154 nodes, en-GB, fr-FR and it-IT have all 154 realisations, pt-PT has 124 (missing: 1 at A1, 10 at A2, 17 at B1), and es-ES and de-DE have 142 (missing: 2 at A1, 10 at A2). Row 3.10 tracks those gaps. That happened ahead of the learner gate; it's kept, but no more is added until G1 says the loop works (except owner exceptions below).
+- Content runs A1–C2 across all six languages, but not evenly: of 154 nodes, en-GB, fr-FR and it-IT have all 154 realisations, pt-PT has 124 (missing: 1 at A1, 10 at A2, 17 at B1, 2 at B2), and es-ES and de-DE have 142 (missing: 2 at A1, 10 at A2). Row 3.10 tracks those gaps. That happened ahead of the learner gate; it's kept, but no more is added until G1 says the loop works (except owner exceptions below).
 - **The gating risk is unchanged:** no persona-matched learner has been observed yet (intent SIG1, SIG2). The owner's own attempt to learn Portuguese got lost quickly; the learner-journey audit (#194) is closed and its plan archived, and row 1.1 tests the result.
 - **Evidence review (2026-10-23, [`docs/research/2026-10-23-sla-evidence-review-and-product-audit.md`](../docs/research/2026-10-23-sla-evidence-review-and-product-audit.md)):** the loop applies the strongest learning-science findings well, but only to single words. Of Nation's four strands, Acquira covers language-focused learning and almost none of meaning-focused input, output or fluency. The new rows below come from that review; D.3 was fixed in #242.
-- **What is left on the open goals is human work** (planning audit, [`docs/audits/2026-11-12-planning-audit.md`](../docs/audits/2026-11-12-planning-audit.md)): a device run, learner sessions, the verdict, and named content reviewers (#298, which blocks rows D.1, D.2 and 3.1). Authoring for those three rows is finished. More agent work on G3 or G4 does not shorten the path.
+- **Only human work moves G1** (planning audit, [`docs/audits/2026-11-12-planning-audit.md`](../docs/audits/2026-11-12-planning-audit.md)): a device run, learner sessions and the verdict. Named content reviewers (#298) block rows D.1, D.2 and 3.1, whose authoring is finished. Agents can help from the side: [Agent goals](#agent-goals) AG1–AG3 make the first round safer and the human review shorter.
+
+## Who does what next
+
+G1–G5 say **why** and **when**. This section says **who**, and groups the agent work into goals Claude Code can finish. Exit criteria are in the goal tables below and in each issue.
+
+### Only the owner
+
+In this order. The first three open G3.
+
+| Order | Do                                                             | Issue | What it unblocks                              |
+| ----- | -------------------------------------------------------------- | ----- | --------------------------------------------- |
+| 1     | Run the device checklist                                       | #195  | Inviting learners                             |
+| 2     | Watch 3–5 learners; follow up on day 2 and day 7               | #21   | The verdict, and friction for an agent to fix |
+| 3     | Give the verdict                                               | #266  | G3 (and G4, with two week-2 returns)          |
+| 4     | Name a reviewer per language                                   | #298  | #143, #185, #160                              |
+| 5     | Decide what the level labels promise, before learners see them | #267  | A copy change an agent can make               |
+| 6     | Decide the es-ES audit findings                                | #307  | Content fixes an agent can make               |
+| 7     | Push the v0.2.0 tag after the release PR merges                | #311  | A fixed baseline for item IDs (C12)           |
+
+### Agent goals
+
+Each agent goal is a GitHub label. An issue belongs in one when a single Claude Code session (planned for Opus 5.6 at medium effort) can finish it: **one PR, an exit criterion a command can check, no open owner decision, and a stated point to stop and ask.** An issue that fails this test is split first.
+
+| Agent goal                       | Done when                                                                 | Issues, in order | Can start       |
+| -------------------------------- | ------------------------------------------------------------------------- | ---------------- | --------------- |
+| **AG1 content guards**           | CI fails on a shifted concept, and on a new pt-PT gap                     | #309, #318       | Now             |
+| **AG2 review packets**           | pt-PT A1–A2, de-DE B1–C2 and it-IT each have a short worklist for a human | #315, #316, #317 | Now             |
+| **AG3 release baseline**         | The v0.2.0 release PR is merged and ready to tag                          | #311             | Now, after #315 |
+| **AG4 grammar in the loop**      | A learner is graded on a grammar point and sees a contrastive note        | #126, #144       | When G3 opens   |
+| **AG5 practice modes**           | The fluency round and listening cards work                                | #250, #248       | When G3 opens   |
+| **AG6 right starting level**     | A learner with some Portuguese is offered a start above A1                | #255, #249       | When G3 opens   |
+| **AG7 transfer and calibration** | False-friend notes show in review; Progress splits image calibration      | #147, #146       | When G4 opens   |
+| **AG8 content depth**            | No missing nodes below C1, fr-FR C1 at parity, one graded text            | #310, #256, #251 | When G4 opens   |
+
+Not agent goals: epics (#148, #160), human reviews (#143, #185), owner decisions (#236, #268) and everything under [Deferred](#deferred). #310 needs one session per PR; its issue lists the five.
+
+To start one, give Claude Code this prompt:
+
+> Do issue #N, following AGENTS.md §12.4. It is done when its exit criterion passes; show the output. If you hit its "Stop if" line, an owner decision, or work that needs a second PR, comment on the issue and stop.
 
 ## G1 Prove learners succeed (Phase 1) — **now**
 
@@ -36,11 +75,14 @@ Get real learners through the Portuguese loop, see them return, and find where t
 
 Every pair shows the right word with the right gloss. Bug and compliance work, allowed ahead of the G1 gate. Epic #148; detail plan [`2026-10-18-concept-keyed-vocabulary-and-images.md`](2026-10-18-concept-keyed-vocabulary-and-images.md).
 
-| #   | Work                                                                                                                                              | Spec   | Issue | Exit criterion                                                                                                                                                    |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| D.2 | Re-align de-DE vocabulary to shared concepts. One PR per level                                                                                    | C3, C9 | #143  | Per level: `npm run report:coverage -- de-DE <level>` exits 0 (it fails on missing concepts **and** missing nodes); mapping doc names the human reviewer and date |
-| D.1 | Re-align es-ES B1–C2 with per-item PCIC review (replaces #142)                                                                                    | C3, C9 | #185  | Same exit command for es-ES per level; reviewer and date recorded in `docs/es-cefr-mapping.md` against PCIC                                                       |
-| D.3 | Spot-check test that samples concept, term and gloss triples, so a positional re-key cannot pass the gate again (from #185's acceptance criteria) | C3, C9 | #309  | A unit test that fails on a fixture with a shifted concept and passes on current content                                                                          |
+| #   | Work                                                                                                                                                                     | Spec       | Issue | Exit criterion                                                                                                                                                    |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| D.2 | Re-align de-DE vocabulary to shared concepts. One PR per level                                                                                                           | C3, C9     | #143  | Per level: `npm run report:coverage -- de-DE <level>` exits 0 (it fails on missing concepts **and** missing nodes); mapping doc names the human reviewer and date |
+| D.1 | Re-align es-ES B1–C2 with per-item PCIC review (replaces #142)                                                                                                           | C3, C9     | #185  | Same exit command for es-ES per level; reviewer and date recorded in `docs/es-cefr-mapping.md` against PCIC                                                       |
+| D.3 | Spot-check test that compares each item's gloss with the en-GB term for its concept, so a positional re-key cannot pass the gate again (from #185's acceptance criteria) | C3, C9     | #309  | A unit test that fails on a fixture with a shifted concept and passes on current content with a committed exception list (24 known differences on 2026-12-23)     |
+| D.4 | Item audit of pt-PT A1–A2 (208 items) before the first learner round, by the #306 method                                                                                 | C3, C6, C9 | #315  | `docs/pt-cefr-review-queue.md` states the items read per level; content checks pass                                                                               |
+| D.5 | Item audit of de-DE B1–C2 (698 items), to shorten the review in D.2                                                                                                      | C3, C6, C9 | #316  | `docs/de-cefr-review-queue.md`, same terms                                                                                                                        |
+| D.6 | Item audit of it-IT A1–C2 (937 items), to shorten the review in row 3.1                                                                                                  | C3, C6, C9 | #317  | `docs/it-cefr-review-queue.md`, same terms                                                                                                                        |
 
 Owner decision 2026-10-18, confirmed 2026-10-22: re-authoring es-ES and de-DE B1–C2 is an explicit exception to rule 1. It re-authors existing content and adds no new levels. de-DE goes first. The reviewer for each language is an open owner question (#298); rows D.1 and D.2 cannot exit until it is answered.
 
@@ -50,13 +92,14 @@ Ordered by how directly each serves intent §3 ("comes back").
 
 Owner decision 2026-11-12: FSRS scheduling (#247, spec L22) was built and shipped as an exception to rule 1, on the owner's instruction, while this goal was gated. The other G3 rows stay gated.
 
-| #    | Work                                                                                          | Spec    | Issue      | Exit criterion                                                                                                        |
-| ---- | --------------------------------------------------------------------------------------------- | ------- | ---------- | --------------------------------------------------------------------------------------------------------------------- |
-| 2.4  | Grammar points in the retrieval loop, with contrastive notes by source language               | L8, L15 | #126, #144 | One grammar point graded in a real review session, and one contrastive note shown on a pair with a non-English source |
-| 2.7  | Redesign the level checkpoint from round-one feedback (first cut shipped in #201)             | L20b    | #268       | The owner's answer on #268 on what "I can do this" should feel like, then a redesign PR that links it                 |
-| 2.14 | Listening cards: audio prompt, recall the meaning (reuse `recordedAudioPath` and `pickVoice`) | L25     | #248       | E2E: no text before reveal; the direction is hidden on a pair with no recorded audio or regional voice                |
-| 2.15 | Optional placement check to start above A1                                                    | L27     | #249       | E2E: skippable; passing A1 items offers A2                                                                            |
-| 2.16 | Fluency round on mastered items                                                               | L28     | #250       | E2E: only mastered items; SRS state unchanged                                                                         |
+| #    | Work                                                                                                                                                                               | Spec    | Issue      | Exit criterion                                                                                                        |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------- | --------------------------------------------------------------------------------------------------------------------- |
+| 2.4  | Grammar points in the retrieval loop, with contrastive notes by source language                                                                                                    | L8, L15 | #126, #144 | One grammar point graded in a real review session, and one contrastive note shown on a pair with a non-English source |
+| 2.7  | Redesign the level checkpoint from round-one feedback (first cut shipped in #201)                                                                                                  | L20b    | #268       | The owner's answer on #268 on what "I can do this" should feel like, then a redesign PR that links it                 |
+| 2.14 | Listening cards: audio prompt, recall the meaning (reuse `recordedAudioPath` and `pickVoice`)                                                                                      | L25     | #248       | E2E: no text before reveal; the direction is hidden on a pair with no recorded audio or regional voice                |
+| 2.17 | Vocabulary frequency report per language and level (tooling, no content; model on `scripts/report-concept-coverage.ts`). Row 2.15 needs it, so it moved here from G4 (was row 3.8) | C10     | #255       | `npm run report:frequency` runs for pt-PT and es-ES; findings in both mapping docs                                    |
+| 2.15 | Optional placement check to start above A1                                                                                                                                         | L27     | #249       | E2E: skippable; passing A1 items offers A2                                                                            |
+| 2.16 | Fluency round on mastered items                                                                                                                                                    | L28     | #250       | E2E: only mastered items; SRS state unchanged                                                                         |
 
 Rows 2.14–2.16 come from the 2026-10-23 evidence review (ranked there by evidence × cost).
 
@@ -64,15 +107,14 @@ Rows 2.14–2.16 come from the 2026-10-23 evidence review (ranked there by evide
 
 Owner decision 2026-10-22: Italian (row 3.1) continues now as an exception to rule 1. It is written and verified the same way as the other languages: concept-keyed against the shared en-GB set, checked against its authoritative source (`docs/it-cefr-mapping.md`), and held by the coverage gate. The other G4 rows stay gated.
 
-| #    | Work                                                                                                                                                                  | Spec   | Issue | Exit criterion                                                                                                                                      |
-| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 3.1  | Italian content A1–C2 — **owner exception**                                                                                                                           | C4, C5 | #160  | `docs/it-cefr-mapping.md` has a named reviewer and date for every level                                                                             |
-| 3.2  | False-friend and cognate notes for non-English source pairs                                                                                                           | L14    | #147  | A pt-PT→es-ES pilot node has at least 3 false-friend notes, shown in review (E2E)                                                                   |
-| 3.3  | Calibration split for image vs non-image cards. Needs S6 data                                                                                                         | L5     | #146  | Progress shows both rates                                                                                                                           |
-| 3.4  | Graded reading built from studied words (meaning-focused input)                                                                                                       | L29    | #251  | One A1 pt-PT text, and a unit test that its share of studied words is computed                                                                      |
-| 3.8  | Vocabulary frequency report per language and level (tooling; model on `scripts/report-concept-coverage.ts`)                                                           | C10    | #255  | Report runs for pt-PT and es-ES                                                                                                                     |
-| 3.9  | fr-FR C1: fill the one-item-per-node depth gap                                                                                                                        | C5     | #256  | `npm run report:coverage -- fr-FR C1` exits 0 (today: 125 missing concepts); human reviewer and date in `docs/fr-cefr-mapping.md`                   |
-| 3.10 | Fill the missing nodes below B2: pt-PT 28 (A1 1, A2 10, B1 17), de-DE 12 and es-ES 12 (A1 2, A2 10 each). Add pt-PT to `npm run check:coverage`, which skips it today | C5     | #310  | `npm run report:coverage -- <lang> <level>` reports 0 missing nodes for A1, A2 and B1 in all three languages; reviewer and date in each mapping doc |
+| #    | Work                                                                                                                                                   | Spec   | Issue | Exit criterion                                                                                                                                          |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 3.1  | Italian content A1–C2 — **owner exception**                                                                                                            | C4, C5 | #160  | `docs/it-cefr-mapping.md` has a named reviewer and date for every level                                                                                 |
+| 3.2  | False-friend and cognate notes for non-English source pairs                                                                                            | L14    | #147  | A pt-PT→es-ES pilot node has at least 3 false-friend notes, shown in review (E2E)                                                                       |
+| 3.3  | Calibration split for image vs non-image cards. Needs S6 data                                                                                          | L5     | #146  | Progress shows both rates                                                                                                                               |
+| 3.4  | Graded reading built from studied words (meaning-focused input)                                                                                        | L29    | #251  | One A1 pt-PT text, and a unit test that its share of studied words is computed                                                                          |
+| 3.9  | fr-FR C1: fill the one-item-per-node depth gap                                                                                                         | C5     | #256  | `npm run report:coverage -- fr-FR C1` exits 0 (today: 125 missing concepts); human reviewer and date in `docs/fr-cefr-mapping.md`                       |
+| 3.10 | Fill the missing nodes below C1: pt-PT 30 (A1 1, A2 10, B1 17, B2 2), de-DE 12 and es-ES 12 (A1 2, A2 10 each). The coverage gate for pt-PT is row 5.2 | C5     | #310  | `npm run report:coverage -- <lang> <level>` reports 0 missing nodes for A1, A2, B1 and B2 in all three languages; reviewer and date in each mapping doc |
 
 ## Deferred
 
@@ -90,6 +132,7 @@ Owner decision 2026-11-12 (planning audit, finding 14): these keep their issues 
 | #   | Work                                                                                                                                                                                   | Spec | Issue | Exit criterion                                                                                                          |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | ----- | ----------------------------------------------------------------------------------------------------------------------- |
 | 5.1 | Release v0.2.0 before the first invitation wave: bump `package.json`, move CHANGELOG `[Unreleased]` under the version, tag (AGENTS.md §9). The tag gives spec C12 its release baseline | C12  | #311  | `git describe --tags` prints `v0.2.0` on `main`, and `npm run check:item-ids` reports that it compared against that tag |
+| 5.2 | Hold pt-PT in the concept-coverage gate, which skips it today                                                                                                                          | C5   | #318  | `npm run check:coverage` prints a pt-PT line and passes; a unit test shows a new pt-PT gap fails it                     |
 
 ## Known platform limitations
 
