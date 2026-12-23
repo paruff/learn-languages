@@ -156,9 +156,10 @@ Each card has a **stability** (days until the chance of recall falls to 90%) and
 
 ### 4.5 Delivery (D)
 
-| ID  | Requirement                                                                                                                                                                                                                                                          | Intent | Verified by                                       | Status |
-| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------------------------------------- | ------ |
-| D1  | Production is smoke-tested after every deploy: the `first-run`, `layout`, `report`, `journey` and `a11y` specs, `check-links --live` and Lighthouse CI (same assertions) run against the live GitHub Pages URL; failure flags the run, rollback stays a `git revert` | §7     | `.github/workflows/pipe.yml` (`smoke-production`) | 🟡     |
+| ID  | Requirement                                                                                                                                                                                                                                                          | Intent | Verified by                                                                          | Status |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------------------------------------------------------------------------ | ------ |
+| D1  | Production is smoke-tested after every deploy: the `first-run`, `layout`, `report`, `journey` and `a11y` specs, `check-links --live` and Lighthouse CI (same assertions) run against the live GitHub Pages URL; failure flags the run, rollback stays a `git revert` | §7     | `.github/workflows/pipe.yml` (`smoke-production`)                                    | 🟡     |
+| D2  | Nothing merges while `main` is red: each open PR carries a "Main Guard" status that follows the latest finished pipeline run on `main`, and only a PR labelled `fixes-main` is exempt (AGENTS.md §5.1)                                                               | §7     | `scripts/main-guard.test.sh` (CI `lint`); "Main Guard" is a required check on `main` | 🟡     |
 
 ## 5. Engineering gates
 
