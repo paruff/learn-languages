@@ -9,6 +9,7 @@ vocabulary:
     gender: masculine
     example: 'Li um artigo interessante sobre educação.'
     exampleTranslation: 'I read an interesting article about education.'
+  # REVIEW #315 (C): Example "livro de texto" is a literal rendering of "textbook". Consider: manual / manual escolar.
   - id: pt-PT-A2-STUDY-003-002
     concept: 'book'
     term: 'livro'
@@ -27,6 +28,7 @@ vocabulary:
     gender: masculine
     example: 'Preciso de fazer um resumo do capítulo.'
     exampleTranslation: 'I need to make a summary of the chapter.'
+  # REVIEW #315 (B): "pesquisa" is a search or looking things up; academic research in Portugal is "investigação". Consider: investigação.
   - id: pt-PT-A2-STUDY-003-004
     concept: 'research'
     term: 'pesquisa'

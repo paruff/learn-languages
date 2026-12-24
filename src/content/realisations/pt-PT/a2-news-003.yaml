@@ -27,7 +27,6 @@ vocabulary:
     term: 'importante'
     translation: 'important'
     partOfSpeech: adjective
-    gender: masculine
     example: 'É importante informar-se.'
     exampleTranslation: 'It is important to stay informed.'
   - id: pt-PT-A2-NEWS-003-005

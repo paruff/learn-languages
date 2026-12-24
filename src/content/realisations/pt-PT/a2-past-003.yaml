@@ -30,6 +30,7 @@ vocabulary:
     partOfSpeech: verb
     example: 'Lembro-me daquele dia perfeitamente.'
     exampleTranslation: 'I remember that day perfectly.'
+  # REVIEW #315 (C): Correct; "naquela altura" is the more usual form in Portugal. Consider: naquela altura.
   - id: pt-PT-A2-PAST-003-005
     concept: 'at-that-time'
     term: 'naquela época'
@@ -37,6 +38,7 @@ vocabulary:
     partOfSpeech: adverb
     example: 'Naquela época não havia internet.'
     exampleTranslation: 'At that time there was no internet.'
+  # REVIEW #315 (C): The example uses the reflexive "Recordo-me de", the term is not reflexive; 004 "lembrar-se" has nearly the same meaning. Consider: recordar-se, or "Recordo bem aquela viagem.".
   - id: pt-PT-A2-PAST-003-006
     concept: 'to-recall'
     term: 'recordar'

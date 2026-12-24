@@ -22,6 +22,7 @@ vocabulary:
     partOfSpeech: adverb
     example: 'Hoje não tenho nada planeado.'
     exampleTranslation: 'Today I have nothing planned.'
+  # REVIEW #315 (C): The example "Ainda não vi" means "not yet", so it does not show "still". Consider: an example such as "Ainda moro aqui".
   - id: pt-PT-A2-HABIT-002-004
     concept: 'still'
     term: 'ainda'
@@ -37,6 +38,7 @@ vocabulary:
     gender: feminine
     example: 'Fiz uma atividade ao ar livre.'
     exampleTranslation: 'I did an outdoor activity.'
+  # REVIEW #315 (B): A season of the year is "estação" (it-IT "stagione"); "temporada" is a tourist, sports or theatre season. "temporada de verão" fits only the tourist sense. Consider: estação.
   - id: pt-PT-A2-HABIT-002-006
     concept: 'season'
     term: 'temporada'

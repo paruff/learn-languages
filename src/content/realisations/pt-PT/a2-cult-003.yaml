@@ -20,7 +20,6 @@ vocabulary:
     term: 'importante'
     translation: 'important'
     partOfSpeech: adjective
-    gender: masculine
     example: 'É importante preservar as tradições.'
     exampleTranslation: 'It is important to preserve traditions.'
   - id: pt-PT-A2-CULT-003-004
@@ -42,7 +41,6 @@ vocabulary:
     term: 'interessante'
     translation: 'interesting'
     partOfSpeech: adjective
-    gender: masculine
     example: 'O festival foi muito interessante.'
     exampleTranslation: 'The festival was very interesting.'
 grammar:

@@ -27,6 +27,7 @@ vocabulary:
     exampleTranslation: 'I have a meeting at ten in the morning.'
     imageUrl: 'reuniao.webp'
     imageAlt: 'A group of colleagues discussing around an office meeting table'
+  # REVIEW #315 (B): Example "Sempre chego a tempo": in Portugal "always" follows the verb, and "sempre" before it can mean "after all". Consider: Chego sempre a tempo ao trabalho.
   - id: pt-PT-A2-JOB-002-004
     concept: 'always'
     term: 'sempre'

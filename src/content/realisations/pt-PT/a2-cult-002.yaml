@@ -17,6 +17,7 @@ vocabulary:
     gender: masculine
     example: 'É costume dar presentes no Natal.'
     exampleTranslation: 'It is customary to give gifts at Christmas.'
+  # REVIEW #315 (C): The term is a plural form; A2-PAST-004-006 teaches the same word as "diferente". Consider: diferente.
   - id: pt-PT-A2-CULT-002-003
     concept: 'different'
     term: 'diferentes'
@@ -32,6 +33,7 @@ vocabulary:
     gender: masculine
     example: 'Portugal é um país bonito.'
     exampleTranslation: 'Portugal is a beautiful country.'
+  # REVIEW #315 (B): "povo" is a people or nation. The prompt "people" on its own usually means "pessoas" (it-IT has "persone"). Consider: pessoas, or an en-GB prompt such as "people (nation)".
   - id: pt-PT-A2-CULT-002-005
     concept: 'people'
     term: 'povo'

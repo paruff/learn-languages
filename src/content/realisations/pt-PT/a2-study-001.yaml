@@ -19,6 +19,7 @@ vocabulary:
     gender: masculine
     example: 'O meu curso dura três anos.'
     exampleTranslation: 'My course lasts three years.'
+  # REVIEW #315 (B): "diploma" is the certificate; a university degree is "licenciatura" (it-IT "laurea", es-ES "carrera"). Consider: licenciatura.
   - id: pt-PT-A2-STUDY-001-003
     concept: 'degree'
     term: 'diploma'
@@ -36,6 +37,7 @@ vocabulary:
     partOfSpeech: verb
     example: 'Estudo português todos os dias.'
     exampleTranslation: 'I study Portuguese every day.'
+  # REVIEW #315 (B): Example "na semana seguinte" is "the following week", but the translation says "next week". Consider: na próxima semana / para a semana.
   - id: pt-PT-A2-STUDY-001-005
     concept: 'exam'
     term: 'exame'
@@ -46,6 +48,7 @@ vocabulary:
     exampleTranslation: 'I have an exam next week.'
     imageUrl: 'exame.webp'
     imageAlt: 'A hand writing on a multiple-choice exam answer sheet'
+  # REVIEW #315 (A): "aprovar" is "to approve". A student who passes an exam "passa no exame"; "aprovar no exame" looks like a calque from Spanish. Consider: passar (Espero passar no exame de matemática).
   - id: pt-PT-A2-STUDY-001-006
     concept: 'to-pass'
     term: 'aprovar'
