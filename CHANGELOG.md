@@ -53,6 +53,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 - A new word no longer reaches "mastered" and a 6-day interval in its first session: a pass on a same-session repeat is not a second SM-2 review. A failed recall no longer lowers the ease factor (SM-2).
 - Backups now include the next-session plan, and restoring one no longer rolls back newer card state or drops grade-log entries on the device.
 - The review page ships about a third less data (unused vocabulary fields dropped), and the embedded JSON escapes `<`.
+- After "Again", the translation shown is now the translation of the example sentence above it, not a different sentence about the same word. Cloze cards in the reverse direction now show their cue in the language being learned (L10, L24, #327).
 - Removed dead code: unused SRS helpers, a duplicate studied-lessons store, and stray files.
 - Progress is less likely to vanish on Safari: the app asks the browser for persistent storage after the first graded card, and Progress shows a one-time home-screen/backup hint if it is refused (S8, #241).
 - Accessibility: every page now starts with a "Skip to main content" link (in the learner's source language) that moves focus past the header and nav to the main content (U7).

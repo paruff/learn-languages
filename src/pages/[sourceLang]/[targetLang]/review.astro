@@ -429,6 +429,7 @@ for (const n of await getCollection('cefr-nodes')) {
   import { makeCloze, shouldCloze } from '../../../lib/cloze';
   import { recordGradeForCalibration } from '../../../lib/calibration';
   import { applyGrade } from '../../../lib/grade';
+  import { exampleWithTranslation } from '../../../lib/pairing';
   import { getString, format } from '../../../lib/strings';
 
   interface PairSide {
@@ -614,6 +615,9 @@ for (const n of await getCollection('cefr-nodes')) {
   function backOf(item: PairItem) {
     return direction === 'forward' ? item.target : item.source;
   }
+  function exampleOf(item: PairItem) {
+    return exampleWithTranslation(item, direction, sourceLang, targetLang);
+  }
   function backLang(): string {
     return direction === 'forward' ? targetLang : sourceLang;
   }
@@ -744,13 +748,13 @@ for (const n of await getCollection('cefr-nodes')) {
     // grading; items whose term isn't verbatim in the sentence stay plain.
     clozeTranslationEl.hidden = true;
     if (!picturePrompt) {
-      const answer = backOf(item);
+      const { example, translation } = exampleOf(item);
       const { repetitions } = loadState(sourceLang, targetLang, direction, item.target.id);
-      const cloze = shouldCloze(repetitions) ? makeCloze(answer.example, answer.term) : null;
+      const cloze = shouldCloze(repetitions) ? makeCloze(example, backOf(item).term) : null;
       if (cloze) {
         frontEl.textContent = cloze;
         frontEl.hidden = false;
-        clozeTranslationEl.textContent = answer.exampleTranslation;
+        clozeTranslationEl.textContent = translation;
         clozeTranslationEl.hidden = false;
       }
     }
@@ -928,10 +932,9 @@ for (const n of await getCollection('cefr-nodes')) {
   // L10: before an "Again" card is re-queued, show its example sentence,
   // translation and any grammar note — not just the bare answer again.
   function showCorrection(item: PairItem): void {
-    const back = backOf(item);
-    const front = frontOf(item);
-    correctionExampleEl.textContent = back.example;
-    correctionTranslationEl.textContent = front.example;
+    const { example, translation } = exampleOf(item);
+    correctionExampleEl.textContent = example;
+    correctionTranslationEl.textContent = translation;
     const grammar = grammarByNode[item.nodeId];
     correctionGrammarEl.hidden = !grammar;
     correctionGrammarEl.textContent = grammar ? `${grammar.point}: ${grammar.explanation}` : '';

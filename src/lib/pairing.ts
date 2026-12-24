@@ -1,3 +1,5 @@
+import type { ReviewDirection } from './storage';
+
 export interface VocabularyPairItem {
   id: string;
   concept: string;
@@ -32,6 +34,36 @@ export function glossSide(target: VocabularyPairItem): VocabularyPairItem {
     translation: target.term,
     example: target.exampleTranslation,
     exampleTranslation: target.example,
+  };
+}
+
+type Example = Pick<VocabularyPairItem, 'example' | 'exampleTranslation'>;
+
+/**
+ * The example sentence in the answer's language, with a real translation of it
+ * (spec L10, L24). The two sides of a card are written separately, so their
+ * `example`s are not translations of each other; only an item's own `example`
+ * and `exampleTranslation` are, and the latter is in the gloss language for
+ * every item except the gloss language's own.
+ */
+export function exampleWithTranslation(
+  item: { source: Example; target: Example },
+  direction: ReviewDirection,
+  sourceLang: string,
+  targetLang: string
+): { example: string; translation: string } {
+  const [front, back, frontLang, backLang] =
+    direction === 'forward'
+      ? [item.source, item.target, sourceLang, targetLang]
+      : [item.target, item.source, targetLang, sourceLang];
+
+  if (backLang === GLOSS_LANG) {
+    return { example: front.exampleTranslation, translation: front.example };
+  }
+  const sameSentence = front.exampleTranslation === back.exampleTranslation;
+  return {
+    example: back.example,
+    translation: frontLang !== GLOSS_LANG && sameSentence ? front.example : back.exampleTranslation,
   };
 }
 
