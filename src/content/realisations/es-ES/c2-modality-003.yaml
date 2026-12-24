@@ -18,14 +18,6 @@ vocabulary:
     gender: feminine
     example: 'Puedo seguir conversaciones a velocidad nativa.'
     exampleTranslation: 'I can follow conversations at native speed.'
-  - id: es-ES-C2-MODALITY-003-003
-    concept: 'varied-accent'
-    term: 'acento variado'
-    translation: 'varied accent'
-    partOfSpeech: phrase
-    gender: masculine
-    example: 'Entiendo diferentes acentos sin dificultad.'
-    exampleTranslation: 'I understand different accents without difficulty.'
   - id: es-ES-C2-MODALITY-003-004
     concept: 'live-broadcast'
     term: 'emisión en directo'

@@ -42,10 +42,10 @@ vocabulary:
     example: Fermarsi a riflettere prima di rispondere evita i malintesi.
     exampleTranslation: Pausing for thought before answering avoids misunderstandings.
   - id: it-IT-C1-NUANCED-001-006
-    concept: to-be-ill-favoured
+    concept: 'to-be-frowned-upon'
     term: essere mal visto
-    translation: to be ill-favoured
+    translation: 'to be frowned upon'
     partOfSpeech: phrase
     gender: n/a
     example: A una cena formale una risposta sgarbata è mal vista.
-    exampleTranslation: At a formal dinner, a rude reply is ill-favoured.
+    exampleTranslation: 'At a formal dinner, a rude reply is frowned upon.'

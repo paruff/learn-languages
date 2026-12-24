@@ -9,13 +9,13 @@ vocabulary:
     gender: n/a
     example: "Enough beating about the bush; let's get down to business."
     exampleTranslation: 'Basta de rodear o assunto; vamos deitar mãos ao trabalho.'
-  - id: en-GB-C1-SPOKEN-002-002
-    concept: 'a-wild-and-uncalled-for-addition'
-    term: 'a wild and uncalled-for addition'
+  - id: en-GB-C1-SPOKEN-002-007
+    concept: 'to-fit-perfectly'
+    term: 'to fit perfectly'
     translation: 'cair que nem ginjas'
     partOfSpeech: phrase
     gender: n/a
-    example: 'That comment was a wild and uncalled-for addition to the discussion.'
+    example: 'That comment fitted the discussion perfectly.'
     exampleTranslation: 'Aquele comentário caiu que nem ginjas na discussão.'
   - id: en-GB-C1-SPOKEN-002-003
     concept: 'to-have-the-patience-of-a-saint'

@@ -33,15 +33,6 @@ vocabulary:
     gender: feminine
     example: 'Puedo apreciar las letras de canciones en su complejidad.'
     exampleTranslation: 'I can appreciate song lyrics in their complexity.'
-  # REVIEW #185 (B): Pre-existing item. Term "opiniones en periódicos" means "opinions in newspapers", not "opinion pieces"; its own example says "artículos de opinión", which is item 010.
-  - id: es-ES-C2-LITERARY-001-005
-    concept: 'opinion-pieces-in-newspapers'
-    term: 'opiniones en periódicos'
-    translation: 'opinion pieces in newspapers'
-    partOfSpeech: phrase
-    gender: feminine
-    example: 'Leo artículos de opinión en periódicos sin dificultad.'
-    exampleTranslation: 'I read opinion pieces in newspapers without difficulty.'
   - id: es-ES-C2-LITERARY-001-006
     concept: 'to-appreciate-literature'
     term: 'apreciar la literatura'

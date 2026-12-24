@@ -32,13 +32,6 @@ vocabulary:
     gender: feminine
     example: 'La conclusión lógica es que debemos cambiar de estrategia.'
     exampleTranslation: 'The logical conclusion is that we must change strategy.'
-  - id: es-ES-B2-ARGUE-001-005
-    concept: 'to-develop-an-argument'
-    term: 'desarrollar un argumento'
-    translation: 'to develop an argument'
-    partOfSpeech: phrase
-    example: 'Es importante desarrollar un argumento paso a paso.'
-    exampleTranslation: 'It is important to develop an argument step by step.'
   - id: es-ES-B2-ARGUE-001-006
     concept: 'reasoning'
     term: 'razonamiento'

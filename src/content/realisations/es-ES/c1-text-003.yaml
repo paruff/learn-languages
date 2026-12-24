@@ -9,14 +9,6 @@ vocabulary:
     gender: masculine
     example: 'Leo textos literarios contemporáneos con agrado.'
     exampleTranslation: 'I read contemporary literary texts with pleasure.'
-  - id: es-ES-C1-TEXT-003-002
-    concept: 'cultural-allusion'
-    term: 'alusión cultural'
-    translation: 'cultural allusion'
-    partOfSpeech: phrase
-    gender: feminine
-    example: 'Reconozco alusiones culturales en la literatura.'
-    exampleTranslation: 'I recognise cultural allusions in literature.'
   - id: es-ES-C1-TEXT-003-003
     concept: 'historical-allusion'
     term: 'alusión histórica'

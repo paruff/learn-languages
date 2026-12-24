@@ -85,14 +85,14 @@ vocabulary:
     partOfSpeech: phrase
     example: 'Pararse a pensar antes de responder evita malentendidos.'
     exampleTranslation: 'Pausing for thought before answering avoids misunderstandings.'
-  # REVIEW #185 (A): Shared gloss problem: "to be ill-favoured" means ugly in English; pt-PT has "ficar mal visto" (to be frowned upon). "quedar mal" (to make a bad impression) does not match the gloss shown on the card. Consider: estar mal visto.
-  - id: es-ES-C1-NUANCED-001-012
-    concept: 'to-be-ill-favoured'
-    term: 'quedar mal'
-    translation: 'to be ill-favoured'
+  # REVIEW #307 (B): New term, drafted by an AI model for the corrected concept. Consider: confirm "estar mal visto".
+  - id: es-ES-C1-NUANCED-001-013
+    concept: 'to-be-frowned-upon'
+    term: 'estar mal visto'
+    translation: 'to be frowned upon'
     partOfSpeech: phrase
-    example: 'En una cena formal, una respuesta grosera queda mal.'
-    exampleTranslation: 'At a formal dinner, a rude reply looks bad.'
+    example: 'En una cena formal, una respuesta grosera está mal vista.'
+    exampleTranslation: 'At a formal dinner, a rude reply is frowned upon.'
 grammar:
   - id: es-ES-C1-NUANCED-001-G1
     point: 'Conditional mood for hedged disagreement'

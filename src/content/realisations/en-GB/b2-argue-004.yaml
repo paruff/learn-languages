@@ -17,13 +17,13 @@ vocabulary:
     gender: n/a
     example: 'I will present supporting data for my position.'
     exampleTranslation: 'Vou apresentar dados de suporte para a minha posição.'
-  - id: en-GB-B2-ARGUE-004-003
-    concept: 'to-expose-the-argumentation'
-    term: 'to expose the argumentation'
+  - id: en-GB-B2-ARGUE-004-007
+    concept: 'to-set-out-the-argument'
+    term: 'to set out the argument'
     translation: 'expor a argumentação'
     partOfSpeech: phrase
     gender: n/a
-    example: 'It is important to expose the argumentation clearly.'
+    example: 'It is important to set out the argument clearly.'
     exampleTranslation: 'É importante expor a argumentação de forma clara.'
   - id: en-GB-B2-ARGUE-004-004
     concept: 'to-use-concrete-examples'

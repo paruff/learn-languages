@@ -9,14 +9,14 @@ vocabulary:
     gender: n/a
     example: Dopo i convenevoli, è ora di andare al sodo.
     exampleTranslation: After the pleasantries, it is time to get down to business.
-  - id: it-IT-C1-SPOKEN-002-002
-    concept: a-wild-and-uncalled-for-addition
-    term: aggiunta fuori luogo
-    translation: a wild and uncalled-for addition
+  # REVIEW #307 (B): New term, drafted by an AI model for the corrected concept. Consider: confirm "calzare a pennello".
+  - id: it-IT-C1-SPOKEN-002-007
+    concept: 'to-fit-perfectly'
+    term: 'calzare a pennello'
+    translation: 'to fit perfectly'
     partOfSpeech: phrase
-    gender: feminine
-    example: Quel commento è stato un'aggiunta fuori luogo alla discussione.
-    exampleTranslation: That comment was a wild and uncalled-for addition to the discussion.
+    example: 'Quel commento calzava a pennello nella discussione.'
+    exampleTranslation: 'That comment fitted the discussion perfectly.'
   - id: it-IT-C1-SPOKEN-002-003
     concept: to-have-the-patience-of-a-saint
     term: avere la pazienza di un santo

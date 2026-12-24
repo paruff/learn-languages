@@ -17,14 +17,6 @@ vocabulary:
     gender: masculine
     example: 'Reconozco el significado implícito en textos complejos.'
     exampleTranslation: 'I recognise implicit meaning in complex texts.'
-  - id: es-ES-C1-TEXT-001-003
-    concept: 'extended-texts'
-    term: 'textos extensos'
-    translation: 'extended texts'
-    partOfSpeech: phrase
-    gender: masculine
-    example: 'Leo textos extensos sin perder el hilo.'
-    exampleTranslation: 'I read extended texts without losing the thread.'
   - id: es-ES-C1-TEXT-001-004
     concept: 'layers-of-meaning'
     term: 'capas de significado'

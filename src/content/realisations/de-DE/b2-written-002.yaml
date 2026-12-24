@@ -10,13 +10,13 @@ vocabulary:
     example: 'Ich schreibe einen Aufsatz, der ein Argument entwickelt.'
     exampleTranslation: 'I will write an essay that develops an argument.'
   - id: de-DE-B2-WRITTEN-002-008
-    concept: 'to-elaborate-a-report'
+    concept: 'to-draw-up-a-report'
     term: 'einen Bericht verfassen'
-    translation: 'to elaborate a report'
+    translation: 'to draw up a report'
     partOfSpeech: phrase
     gender: n/a
     example: 'Ich muss einen ausführlichen Bericht verfassen.'
-    exampleTranslation: 'I need to elaborate a detailed report.'
+    exampleTranslation: 'I need to draw up a detailed report.'
   - id: de-DE-B2-WRITTEN-002-009
     concept: 'to-develop-the-thesis'
     term: 'die These entwickeln'
