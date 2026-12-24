@@ -12,6 +12,8 @@ A level counts as reviewed only when its mapping doc records a named human revie
 | --------------------------------- | -------------------- | -------------------------------------------------------------------------- |
 | pt-PT, es-ES, de-DE, fr-FR, it-IT | not yet named (#298) | none recorded centrally; per-language docs say which levels are unverified |
 
+**Item audit of pt-PT A1–A2 (#315, 2026-12-24).** An AI model read all 208 items. Ten certain errors were corrected and 25 items are marked for a human in [`pt-cefr-review-queue.md`](pt-cefr-review-queue.md). This is a worklist, not a review, so the table above is unchanged.
+
 ## Status legend
 
 | Status         | Meaning                                                                                |
