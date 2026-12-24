@@ -28,14 +28,14 @@ G1–G5 say **why** and **when**. This section says **who**, and groups the agen
 
 In this order. The first three open G3.
 
-| Order | Do                                                             | Issue | What it unblocks                              |
-| ----- | -------------------------------------------------------------- | ----- | --------------------------------------------- |
-| 1     | Run the device checklist                                       | #195  | Inviting learners                             |
-| 2     | Watch 3–5 learners; follow up on day 2 and day 7               | #21   | The verdict, and friction for an agent to fix |
-| 3     | Give the verdict                                               | #266  | G3 (and G4, with two week-2 returns)          |
-| 4     | Name a reviewer per language                                   | #298  | #143, #185, #160                              |
-| 6     | Choose the prompt for `lusophone-flavour`                      | #307  | The last shared-prompt fix                    |
-| 7     | Push the v0.2.0 tag after the release PR merges                | #311  | A fixed baseline for item IDs (C12)           |
+| Order | Do                                               | Issue | What it unblocks                              |
+| ----- | ------------------------------------------------ | ----- | --------------------------------------------- |
+| 1     | Run the device checklist                         | #195  | Inviting learners                             |
+| 2     | Watch 3–5 learners; follow up on day 2 and day 7 | #21   | The verdict, and friction for an agent to fix |
+| 3     | Give the verdict                                 | #266  | G3 (and G4, with two week-2 returns)          |
+| 4     | Name a reviewer per language                     | #298  | #143, #185, #160                              |
+| 6     | Choose the prompt for `lusophone-flavour`        | #307  | The last shared-prompt fix                    |
+| 7     | Push the v0.2.0 tag after the release PR merges  | #311  | A fixed baseline for item IDs (C12)           |
 
 ### Agent goals
 
