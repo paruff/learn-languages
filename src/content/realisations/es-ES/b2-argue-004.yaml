@@ -61,14 +61,13 @@ vocabulary:
     partOfSpeech: phrase
     example: 'Voy a presentar datos que respalden mi postura.'
     exampleTranslation: 'I will present data that support my position.'
-  # REVIEW #185 (A): Shared gloss problem, not an es-ES one: "to expose the argumentation" is a false friend in en-GB ("exponer" = to set out). The Spanish term is fine; the gloss and exampleTranslation mislead. Needs an en-GB decision for every language.
   - id: es-ES-B2-ARGUE-004-009
-    concept: 'to-expose-the-argumentation'
+    concept: 'to-set-out-the-argument'
     term: 'exponer la argumentación'
-    translation: 'to expose the argumentation'
+    translation: 'to set out the argument'
     partOfSpeech: phrase
     example: 'Es importante exponer la argumentación con claridad.'
-    exampleTranslation: 'It is important to expose the argumentation clearly.'
+    exampleTranslation: 'It is important to set out the argument clearly.'
   - id: es-ES-B2-ARGUE-004-010
     concept: 'to-use-concrete-examples'
     term: 'usar ejemplos concretos'

@@ -18,13 +18,13 @@ vocabulary:
     example: 'Ich lege belegende Daten für meine Position vor.'
     exampleTranslation: 'I will present supporting data for my position.'
   - id: de-DE-B2-ARGUE-004-009
-    concept: 'to-expose-the-argumentation'
+    concept: 'to-set-out-the-argument'
     term: 'die Argumentation darlegen'
-    translation: 'to expose the argumentation'
+    translation: 'to set out the argument'
     partOfSpeech: phrase
     gender: n/a
     example: 'Es ist wichtig, die Argumentation klar darzulegen.'
-    exampleTranslation: 'It is important to expose the argumentation clearly.'
+    exampleTranslation: 'It is important to set out the argument clearly.'
   - id: de-DE-B2-ARGUE-004-010
     concept: 'to-use-concrete-examples'
     term: 'konkrete Beispiele verwenden'

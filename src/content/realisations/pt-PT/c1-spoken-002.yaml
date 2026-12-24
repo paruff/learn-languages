@@ -10,13 +10,13 @@ vocabulary:
     example: 'Basta de rodear o assunto; vamos deitar mãos ao trabalho.'
     exampleTranslation: "Enough beating about the bush; let's get down to business."
   - id: pt-PT-C1-SPOKEN-002-002
-    concept: 'a-wild-and-uncalled-for-addition'
+    concept: 'to-fit-perfectly'
     term: 'cair que nem ginjas'
-    translation: 'a wild and uncalled-for addition'
+    translation: 'to fit perfectly'
     partOfSpeech: phrase
     gender: n/a
     example: 'Aquele comentário caiu que nem ginjas na discussão.'
-    exampleTranslation: 'That comment was a superfluous addition to the discussion.'
+    exampleTranslation: 'That comment fitted the discussion perfectly.'
   - id: pt-PT-C1-SPOKEN-002-003
     concept: 'to-have-the-patience-of-a-saint'
     term: 'ter paciências de santo'

@@ -1,8 +1,28 @@
 # Item IDs a human has acknowledged as retired, or whose term change is a typo fix (spec C12).
 # One ID per line. Anything else that changes or removes a released ID fails `npm run check:item-ids`.
-# es-ES spelling fixes from the #185 audit (same word, corrected spelling); owner to confirm in review.
+# es-ES spelling fixes from the #185 audit (same word, corrected spelling); confirmed by the owner (#307).
 es-ES-B1-OPINION-002-006
 es-ES-B2-SOCIAL-004-006
 es-ES-C1-ARGUE-002-004
 es-ES-C1-ARGUE-004-006
 es-ES-C1-SPOKEN-004-004
+# Retired: the word was wrong or its en-GB prompt changed; each has a replacement with a new ID (#307).
+de-DE-C1-SPOKEN-002-008
+en-GB-B2-ARGUE-004-003
+en-GB-B2-WRITTEN-002-002
+en-GB-C1-NUANCED-001-006
+en-GB-C1-SPOKEN-002-002
+es-ES-C1-NUANCED-001-012
+es-ES-C1-SPOKEN-002-008
+es-ES-C2-PROFESSIONAL-002-001
+it-IT-C1-SPOKEN-002-002
+# Retired: older es-ES items that duplicated a shared item (#307).
+es-ES-B1-OPINION-002-001
+es-ES-B1-SOCIAL-002-005
+es-ES-B2-ARGUE-001-005
+es-ES-B2-SOCIAL-002-001
+es-ES-B2-WRITTEN-002-002
+es-ES-C1-TEXT-001-003
+es-ES-C1-TEXT-003-002
+es-ES-C2-LITERARY-001-005
+es-ES-C2-MODALITY-003-003

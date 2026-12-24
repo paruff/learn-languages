@@ -10,13 +10,13 @@ vocabulary:
     example: 'I will write an essay that develops an argument.'
     exampleTranslation: 'Vou escrever um ensaio que desenvolva um argumento.'
   - id: it-IT-B2-WRITTEN-002-002
-    concept: 'to-elaborate-a-report'
+    concept: 'to-draw-up-a-report'
     term: 'redigere un rapporto'
-    translation: 'to elaborate a report'
+    translation: 'to draw up a report'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'I need to elaborate a detailed report.'
-    exampleTranslation: 'Preciso de elaborar um relatório detalhado.'
+    example: 'Devo redigere un rapporto dettagliato.'
+    exampleTranslation: 'I need to draw up a detailed report.'
   - id: it-IT-B2-WRITTEN-002-003
     concept: 'to-develop-the-thesis'
     term: 'sviluppare la tesi'

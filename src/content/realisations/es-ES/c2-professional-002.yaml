@@ -1,14 +1,13 @@
 nodeId: C2-PROFESSIONAL-002
 lang: es-ES
 vocabulary:
-  # REVIEW #185 (A): Pre-existing item. "comando del idioma" is wrong: "comando" does not mean mastery. I did not change it because replacing a released word needs a human decision (spec C12). Consider: dominio del idioma.
-  - id: es-ES-C2-PROFESSIONAL-002-001
+  - id: es-ES-C2-PROFESSIONAL-002-013
     concept: 'command-of-the-language'
-    term: 'comando del idioma'
+    term: 'dominio del idioma'
     translation: 'command of the language'
     partOfSpeech: phrase
     gender: masculine
-    example: 'Mi comando del idioma se acerca al nivel nativo.'
+    example: 'Mi dominio del idioma se acerca al nivel nativo.'
     exampleTranslation: 'My command of the language is close to native level.'
   - id: es-ES-C2-PROFESSIONAL-002-002
     concept: 'vocabulary-repertoire'

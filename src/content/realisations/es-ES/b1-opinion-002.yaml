@@ -1,13 +1,6 @@
 nodeId: B1-OPINION-002
 lang: es-ES
 vocabulary:
-  - id: es-ES-B1-OPINION-002-001
-    concept: 'to-agree'
-    term: 'estar de acuerdo'
-    translation: 'to agree'
-    partOfSpeech: phrase
-    example: 'Estoy completamente de acuerdo contigo.'
-    exampleTranslation: 'I completely agree with you.'
   - id: es-ES-B1-OPINION-002-002
     concept: 'to-disagree'
     term: 'discrepar'
