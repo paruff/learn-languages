@@ -13,6 +13,7 @@ vocabulary:
     term: 'Apelido'
     translation: 'Surname'
     partOfSpeech: noun
+    gender: masculine
     example: 'O meu apelido é Silva.'
     exampleTranslation: 'My surname is Silva.'
   - id: pt-PT-A1-FORM-001-003
@@ -20,6 +21,7 @@ vocabulary:
     term: 'Nacionalidade'
     translation: 'Nationality'
     partOfSpeech: noun
+    gender: feminine
     example: 'Nacionalidade: britânica.'
     exampleTranslation: 'Nationality: British.'
   - id: pt-PT-A1-FORM-001-004
@@ -27,6 +29,7 @@ vocabulary:
     term: 'Morada'
     translation: 'Address'
     partOfSpeech: noun
+    gender: feminine
     example: 'Escreva a sua morada na caixa abaixo, por favor.'
     exampleTranslation: 'Please write your address in the box below.'
   - id: pt-PT-A1-FORM-001-005

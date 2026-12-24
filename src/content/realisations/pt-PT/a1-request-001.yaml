@@ -8,6 +8,7 @@ vocabulary:
     partOfSpeech: phrase
     example: 'Pode ajudar-me, por favor?'
     exampleTranslation: 'Can you help me, please?'
+  # REVIEW #315 (C): Same word as A1-WANT-001-001 "Quero...", and it lists two forms of one phrase. Consider: retire one of the two items.
   - id: pt-PT-A1-REQUEST-001-002
     concept: 'i-want'
     term: 'Quero... / Eu quero...'

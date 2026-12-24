@@ -15,6 +15,7 @@ vocabulary:
     partOfSpeech: phrase
     example: 'Não consigo encontrar o telefone.'
     exampleTranslation: "I can't find the phone."
+  # REVIEW #315 (A): The prompt an English speaker sees is "I know", but the answer also contains its opposite, "Não sei..." (I don't know). Typed recall and cloze cannot match it either. Consider: Sei... (with "Não sei..." as its own item).
   - id: pt-PT-A1-CAPAB-001-003
     concept: 'i-know'
     term: 'Sei... / Não sei...'
