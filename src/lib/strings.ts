@@ -33,6 +33,7 @@ export type StringKey =
   | 'lessonsPracticeExercises'
   | 'lessonCountSingular'
   | 'lessonCountPlural'
+  | 'levelTopics'
   | 'reviewTitle'
   | 'reviewIntro'
   | 'reviewModeReveal'
@@ -130,6 +131,7 @@ const EN_GB: Dictionary = {
   lessonsPracticeExercises: 'Practice exercises →',
   lessonCountSingular: 'lesson',
   lessonCountPlural: 'lessons',
+  levelTopics: '{level} topics',
   reviewTitle: 'Review',
   reviewIntro:
     'Cards are due on a schedule based on how well you know them — reveal or type the answer, then grade yourself honestly so the schedule stays accurate.',
@@ -234,6 +236,7 @@ const ES_ES: Dictionary = {
   lessonsPracticeExercises: 'Practicar ejercicios →',
   lessonCountSingular: 'lección',
   lessonCountPlural: 'lecciones',
+  levelTopics: 'Temas {level}',
   reviewTitle: 'Practicar',
   reviewIntro:
     'Las tarjetas vencen según un calendario basado en lo bien que las conoces (repetición espaciada) — revela o escribe la respuesta y luego califícate con honestidad para que el calendario siga siendo preciso.',
@@ -341,6 +344,7 @@ const PT_PT: Dictionary = {
   lessonsPracticeExercises: 'Praticar exercícios →',
   lessonCountSingular: 'lição',
   lessonCountPlural: 'lições',
+  levelTopics: 'Temas {level}',
   reviewTitle: 'Praticar',
   reviewIntro:
     'Os cartões vencem de acordo com um calendário baseado no quão bem os conhece (repetição espaçada) — revele ou escreva a resposta e depois avalie-se com honestidade para que o calendário se mantenha preciso.',
@@ -446,6 +450,7 @@ const DE_DE: Dictionary = {
   lessonsPracticeExercises: 'Übungen machen →',
   lessonCountSingular: 'Lektion',
   lessonCountPlural: 'Lektionen',
+  levelTopics: '{level}-Themen',
   reviewTitle: 'Üben',
   reviewIntro:
     'Karten werden nach einem Zeitplan fällig, der davon abhängt, wie gut Sie sie kennen (verteiltes Wiederholen) — decken Sie die Antwort auf oder tippen Sie sie ein, und bewerten Sie sich dann ehrlich, damit der Zeitplan genau bleibt.',
@@ -552,6 +557,7 @@ const FR_FR: Dictionary = {
   lessonsPracticeExercises: 'Faire les exercices →',
   lessonCountSingular: 'leçon',
   lessonCountPlural: 'leçons',
+  levelTopics: 'Thèmes {level}',
   reviewTitle: "S'exercer",
   reviewIntro:
     'Les cartes arrivent à échéance selon un calendrier basé sur votre niveau de connaissance (répétition espacée) — révélez ou tapez la réponse, puis évaluez-vous honnêtement pour que le calendrier reste exact.',

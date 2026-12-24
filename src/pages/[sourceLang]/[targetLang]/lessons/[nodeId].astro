@@ -8,6 +8,7 @@ import { getAvailablePairs } from '../../../../lib/pairLoader';
 import { splitAtTerm } from '../../../../lib/glossText';
 import { getSkillIcon } from '../../../../lib/skillIcon';
 import { getString, type StringKey } from '../../../../lib/strings';
+import { levelLabel } from '../../../../lib/levelLabel';
 import { orderLessons } from '../../../../lib/path';
 
 const SKILL_KEYS: Record<string, StringKey> = {
@@ -73,7 +74,9 @@ const sourceByConcept = new Map(source.vocabulary.map((v) => [v.concept, v]));
   <article class="lesson" data-lesson-id={nodeId} data-source={sourceLang} data-target={targetLang}>
     <Breadcrumb {sourceLang} {targetLang} title={node.canDo} />
     <p class="lesson__meta">
-      <span class={`badge badge--${node.cefrLevel.toLowerCase()}`}>{node.cefrLevel}</span>
+      <span class={`badge badge--${node.cefrLevel.toLowerCase()}`}
+        >{levelLabel(sourceLang, node.cefrLevel)}</span
+      >
       <span class="lesson__skill">
         <svg
           viewBox={getSkillIcon(node.skill).viewBox}

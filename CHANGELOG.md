@@ -33,6 +33,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ### Changed
 
+- B2, C1 and C2 are now labelled as topics ("B2 topics") in Lessons, exercises and Progress, because about 800 words per language does not support a claim of reaching those levels (J4, #267).
 - Reviews are scheduled with FSRS-6 instead of SM-2 (L22, #247): each word comes back when you would still remember it about nine times in ten. A forgotten word no longer restarts from one day with nothing kept, and a word remembered after a longer gap than planned is credited for it. First intervals are now 1, 1, 2 and 8 days for Again, Hard, Good and Easy; a word can reach "mastered" (21 days) on its third pass instead of its fourth.
 - Existing progress is migrated on the device, with nothing lost: every SM-2 card keeps its due date, interval, ease and repetition count and gains the FSRS fields; the review history is untouched. Stored state and backups are now schema version 2; version-1 backups still restore and are migrated (S11).
 - The session report gives delayed recall per scheduler (`retentionByScheduler`), so SM-2 and FSRS results are not pooled (L33). A delayed review counts under the scheduler that chose its gap.
