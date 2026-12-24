@@ -22,6 +22,7 @@ vocabulary:
     partOfSpeech: verb
     example: 'Comecei a ler mais livros.'
     exampleTranslation: 'I started reading more books.'
+  # REVIEW #315 (B): For giving up a habit, as in the example, "deixar de" is the form I would expect in Portugal. Consider: deixar de.
   - id: pt-PT-A2-HABIT-001-004
     concept: 'to-stop-doing'
     term: 'parar de'

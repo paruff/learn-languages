@@ -45,10 +45,11 @@ vocabulary:
     exampleTranslation: 'The traditional dance is beautiful to watch.'
     imageUrl: 'dancar.webp'
     imageAlt: 'People dancing together in a dance studio'
+  # REVIEW #315 (C): The example "A festa popular" is a public festival, not the "party" of the gloss. Consider: an example about a party.
   - id: pt-PT-A2-CULT-001-006
     concept: 'party'
     term: 'festa'
-    translation: 'party / festival'
+    translation: 'party'
     partOfSpeech: noun
     gender: feminine
     example: 'A festa popular é muito animada.'

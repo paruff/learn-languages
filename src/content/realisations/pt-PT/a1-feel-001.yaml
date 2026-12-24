@@ -22,6 +22,7 @@ vocabulary:
     partOfSpeech: phrase
     example: 'Estou cansado depois do trabalho.'
     exampleTranslation: 'I am tired after work.'
+  # REVIEW #315 (B): Two words in one card: the concept is only "hungry" and the example only uses "fome". Consider: Tenho fome (with "Tenho sede" as its own item).
   - id: pt-PT-A1-FEEL-001-004
     concept: 'i-m-hungry'
     term: 'Tenho fome/sede'

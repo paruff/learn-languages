@@ -51,6 +51,7 @@ vocabulary:
     exampleTranslation: 'Where is the door key?'
     imageUrl: 'chave.webp'
     imageAlt: 'A hand inserting a key into a door lock'
+  # REVIEW #315 (B): For a mobile phone, which the example "O meu telefone está na mesa" suggests, Portugal says "telemóvel". Consider: telemóvel.
   - id: pt-PT-A1-ROUTINE-001-006
     concept: 'phone'
     term: 'telefone'

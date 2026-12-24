@@ -21,6 +21,7 @@ vocabulary:
     exampleTranslation: 'My Portuguese teacher was very good.'
     imageUrl: 'professor.webp'
     imageAlt: 'A teacher gesturing while presenting at a whiteboard'
+  # REVIEW #315 (B): A school subject in Portugal is "disciplina"; "matéria" is the content taught. Consider: disciplina.
   - id: pt-PT-A2-STUDY-002-003
     concept: 'subject'
     term: 'matéria'

@@ -8,6 +8,7 @@ vocabulary:
     partOfSpeech: adverb
     example: 'Ontem fui ao cinema.'
     exampleTranslation: 'Yesterday I went to the cinema.'
+  # REVIEW #315 (B): Used as an adverb it needs "na" or "a" in Portugal; the example "Semana passada viajei" is colloquial Brazilian. Consider: na semana passada.
   - id: pt-PT-A2-PAST-001-002
     concept: 'last-week'
     term: 'semana passada'
@@ -15,6 +16,7 @@ vocabulary:
     partOfSpeech: adverb
     example: 'Semana passada viajei para o Porto.'
     exampleTranslation: 'Last week I travelled to Porto.'
+  # REVIEW #315 (B): Same as 002: the example "Ano passado mudei" needs "no" or "o". Consider: no ano passado.
   - id: pt-PT-A2-PAST-001-003
     concept: 'last-year'
     term: 'ano passado'

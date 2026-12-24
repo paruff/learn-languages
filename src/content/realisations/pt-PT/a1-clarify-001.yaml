@@ -15,6 +15,7 @@ vocabulary:
     partOfSpeech: phrase
     example: 'Como se diz "water" em português?'
     exampleTranslation: 'How do you say "water" in Portuguese?'
+  # REVIEW #315 (B): "Não percebo" is the everyday form I would expect in Portugal; "Não entendo" is correct but more typical of Brazil. Consider: Não percebo.
   - id: pt-PT-A1-CLARIFY-001-003
     concept: 'i-don-t-understand'
     term: 'Não entendo'

@@ -1,6 +1,7 @@
 nodeId: A1-THANK-001
 lang: pt-PT
 vocabulary:
+  # REVIEW #315 (C): The en-GB prompt is only "Thank you", so the card does not say that "Obrigado" is the form a man uses; 002 "Obrigada" does say so. Consider: add the speaker to the en-GB prompt or a note.
   - id: pt-PT-A1-THANK-001-001
     concept: 'thank-you'
     term: 'Obrigado'
