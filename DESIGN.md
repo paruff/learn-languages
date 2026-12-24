@@ -48,7 +48,7 @@ Use a token, never a raw value. If you need a value that has no token, add the t
 
 - Content sits in `.container`: up to 800px wide, with a 16px side gutter.
 - The header is sticky. The footer carries the feedback link (spec U5).
-- Mobile first. Layout must hold at **320, 375 and 1280px** with no horizontal scroll. These are the widths `tests/e2e/layout.spec.ts` checks.
+- Mobile first. Layout must hold at **320, 375 and 1280px** with no horizontal scroll. `tests/e2e/layout.spec.ts` checks the grade buttons at these widths and the lesson cards at 320, 360 and 390px.
 - One breakpoint is in use (`max-width: 480px`). Add a breakpoint only when a layout actually breaks, and note it here.
 
 ## 5. Components

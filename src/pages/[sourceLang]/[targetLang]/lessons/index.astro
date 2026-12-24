@@ -208,6 +208,20 @@ const targetName = languageName(targetLang);
     color: var(--color-text-muted);
     white-space: nowrap;
   }
+  /* Phones: the title takes the first row beside the icon; skill and progress go under it. */
+  @media (max-width: 480px) {
+    .lesson-index__item {
+      --icon-column: calc(20px + var(--spacing-unit) * 2);
+      flex-wrap: wrap;
+      row-gap: var(--spacing-unit);
+    }
+    .lesson-index__can-do {
+      flex-basis: calc(100% - var(--icon-column));
+    }
+    .lesson-index__skill-label {
+      margin-left: var(--icon-column);
+    }
+  }
 </style>
 
 <script>
