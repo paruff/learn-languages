@@ -1,17 +1,16 @@
 name: Main Guard
 
-# Blocks merging while main is red (AGENTS.md §5.1). Re-evaluates when a PR changes and,
-# because an old green result would otherwise linger, whenever a pipeline run on main finishes.
+# Blocks merging while main is red (AGENTS.md §5.1). Re-evaluates when any pipeline run starts
+# (a PR was opened or pushed to) or finishes (main may have changed colour).
 on:
   # Not `pull_request`: Dependabot and fork PRs get a read-only token there and could not post
-  # the status. Safe here because only main's own copy of the script runs, never PR code.
-  pull_request_target:
-    branches: [main]
-    types: [opened, reopened, synchronize, labeled, unlabeled]
+  # the status. Not `pull_request_target`: GitHub blocks it by default in public repos.
+  # workflow_run always uses main's copy of this file and script, never PR code.
+  # No `branches` filter: it would drop the PR runs.
   workflow_run:
     workflows: ['PIPE — CI/CD Pipeline']
-    types: [completed]
-    branches: [main]
+    types: [requested, completed]
+  # Run by hand after changing the `fixes-main` label: a label starts no pipeline run.
   workflow_dispatch:
 
 permissions:
