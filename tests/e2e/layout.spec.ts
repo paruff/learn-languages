@@ -24,3 +24,27 @@ for (const width of [320, 375, 1280]) {
     ).toBeLessThanOrEqual(1);
   });
 }
+
+// #332: lesson progress ran past the card edge on phones.
+for (const width of [320, 360, 390]) {
+  test(`lesson cards stay inside the screen at ${width}px wide`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/learn-languages/en-GB/pt-PT/lessons/');
+    await expect(page.locator('.lesson-index__progress-label').first()).toBeVisible();
+    // Open every level: its lessons are laid out only when shown.
+    await page
+      .locator('.lesson-index__level')
+      .evaluateAll((els) => els.forEach((el) => el.setAttribute('open', '')));
+
+    const spilling = await page.locator('.lesson-index__item').evaluateAll((cards) =>
+      cards.flatMap((card) => {
+        const edge = card.getBoundingClientRect().right;
+        return [...card.children]
+          .filter((el) => el.getBoundingClientRect().right > edge)
+          .map((el) => `${card.textContent?.trim().slice(0, 40)}: ${el.className}`);
+      })
+    );
+    expect(spilling).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
+  });
+}
