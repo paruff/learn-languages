@@ -200,10 +200,11 @@ const targetName = languageName(targetLang);
     align-items: center;
     gap: calc(var(--spacing-unit) * 0.75);
   }
-  .lesson-index__progress-bar {
+  /* :global — the script below creates these two, so Astro's scoping never reaches them. */
+  .lesson-index__progress :global(.lesson-index__progress-bar) {
     width: 48px;
   }
-  .lesson-index__progress-label {
+  .lesson-index__progress :global(.lesson-index__progress-label) {
     font-size: 0.75rem;
     color: var(--color-text-muted);
     white-space: nowrap;
