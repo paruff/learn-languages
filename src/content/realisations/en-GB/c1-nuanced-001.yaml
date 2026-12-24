@@ -41,13 +41,13 @@ vocabulary:
     gender: masculine
     example: 'Pausing for thought before answering avoids misunderstandings.'
     exampleTranslation: 'Um tempo de espera antes de responder evita mal-entendidos.'
-  - id: en-GB-C1-NUANCED-001-006
-    concept: 'to-be-ill-favoured'
-    term: 'to be ill-favoured'
+  - id: en-GB-C1-NUANCED-001-007
+    concept: 'to-be-frowned-upon'
+    term: 'to be frowned upon'
     translation: 'ficar mal visto'
     partOfSpeech: phrase
     gender: n/a
-    example: 'At a formal dinner, a rude reply is ill-favoured.'
+    example: 'At a formal dinner, a rude reply is frowned upon.'
     exampleTranslation: 'Num jantar formal, uma resposta rude fica mal vista.'
 grammar:
   - id: C1-GRAMMAR-022

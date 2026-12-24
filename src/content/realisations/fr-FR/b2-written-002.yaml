@@ -10,13 +10,13 @@ vocabulary:
     example: 'Je vais rédiger un essai qui développe un argument.'
     exampleTranslation: 'I will write an essay that develops an argument.'
   - id: fr-FR-B2-WRITTEN-002-002
-    concept: 'to-elaborate-a-report'
+    concept: 'to-draw-up-a-report'
     term: 'élaborer un rapport'
-    translation: 'to elaborate a report'
+    translation: 'to draw up a report'
     partOfSpeech: phrase
     gender: masculine
     example: 'Je dois élaborer un rapport détaillé.'
-    exampleTranslation: 'I need to elaborate a detailed report.'
+    exampleTranslation: 'I need to draw up a detailed report.'
   - id: fr-FR-B2-WRITTEN-002-003
     concept: 'to-develop-the-thesis'
     term: 'développer la thèse'

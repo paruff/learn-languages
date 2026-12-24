@@ -9,14 +9,14 @@ vocabulary:
     gender: n/a
     example: 'Genug um den heißen Brei geredet; kommen wir zur Sache.'
     exampleTranslation: "Enough beating about the bush; let's get down to business."
-  - id: de-DE-C1-SPOKEN-002-008
-    concept: 'a-wild-and-uncalled-for-addition'
-    term: 'ein wilder, unpassender Zusatz'
-    translation: 'a wild and uncalled-for addition'
+  # REVIEW #307 (B): New term, drafted by an AI model for the corrected concept. Consider: confirm "wie angegossen passen".
+  - id: de-DE-C1-SPOKEN-002-014
+    concept: 'to-fit-perfectly'
+    term: 'wie angegossen passen'
+    translation: 'to fit perfectly'
     partOfSpeech: phrase
-    gender: n/a
-    example: 'Diese Bemerkung war ein wilder, unpassender Zusatz zur Diskussion.'
-    exampleTranslation: 'That comment was a wild and uncalled-for addition to the discussion.'
+    example: 'Diese Bemerkung passte wie angegossen zur Diskussion.'
+    exampleTranslation: 'That comment fitted the discussion perfectly.'
   - id: de-DE-C1-SPOKEN-002-009
     concept: 'to-have-the-patience-of-a-saint'
     term: 'eine Engelsgeduld haben'

@@ -56,15 +56,14 @@ vocabulary:
     partOfSpeech: phrase
     example: 'Basta de rodeos; vayamos al grano.'
     exampleTranslation: "Enough beating about the bush; let's get down to business."
-  # REVIEW #185 (A): Shared gloss problem already recorded in es-cefr-mapping.md: the en-GB gloss mistranslates pt-PT "cair que nem ginjas" (to fit perfectly). The Spanish item translates the wrong gloss. Needs a concept decision first. Consider: venir como anillo al dedo (if the concept becomes "to fit perfectly").
-  - id: es-ES-C1-SPOKEN-002-008
-    concept: 'a-wild-and-uncalled-for-addition'
-    term: 'un añadido descabellado'
-    translation: 'a wild and uncalled-for addition'
+  # REVIEW #307 (B): New term, drafted by an AI model for the corrected concept. Consider: confirm "venir como anillo al dedo".
+  - id: es-ES-C1-SPOKEN-002-014
+    concept: 'to-fit-perfectly'
+    term: 'venir como anillo al dedo'
+    translation: 'to fit perfectly'
     partOfSpeech: phrase
-    gender: masculine
-    example: 'Ese comentario fue un añadido descabellado y fuera de lugar en la discusión.'
-    exampleTranslation: 'That comment was a wild and uncalled-for addition to the discussion.'
+    example: 'Ese comentario vino como anillo al dedo en la discusión.'
+    exampleTranslation: 'That comment fitted the discussion perfectly.'
   # REVIEW #185 (C): "tener paciencia de santo": check the usual form. Consider: tener más paciencia que un santo.
   - id: es-ES-C1-SPOKEN-002-009
     concept: 'to-have-the-patience-of-a-saint'

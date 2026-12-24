@@ -31,15 +31,6 @@ vocabulary:
     gender: feminine
     example: 'Es importante dar tu opinión personal en la conversación.'
     exampleTranslation: 'It is important to give your personal opinion in the conversation.'
-  # REVIEW #185 (B): Pre-existing item. "tema familiar" can be read as "family topic"; it also duplicates the sense of 007 "temas conocidos". The same ambiguity is in the examples of B1-SOCIAL-002-001, B1-TEXT-004-001 and B2-SOCIAL-001-001 ("temas familiares"). Consider: tema conocido / tema cotidiano.
-  - id: es-ES-B1-SOCIAL-002-005
-    concept: 'familiar-topic'
-    term: 'tema familiar'
-    translation: 'familiar topic'
-    partOfSpeech: phrase
-    gender: masculine
-    example: 'Puedo hablar de cualquier tema familiar con confianza.'
-    exampleTranslation: 'I can talk about any familiar topic with confidence.'
   - id: es-ES-B1-SOCIAL-002-006
     concept: 'to-sustain'
     term: 'sostener'

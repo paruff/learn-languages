@@ -28,15 +28,14 @@ G1–G5 say **why** and **when**. This section says **who**, and groups the agen
 
 In this order. The first three open G3.
 
-| Order | Do                                                             | Issue | What it unblocks                              |
-| ----- | -------------------------------------------------------------- | ----- | --------------------------------------------- |
-| 1     | Run the device checklist                                       | #195  | Inviting learners                             |
-| 2     | Watch 3–5 learners; follow up on day 2 and day 7               | #21   | The verdict, and friction for an agent to fix |
-| 3     | Give the verdict                                               | #266  | G3 (and G4, with two week-2 returns)          |
-| 4     | Name a reviewer per language                                   | #298  | #143, #185, #160                              |
-| 5     | Decide what the level labels promise, before learners see them | #267  | A copy change an agent can make               |
-| 6     | Decide the es-ES audit findings                                | #307  | Content fixes an agent can make               |
-| 7     | Push the v0.2.0 tag after the release PR merges                | #311  | A fixed baseline for item IDs (C12)           |
+| Order | Do                                               | Issue | What it unblocks                              |
+| ----- | ------------------------------------------------ | ----- | --------------------------------------------- |
+| 1     | Run the device checklist                         | #195  | Inviting learners                             |
+| 2     | Watch 3–5 learners; follow up on day 2 and day 7 | #21   | The verdict, and friction for an agent to fix |
+| 3     | Give the verdict                                 | #266  | G3 (and G4, with two week-2 returns)          |
+| 4     | Name a reviewer per language                     | #298  | #143, #185, #160                              |
+| 6     | Choose the prompt for `lusophone-flavour`        | #307  | The last shared-prompt fix                    |
+| 7     | Push the v0.2.0 tag after the release PR merges  | #311  | A fixed baseline for item IDs (C12)           |
 
 ### Agent goals
 
@@ -53,7 +52,7 @@ Each agent goal is a GitHub label. An issue belongs in one when a single Claude 
 | **AG7 transfer and calibration** | False-friend notes show in review; Progress splits image calibration      | #147, #146       | When G4 opens   |
 | **AG8 content depth**            | No missing nodes below C1, fr-FR C1 at parity, one graded text            | #310, #256, #251 | When G4 opens   |
 
-Not agent goals: epics (#148, #160), human reviews (#143, #185), owner decisions (#236, #268) and everything under [Deferred](#deferred). #310 needs one session per PR; its issue lists the five.
+Not agent goals: epics (#148, #160), human reviews (#143, #185), owner decisions (#268) and everything under [Deferred](#deferred). #310 needs one session per PR; its issue lists the five.
 
 To start one, give Claude Code this prompt:
 
