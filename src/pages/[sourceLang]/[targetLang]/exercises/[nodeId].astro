@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 import { withBase } from '../../../../lib/urls';
 import { getAvailablePairs } from '../../../../lib/pairLoader';
 import { exercisesForTarget } from '../../../../lib/exerciseLang';
+import { levelLabel } from '../../../../lib/levelLabel';
 
 export async function getStaticPaths() {
   const [pairs, nodes, exercises] = await Promise.all([
@@ -49,7 +50,9 @@ const scorable = exercises.map((e) => ({ type: e.type, questionCount: e.question
   <article class="exercises">
     <Breadcrumb {sourceLang} {targetLang} title={node.canDo} />
     <p class="exercises__meta">
-      <span class={`badge badge--${node.cefrLevel.toLowerCase()}`}>{node.cefrLevel}</span>
+      <span class={`badge badge--${node.cefrLevel.toLowerCase()}`}
+        >{levelLabel(sourceLang, node.cefrLevel)}</span
+      >
     </p>
     <h1 class="exercises__title">{node.canDo}</h1>
     <p id="exercises-progress" class="exercises__progress"></p>

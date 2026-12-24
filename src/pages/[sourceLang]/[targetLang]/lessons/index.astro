@@ -8,6 +8,7 @@ import { getSkillIcon } from '../../../../lib/skillIcon';
 import { orderLessons } from '../../../../lib/path';
 import ContinueCard from '../../../../components/ContinueCard.astro';
 import { getString, type StringKey } from '../../../../lib/strings';
+import { levelLabel } from '../../../../lib/levelLabel';
 
 const SKILL_KEYS: Record<string, StringKey> = {
   listening: 'skillListening',
@@ -60,7 +61,7 @@ const targetName = languageName(targetLang);
 
 <BaseLayout
   title={`${targetName} Lessons — Acquira`}
-  description={`Every ${targetName} lesson available, grouped by CEFR level from A1 to C1.`}
+  description={`Every ${targetName} lesson available, grouped into CEFR levels A1 to B1 and topics from B2 to C2.`}
   sourceLang={sourceLang}
   targetLang={targetLang}
   section="lessons"
@@ -74,7 +75,9 @@ const targetName = languageName(targetLang);
       <details class="lesson-index__level" open={level === 'A1'}>
         <summary>
           <h2>
-            <span class={`badge badge--${level.toLowerCase()}`}>{level}</span>
+            <span class={`badge badge--${level.toLowerCase()}`}>
+              {levelLabel(sourceLang, level)}
+            </span>
             {levelLessons.length}{' '}
             {getString(
               sourceLang,

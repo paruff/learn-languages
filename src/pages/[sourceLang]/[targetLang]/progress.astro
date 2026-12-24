@@ -179,6 +179,7 @@ const targetName = languageName(targetLang);
   } from '../../../lib/progress';
   import { loadBreakDates, countRecentBreaks } from '../../../lib/calibration';
   import { getString, format } from '../../../lib/strings';
+  import { levelLabel } from '../../../lib/levelLabel';
   import { loadGradeLog, computeRetention, rememberedItems } from '../../../lib/gradeLog';
   import { buildSessionReport } from '../../../lib/sessionReport';
   import { localDay } from '../../../lib/localDay';
@@ -215,7 +216,7 @@ const targetName = languageName(targetLang);
           (l) => `
       <div class="progress-level">
         <p class="progress-level__label">
-          <span class="badge badge--${l.cefrLevel.toLowerCase()}">${l.cefrLevel}</span>
+          <span class="badge badge--${l.cefrLevel.toLowerCase()}">${levelLabel(sourceLang, l.cefrLevel)}</span>
           <span>${l.masteredItems}/${l.totalItems} ${masteredLabel}</span>
         </p>
         <div class="progress-bar"><div class="progress-bar__fill" style="width: ${l.percent}%"></div></div>
@@ -228,7 +229,7 @@ const targetName = languageName(targetLang);
   nextEl.textContent = nextRecommended
     ? format(getString(sourceLang, 'progressNextUp'), {
         canDo: nextRecommended.canDo,
-        level: nextRecommended.cefrLevel,
+        level: levelLabel(sourceLang, nextRecommended.cefrLevel),
       })
     : getString(sourceLang, 'progressAllMastered');
 
@@ -276,7 +277,7 @@ const targetName = languageName(targetLang);
     const details = document.createElement('details');
     details.open = level.current;
     const summary = document.createElement('summary');
-    summary.textContent = `${level.cefrLevel}: ${level.canDos.filter((c) => c.remembered).length}/${level.canDos.length} Can-Dos remembered`;
+    summary.textContent = `${levelLabel(sourceLang, level.cefrLevel)}: ${level.canDos.filter((c) => c.remembered).length}/${level.canDos.length} Can-Dos remembered`;
     const list = document.createElement('ul');
     list.className = 'cando';
     for (const c of level.canDos) {
