@@ -5,6 +5,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-24
+
 ### Added
 
 - Progress that can't be saved is no longer silent: the review page shows a "Progress not saved" notice with a link to the backup (S9, #288). Card state is re-read before every grade so two open tabs don't overwrite each other (S10, #289). State and backups carry a schema version, and older code never overwrites newer data (S11).
@@ -88,5 +90,6 @@ First tagged release. Captures everything shipped since the repository was creat
 
 - Updated `http-cache-semantics` (build-time dependency of Astro) to address GHSA-ch52-4w7c-c8xp.
 
-[Unreleased]: https://github.com/paruff/learn-languages/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/paruff/learn-languages/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/paruff/learn-languages/releases/tag/v0.2.0
 [0.1.0]: https://github.com/paruff/learn-languages/releases/tag/v0.1.0
