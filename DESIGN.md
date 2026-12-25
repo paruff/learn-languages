@@ -48,7 +48,7 @@ Use a token, never a raw value. If you need a value that has no token, add the t
 
 - Content sits in `.container`: up to 800px wide, with a 16px side gutter.
 - The header is sticky. The footer carries the feedback link (spec U5).
-- Mobile first. Layout must hold at **320, 375 and 1280px** with no horizontal scroll. These are the widths `tests/e2e/layout.spec.ts` checks.
+- Mobile first. Layout must hold at **320, 375 and 1280px** with no horizontal scroll. `tests/e2e/layout.spec.ts` checks the grade buttons at these widths and the lesson cards at 320, 360 and 390px.
 - One breakpoint is in use (`max-width: 480px`). Add a breakpoint only when a layout actually breaks, and note it here.
 
 ## 5. Components
@@ -64,7 +64,7 @@ Building blocks are BEM classes in `global.css` plus a few Astro components. Reu
 | `LanguagePairSelector`                             | `src/components/LanguagePairSelector.astro` | "I speak → I'm learning", language names, stays on the same kind of page (U6, U1)                             |
 | `<audio-player>`                                   | `src/components/audio-player/`              | Custom element with shadow DOM for recorded audio                                                             |
 | `.btn` + `--primary` / `--secondary` / `--grade-*` | `global.css`                                | One primary button per view. Grade buttons only in review                                                     |
-| `.card`, `.badge--a1…c2`, `.progress-bar`          | `global.css`                                | Grouped content, CEFR level label (text from `levelLabel()`: B2–C2 read "B2 topics", J4), progress            |
+| `.card`, `.badge--a1…c2`, `.progress-bar`          | `global.css`                                | Grouped content, CEFR level label (text from `levelLabel()`: B2–C2 read "B2 topics", J4), outlined progress   |
 | `.sr-only`, `.skip-link`                           | `global.css`                                | Screen-reader text. `BaseLayout` renders `.skip-link` first on every page; it targets `<main id="main">` (U7) |
 
 **Interactive islands** are vanilla TypeScript in `<script>` blocks or custom elements. No UI framework runtime is shipped (AGENTS.md §4.4).

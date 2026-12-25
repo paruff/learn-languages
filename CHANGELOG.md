@@ -9,6 +9,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ### Added
 
+- CI fails when a vocabulary item's gloss is not exactly the en-GB term for its concept, so concepts re-keyed by position can't pass again (C9, #309). The 21 known differences are listed in `src/content/gloss-exceptions.txt`, which may only shrink.
 - Progress that can't be saved is no longer silent: the review page shows a "Progress not saved" notice with a link to the backup (S9, #288). Card state is re-read before every grade so two open tabs don't overwrite each other (S10, #289). State and backups carry a schema version, and older code never overwrites newer data (S11).
 - Grade-log entries record the scheduler, the suggested grade, whether the learner overrode it, and the typed result; retention can be computed per scheduler (L33).
 - `npm run check:item-ids` (in CI) fails when a released item ID is removed or changes its word (C12, #290). Sense-tagged concept slugs now have a ser/estar fixture (C13, #291).
@@ -58,6 +59,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 - Backups now include the next-session plan, and restoring one no longer rolls back newer card state or drops grade-log entries on the device.
 - The review page ships about a third less data (unused vocabulary fields dropped), and the embedded JSON escapes `<`.
 - After "Again", the translation shown is now the translation of the example sentence above it, not a different sentence about the same word. Cloze cards in the reverse direction now show their cue in the language being learned (L10, L24, #327).
+- On phones, lesson progress is no longer cut off on the Lessons page, and the page no longer scrolls sideways at 320px (Q9, #332).
+- Lesson cards on the Lessons page now show their progress bar, not just the count (#335).
+- Progress bars have a thin outline, so an empty bar is visible on Lessons and Progress (#337).
 - Removed dead code: unused SRS helpers, a duplicate studied-lessons store, and stray files.
 - Progress is less likely to vanish on Safari: the app asks the browser for persistent storage after the first graded card, and Progress shows a one-time home-screen/backup hint if it is refused (S8, #241).
 - Accessibility: every page now starts with a "Skip to main content" link (in the learner's source language) that moves focus past the header and nav to the main content (U7).
