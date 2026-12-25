@@ -1,12 +1,26 @@
-# Master plan — Acquira (learn-languages)
+# Roadmap — Acquira (learn-languages)
 
-> **The one place to see the order of work.** Every open piece of work is a row here, in a goal, with its GitHub issue (or a line under [Deferred](#deferred)).
+> **The one place to see the order of work.** Every open piece of work is a row here, in a goal, with its GitHub issue, or a line under [Deferred](#deferred). Small bugs are listed under their goal without a row (rule 3).
 > Goals G1–G5 are GitHub milestones, each with a goal issue (label `plan`). **Status lives only on the Acquira project board** (AGENTS.md §12): this file says what and in what order, the board says where each item is.
 >
-> Flow: [`intent.md`](../intent.md) (why) → [`spec.md`](../spec.md) (what the product must do) → **this file** (what's next, in what order) → issues and PRs (how).
+> Flow: [`intent.md`](../intent.md) (the vision: why) → [`spec.md`](../spec.md) (the PRD: what the product must do) → **this file** (the roadmap: what's next, in what order) → issues and PRs (how).
 > Detail plans for a single piece of work sit next to this file as `plans/YYYY-MM-DD-<topic>.md`. Finished ones move to [`plans/archive/`](archive/).
 
-**Last updated:** 2026-12-23
+**Last updated:** 2026-12-25
+
+## Roadmap at a glance
+
+Goals open on evidence, not on dates. The first learner round has moved to 2027, with no date yet (owner, 2026-12-25), so G3 and G4 cannot open before then.
+
+| When      | Goal                                                                               | Outcome                                                        | Opens when                                                       | Done when                       | Signals          |
+| --------- | ---------------------------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------- | ---------------- |
+| **Now**   | [G2 Correct content](https://github.com/paruff/learn-languages/milestone/2)        | Every pair shows the right word, gloss and image               | Open (owner exception)                                           | All G2 rows are closed          | Supports SIG1    |
+| **Now**   | [G5 Delivery and quality](https://github.com/paruff/learn-languages/milestone/5)   | Every deploy is checked; small bugs get fixed                  | Always open, small changes only                                  | Never: a standing goal          | SIG5             |
+| **2027**  | [G1 Prove learners succeed](https://github.com/paruff/learn-languages/milestone/1) | 3–5 real learners finish session 1, and we know who comes back | Open; waits for learners                                         | The verdict is recorded on #266 | SIG1, SIG2, SIG7 |
+| **Next**  | [G3 Strengthen the loop](https://github.com/paruff/learn-languages/milestone/3)    | Learners who come back get grammar, listening and fluency      | The verdict (row 1.4) is positive                                | All G3 rows are closed          | SIG3, SIG6, SIG8 |
+| **Later** | [G4 Breadth](https://github.com/paruff/learn-languages/milestone/4)                | Fuller levels, first graded texts, cross-language notes        | The verdict is positive and 2 observed learners return in week 2 | All G4 rows are closed          | SIG3, SIG4       |
+
+G1 is still the goal that matters most: it tests the biggest risk (spec RK1). Until learners are available, G2 and G5 use the time to make the first round safer.
 
 ## Decisions waiting on the owner
 
@@ -16,9 +30,9 @@ Each is a GitHub issue labelled `question`, assigned to the owner, in _Needs hum
 
 - Engineering is ahead of evidence: the review loop, SRS, interleaving, typed recall, calibration, exercises, multi-language pairing and tester-readiness fixes are shipped and tested (spec §2 and §4, almost all ✅).
 - Content runs A1–C2 across all six languages, but not evenly: of 154 nodes, en-GB, fr-FR and it-IT have all 154 realisations, pt-PT has 124 (missing: 1 at A1, 10 at A2, 17 at B1, 2 at B2), and es-ES and de-DE have 142 (missing: 2 at A1, 10 at A2). Row 3.10 tracks those gaps. That happened ahead of the learner gate; it's kept, but no more is added until G1 says the loop works (except owner exceptions below).
-- **The gating risk is unchanged:** no persona-matched learner has been observed yet (intent SIG1, SIG2). The owner's own attempt to learn Portuguese got lost quickly; the learner-journey audit (#194) is closed and its plan archived, and row 1.1 tests the result.
-- **Evidence review (2026-10-23, [`docs/research/2026-10-23-sla-evidence-review-and-product-audit.md`](../docs/research/2026-10-23-sla-evidence-review-and-product-audit.md)):** the loop applies the strongest learning-science findings well, but only to single words. Of Nation's four strands, Acquira covers language-focused learning and almost none of meaning-focused input, output or fluency. The new rows below come from that review; D.3 was fixed in #242.
-- **Only human work moves G1** (planning audit, [`docs/audits/2026-11-12-planning-audit.md`](../docs/audits/2026-11-12-planning-audit.md)): a device run, learner sessions and the verdict. Named content reviewers (#298) block rows D.1, D.2 and 3.1, whose authoring is finished. Agents can help from the side: [Agent goals](#agent-goals) AG2 and AG3 make the first round safer and the human review shorter.
+- **The gating risk is unchanged:** no persona-matched learner has been observed yet (intent SIG1, SIG2), and the first round is now in 2027. The owner's own attempt to learn Portuguese got lost quickly; the learner-journey audit (#194) is closed and its plan archived, and row 1.1 tests the result.
+- **Evidence review (2026-10-23, [`docs/research/2026-10-23-sla-evidence-review-and-product-audit.md`](../docs/research/2026-10-23-sla-evidence-review-and-product-audit.md)):** the loop applies the strongest learning-science findings well, but only to single words. Of Nation's four strands, Acquira covers language-focused learning and almost none of meaning-focused input, output or fluency. Rows 2.14–2.17 and 3.4 come from that review.
+- **Only human work moves G1** (planning audit, [`docs/audits/2026-11-12-planning-audit.md`](../docs/audits/2026-11-12-planning-audit.md)): a device run, learner sessions and the verdict. Named content reviewers (#298) block rows D.1, D.2 and 3.1, whose authoring is finished. Agents can help from the side: [Agent goals](#agent-goals) AG2 makes the first round safer and the human review shorter.
 
 ## Who does what next
 
@@ -26,59 +40,59 @@ G1–G5 say **why** and **when**. This section says **who**, and groups the agen
 
 ### Only the owner
 
-In this order. The first three open G3.
+**Now, without learners.** Name a reviewer per language (#298). It unblocks #143, #185 and #160.
+
+**In 2027, when learners are available.** These three open G3.
 
 | Order | Do                                               | Issue | What it unblocks                              |
 | ----- | ------------------------------------------------ | ----- | --------------------------------------------- |
-| 1     | Run the device checklist                         | #195  | Inviting learners                             |
+| 1     | Run the device checklist, just before the round  | #195  | Inviting learners                             |
 | 2     | Watch 3–5 learners; follow up on day 2 and day 7 | #21   | The verdict, and friction for an agent to fix |
 | 3     | Give the verdict                                 | #266  | G3 (and G4, with two week-2 returns)          |
-| 4     | Name a reviewer per language                     | #298  | #143, #185, #160                              |
-| 6     | Choose the prompt for `lusophone-flavour`        | #307  | The last shared-prompt fix                    |
-| 7     | Push the v0.2.0 tag after the release PR merges  | #311  | A fixed baseline for item IDs (C12)           |
 
 ### Agent goals
 
 Each agent goal is a GitHub label. An issue belongs in one when a single Claude Code session (planned for Opus 5.6 at medium effort) can finish it: **one PR, an exit criterion a command can check, no open owner decision, and a stated point to stop and ask.** An issue that fails this test is split first.
 
-| Agent goal                       | Done when                                                                 | Issues, in order | Can start       |
-| -------------------------------- | ------------------------------------------------------------------------- | ---------------- | --------------- |
-| **AG2 review packets**           | pt-PT A1–A2, de-DE B1–C2 and it-IT each have a short worklist for a human | #315, #316, #317 | Now             |
-| **AG3 release baseline**         | The v0.2.0 release PR is merged and ready to tag                          | #311             | Now, after #315 |
-| **AG4 grammar in the loop**      | A learner is graded on a grammar point and sees a contrastive note        | #126, #144       | When G3 opens   |
-| **AG5 practice modes**           | The fluency round and listening cards work                                | #250, #248       | When G3 opens   |
-| **AG6 right starting level**     | A learner with some Portuguese is offered a start above A1                | #255, #249       | When G3 opens   |
-| **AG7 transfer and calibration** | False-friend notes show in review; Progress splits image calibration      | #147, #146       | When G4 opens   |
-| **AG8 content depth**            | No missing nodes below C1, fr-FR C1 at parity, one graded text            | #310, #256, #251 | When G4 opens   |
+| Agent goal                       | Done when                                                            | Issues, in order | Can start     |
+| -------------------------------- | -------------------------------------------------------------------- | ---------------- | ------------- |
+| **AG2 review packets**           | de-DE B1–C2 and it-IT A1–C2 each have a short worklist for a human   | #330, #316, #317 | Now           |
+| **AG4 grammar in the loop**      | A learner is graded on a grammar point and sees a contrastive note   | #126, #144       | When G3 opens |
+| **AG5 practice modes**           | The fluency round and listening cards work                           | #250, #248       | When G3 opens |
+| **AG6 right starting level**     | A learner with some Portuguese is offered a start above A1           | #255, #249       | When G3 opens |
+| **AG7 transfer and calibration** | False-friend notes show in review; Progress splits image calibration | #147, #146       | When G4 opens |
+| **AG8 content depth**            | No missing nodes below C1, fr-FR C1 at parity, one graded text       | #310, #256, #251 | When G4 opens |
 
-Not agent goals: epics (#148, #160), human reviews (#143, #185), owner decisions (#268) and everything under [Deferred](#deferred). #310 needs one session per PR; its issue lists the five.
+Not agent goals: epics (#148, #160), human reviews (#143, #185), owner decisions (#268) and everything under [Deferred](#deferred). #345 fits one session but belongs to no agent goal. #310 needs one session per PR; its issue lists the five.
 
 To start one, give Claude Code this prompt:
 
 > Do issue #N, following AGENTS.md §12.4. It is done when its exit criterion passes; show the output. If you hit its "Stop if" line, an owner decision, or work that needs a second PR, comment on the issue and stop.
 
-## G1 Prove learners succeed (Phase 1) — **now**
+## G1 Prove learners succeed (Phase 1) — **open; learners in 2027**
 
 Get real learners through the Portuguese loop, see them return, and find where they get lost. Gates G3 and G4. Intent §3, SIG1, SIG2, SIG7.
 
-| #    | Work                                                                                                                                                                                                                                                                                                                                                | Spec       | Issue           | Exit criterion                                                                                                                           |
-| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| T1.2 | Run the device checklist (`docs/tester-readiness.md`) before each invitation wave (a wave is one batch of learners invited on the same day). It includes the spec S8 iOS Safari storage check and the regional-voice check (`pickVoice` and fallback in `src/lib/pronounce.ts` already ship). Must be logged before the day-7 follow-ups in row 1.2 | Q9, S8, Q3 | #195            | A dated run in the checklist's log that covers iOS Safari storage (S8) and names the pt-PT voice picked on iOS Safari and Android Chrome |
-| 1.1  | Run 3–5 persona-matched learner sessions on en-GB→pt-PT, starting at the home page (not `/review/`) so the path measured by Q9 and SIG7 is the one tested. Recruitment, observer script and consent: `docs/phase-1-learner-session-protocol.md`                                                                                                     | Q6, SIG1   | #21             | The protocol's observation table, with anonymised IDs (L1, L2…), posted on #21                                                           |
-| 1.2  | Follow up each learner on day 2 and on day 7 (a window of ±1 day). The learner sends the Progress → "Share how it went" report by email, and the observer pastes it, anonymised, into the table                                                                                                                                                     | SIG2, M1   | #21             | The "Returned day 2?", "Returned day 7?" and "Report received?" columns are filled for every learner                                     |
-| 1.3  | Fix session-1 friction found in 1.1, worst first (severity: stopped the learner = 1, slowed them = 2, only mentioned = 3)                                                                                                                                                                                                                           | Q6         | new per finding | A new unaided run by a learner who did not take part in 1.1 gets past it                                                                 |
-| 1.4  | Record the outcome with the decision rule in the protocol: positive → start G3; negative → rescope; unclear → a larger round                                                                                                                                                                                                                        | —          | #266            | The owner's answer on #266, with its effect written in this file                                                                         |
+| #    | Work                                                                                                                                                                                                                                                                                                                                                | Spec                     | Issue           | Exit criterion                                                                                                                           |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| T1.2 | Run the device checklist (`docs/tester-readiness.md`) before each invitation wave (a wave is one batch of learners invited on the same day). It includes the spec S8 iOS Safari storage check and the regional-voice check (`pickVoice` and fallback in `src/lib/pronounce.ts` already ship). Must be logged before the day-7 follow-ups in row 1.2 | Q9, S8, Q3               | #195            | A dated run in the checklist's log that covers iOS Safari storage (S8) and names the pt-PT voice picked on iOS Safari and Android Chrome |
+| 1.1  | Run 3–5 persona-matched learner sessions on en-GB→pt-PT, starting at the home page (not `/review/`) so the path measured by Q9 and SIG7 is the one tested. Recruitment, observer script and consent: `docs/phase-1-learner-session-protocol.md`                                                                                                     | Q6, SIG1                 | #21             | The protocol's observation table, with anonymised IDs (L1, L2…), posted on #21                                                           |
+| 1.2  | Follow up each learner on day 2 and on day 7 (a window of ±1 day). The learner sends the Progress → "Share how it went" report by email, and the observer pastes it, anonymised, into the table                                                                                                                                                     | SIG2, SIG3, S6a, S6b, M1 | #21             | The "Returned day 2?", "Returned day 7?" and "Report received?" columns are filled for every learner                                     |
+| 1.3  | Fix session-1 friction found in 1.1, worst first (severity: stopped the learner = 1, slowed them = 2, only mentioned = 3)                                                                                                                                                                                                                           | Q6                       | new per finding | A new unaided run by a learner who did not take part in 1.1 gets past it                                                                 |
+| 1.4  | Record the outcome with the decision rule in the protocol: positive → start G3; negative → rescope; unclear → a larger round                                                                                                                                                                                                                        | —                        | #266            | The owner's answer on #266, with its effect written in this file                                                                         |
 
 ## G2 Correct content (concept-keyed) — **now, owner exception**
 
 Every pair shows the right word with the right gloss. Bug and compliance work, allowed ahead of the G1 gate. Epic #148; detail plan [`2026-10-18-concept-keyed-vocabulary-and-images.md`](2026-10-18-concept-keyed-vocabulary-and-images.md).
 
-| #   | Work                                                                    | Spec       | Issue | Exit criterion                                                                                                                                                    |
-| --- | ----------------------------------------------------------------------- | ---------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| D.2 | Re-align de-DE vocabulary to shared concepts. One PR per level          | C3, C9     | #143  | Per level: `npm run report:coverage -- de-DE <level>` exits 0 (it fails on missing concepts **and** missing nodes); mapping doc names the human reviewer and date |
-| D.1 | Re-align es-ES B1–C2 with per-item PCIC review (replaces #142)          | C3, C9     | #185  | Same exit command for es-ES per level; reviewer and date recorded in `docs/es-cefr-mapping.md` against PCIC                                                       |
-| D.5 | Item audit of de-DE B1–C2 (698 items), to shorten the review in D.2     | C3, C6, C9 | #316  | `docs/de-cefr-review-queue.md`, same terms                                                                                                                        |
-| D.6 | Item audit of it-IT A1–C2 (937 items), to shorten the review in row 3.1 | C3, C6, C9 | #317  | `docs/it-cefr-review-queue.md`, same terms                                                                                                                        |
+| #   | Work                                                                                                                              | Spec         | Issue | Exit criterion                                                                                                                                                    |
+| --- | --------------------------------------------------------------------------------------------------------------------------------- | ------------ | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| D.2 | Re-align de-DE vocabulary to shared concepts. One PR per level                                                                    | C3, C9       | #143  | Per level: `npm run report:coverage -- de-DE <level>` exits 0 (it fails on missing concepts **and** missing nodes); mapping doc names the human reviewer and date |
+| D.1 | Re-align es-ES B1–C2 with per-item PCIC review (replaces #142)                                                                    | C3, C9       | #185  | Same exit command for es-ES per level; reviewer and date recorded in `docs/es-cefr-mapping.md` against PCIC                                                       |
+| D.7 | Write Italian examples for the 330 it-IT B1–B2 items whose example is in English. Before D.6, which would otherwise flag them all | C3, L10, L24 | #330  | A check that fails on a non-English `example` identical to the en-GB one passes, with `npm run validate:content`                                                  |
+| D.5 | Item audit of de-DE B1–C2 (698 items), to shorten the review in D.2                                                               | C3, C6, C9   | #316  | `docs/de-cefr-review-queue.md` states the item count read per level; the content gates and unit tests pass                                                        |
+| D.6 | Item audit of it-IT A1–C2 (937 items), to shorten the review in row 3.1                                                           | C3, C6, C9   | #317  | `docs/it-cefr-review-queue.md` states the item count read per level; the content gates and unit tests pass                                                        |
+| D.8 | Move the last 25 legacy images to the concept index (82 items still set their own `imageUrl`)                                     | C7a          | #345  | `git grep "imageUrl:" src/content/realisations` prints nothing; `validate:content`, unit tests and `credits.spec.ts` pass                                         |
 
 Owner decision 2026-10-18, confirmed 2026-10-22: re-authoring es-ES and de-DE B1–C2 is an explicit exception to rule 1. It re-authors existing content and adds no new levels. de-DE goes first. The reviewer for each language is an open owner question (#298); rows D.1 and D.2 cannot exit until it is answered.
 
@@ -126,9 +140,9 @@ Owner decision 2026-11-12 (planning audit, finding 14): these keep their issues 
 
 ## G5 Delivery and quality — **any time, small**
 
-| #   | Work                                                                                                                                                                                   | Spec | Issue | Exit criterion                                                                                                          |
-| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | ----- | ----------------------------------------------------------------------------------------------------------------------- |
-| 5.1 | Release v0.2.0 before the first invitation wave: bump `package.json`, move CHANGELOG `[Unreleased]` under the version, tag (AGENTS.md §9). The tag gives spec C12 its release baseline | C12  | #311  | `git describe --tags` prints `v0.2.0` on `main`, and `npm run check:item-ids` reports that it compared against that tag |
+No rows are open: v0.2.0 is tagged (#311), which gives spec C12 its baseline.
+
+Small bugs without a row (rule 3): #339 (unstyled Can-Do checklist, J3) and #340 (Playwright Firefox on the owner's Mac).
 
 ## Known platform limitations
 
@@ -151,13 +165,13 @@ What a static, serverless, zero-surveillance site (intent P3, P5) can't do, what
 
 1. Nothing in **G3** starts before row 1.4 is recorded as positive. Nothing in **G4** starts before row 1.4 is recorded as positive **and** at least 2 of the observed learners show a week-2 return in their report (S6a: a graded card 7 to 13 days after their first). Exceptions are owner decisions, written in the goal they apply to. On the board, a gated goal's issue is _Blocked_ and its items stay in _Backlog_.
 2. Feature work follows intent → spec → plan: (a) add or change the requirement ID in `spec.md`; (b) add its row here with an issue and a milestone; (c) brainstorming → writing-plans → TDD → verification → review (AGENTS.md §2); (d) flip the spec status when its check passes.
-3. Bug fixes and small polish don't need a row. They still need a spec row if they change behaviour.
+3. Bug fixes and small polish don't need a row, only a mention under their goal. They still need a spec row if they change behaviour.
 4. When a row is done, delete it from here, close its issue, and move its detail plan to `plans/archive/`. History lives in git, CHANGELOG and the issues.
 5. A question for the owner is a `question` issue (AGENTS.md §12.5), nowhere else. Its answer's effect is written here or in `spec.md` with a link to the issue.
 6. Rows never carry status (no ✅, no "done"). Status is on the board.
 
 ## Archive
 
-[`plans/archive/`](archive/) holds finished detail plans and designs (A1–C1 Portuguese, French A1–B1, the 2026-10-22 UX audit and learner-journey audit, `2026-10-24-lean-agents-md.md`, and the FSRS scheduler plan). Their checkboxes were never ticked; the work is done and merged, so read them as history, not as to-do lists.
+[`plans/archive/`](archive/) holds finished detail plans and designs (A1–C1 Portuguese, French A1–B1, the 2026-10-22 UX audit and learner-journey audit, `2026-10-24-lean-agents-md.md`, the FSRS scheduler plan, and the 2026-12-25 roadmap refresh). Their checkboxes were never ticked; the work is done and merged, so read them as history, not as to-do lists.
 
 Research records (evidence reviews, with how they were verified and how objective they are) live permanently in [`docs/research/`](../docs/research/), not in the archive. Sources and their verification log: [`docs/learning-science-references.md`](../docs/learning-science-references.md).

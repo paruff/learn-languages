@@ -50,15 +50,15 @@ Non-negotiable: root cause before a bug fix, a failing test before production co
 
 **Where things live:**
 
-| Document          | Owns                                                                                                     |
-| ----------------- | -------------------------------------------------------------------------------------------------------- |
-| `intent.md`       | The vision. Why: problem, personas, outcome, success signals, principles, non-goals                      |
-| `spec.md`         | The PRD. What: requirement IDs, the check that verifies each, status                                     |
-| `plans/README.md` | Order of work: goals G1–G5, agent goals AG1–AG8 (labels), every open issue. Status is on the board (§12) |
-| `DESIGN.md`       | UI/UX design system: cite it for every UI decision                                                       |
-| `REVIEW.md`       | How to review a change. Copilot code review reads it automatically                                       |
-| `docs/archive/`   | The original discovery brief and design spec. History only: never a source                               |
-| `CHANGELOG.md`    | Keep a Changelog, updated in the PR that makes the change                                                |
+| Document          | Owns                                                                                                                  |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------- |
+| `intent.md`       | The vision. Why: problem, personas, outcome, success signals, principles, non-goals                                   |
+| `spec.md`         | The PRD. What: requirement IDs, the check that verifies each, status                                                  |
+| `plans/README.md` | The roadmap. Order of work: goals G1–G5, agent goals AG2–AG8 (labels), every open issue. Status is on the board (§12) |
+| `DESIGN.md`       | UI/UX design system: cite it for every UI decision                                                                    |
+| `REVIEW.md`       | How to review a change. Copilot code review reads it automatically                                                    |
+| `docs/archive/`   | The original discovery brief and design spec. History only: never a source                                            |
+| `CHANGELOG.md`    | Keep a Changelog, updated in the PR that makes the change                                                             |
 
 ## 3. GitOps
 
