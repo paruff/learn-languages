@@ -4,6 +4,7 @@ import {
   findMissingNodes,
   findRegressions,
   summariseCoverage,
+  summariseLanguages,
   type CoverageBaseline,
 } from './coverage';
 
@@ -101,5 +102,39 @@ describe('findRegressions', () => {
     expect(findRegressions({ 'es-ES': { missingConcepts: 2, missingNodes: 0 } }, baseline)).toEqual(
       ['es-ES: missing concepts grew from 0 to 2']
     );
+  });
+});
+
+describe('summariseLanguages', () => {
+  const inventories = {
+    'en-GB': new Map([
+      ['A1-FOOD-001', ['water', 'bread', 'coffee']],
+      ['A1-GREET-001', ['hello']],
+    ]),
+    'pt-PT': new Map([['A1-FOOD-001', ['water', 'bread', 'rice']]]),
+    'it-IT': new Map([
+      ['A1-FOOD-001', ['water', 'bread', 'coffee']],
+      ['A1-GREET-001', ['hello']],
+    ]),
+  };
+
+  it('measures every language except en-GB against the en-GB inventory', () => {
+    expect(summariseLanguages(inventories)).toEqual({
+      'it-IT': { missingConcepts: 0, missingNodes: 0 },
+      'pt-PT': { missingConcepts: 1, missingNodes: 1 },
+    });
+  });
+
+  it('fails the gate on a new pt-PT gap', () => {
+    const baseline: CoverageBaseline = { languages: summariseLanguages(inventories) };
+    expect(findRegressions(summariseLanguages(inventories), baseline)).toEqual([]);
+
+    const withNewGap = {
+      ...inventories,
+      'pt-PT': new Map([['A1-FOOD-001', ['water', 'rice']]]),
+    };
+    expect(findRegressions(summariseLanguages(withNewGap), baseline)).toEqual([
+      'pt-PT: missing concepts grew from 1 to 2',
+    ]);
   });
 });
