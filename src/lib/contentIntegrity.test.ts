@@ -1,13 +1,18 @@
 import { describe, it, expect } from 'vitest';
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { parse } from 'yaml';
 import { pairRealisations } from './pairing';
 import {
   checkRealisationReferences,
   checkVocabularyParity,
   checkConcepts,
   checkPairAlignment,
+  checkGlossMatchesConcept,
   checkImageCredits,
   glossOf,
   normaliseGloss,
+  type ConceptRef,
 } from './contentIntegrity';
 
 describe('checkRealisationReferences', () => {
@@ -284,5 +289,86 @@ describe('sense tagging fixture: ser/estar (spec C13)', () => {
     const paired = pairRealisations(refs.map(toLike), 'en-GB', 'es-ES');
     const byConcept = Object.fromEntries(paired.map((p) => [p.target.term, p.source.term]));
     expect(byConcept).toEqual({ ser: 'to be (permanent)', estar: 'to be (state)' });
+  });
+});
+
+describe('gloss matches concept (spec C3, C9; #309)', () => {
+  const ref = (lang: string, items: [string, string, string, string][]): ConceptRef => ({
+    file: `realisations/${lang}/a1-sorry-001.yaml`,
+    nodeId: 'A1-SORRY-001',
+    lang,
+    items: items.map(([id, concept, term, translation]) => ({ id, concept, term, translation })),
+  });
+  const english = ref('en-GB', [
+    ['en-1', 'sorry', 'Sorry', 'Perdón'],
+    ['en-2', 'excuse-me', 'Excuse me', 'Con permiso'],
+  ]);
+
+  it('passes when every gloss is the en-GB term for its concept', () => {
+    const spanish = ref('es-ES', [
+      ['es-1', 'sorry', 'Perdón', 'Sorry'],
+      ['es-2', 'excuse-me', 'Con permiso', 'Excuse me'],
+    ]);
+    expect(checkGlossMatchesConcept([english, spanish], new Set())).toEqual([]);
+  });
+
+  // The #155 failure: concepts re-keyed by position. The gloss shares one alternative with the
+  // wrong concept, so checkPairAlignment lets it through.
+  it('fails when a concept is shifted to its neighbour, even if one alternative overlaps', () => {
+    const shifted = ref('es-ES', [['es-1', 'excuse-me', 'Perdón', 'Sorry / Excuse me']]);
+    expect(checkPairAlignment([english, shifted])).toEqual([]);
+
+    const errors = checkGlossMatchesConcept([english, shifted], new Set());
+    expect(errors).toHaveLength(1);
+    expect(errors[0]).toContain('es-1');
+    expect(errors[0]).toContain('excuse-me');
+  });
+
+  it('fails on a new "old / new" gloss, and passes once its ID is an exception', () => {
+    const refs = [english, ref('es-ES', [['es-1', 'sorry', 'Perdón', 'Sorry / Pardon']])];
+    expect(checkGlossMatchesConcept(refs, new Set())).toHaveLength(1);
+    expect(checkGlossMatchesConcept(refs, new Set(['es-1']))).toEqual([]);
+  });
+
+  it('fails on an exception that is no longer needed, so the list only shrinks', () => {
+    const refs = [english, ref('es-ES', [['es-1', 'sorry', 'Perdón', 'Sorry']])];
+    expect(checkGlossMatchesConcept(refs, new Set(['es-1', 'gone']))).toEqual([
+      expect.stringContaining('es-1'),
+      expect.stringContaining('gone'),
+    ]);
+  });
+
+  it('skips a concept that en-GB does not have in that node', () => {
+    const refs = [english, ref('es-ES', [['es-3', 'pardon', 'Disculpe', 'Pardon']])];
+    expect(checkGlossMatchesConcept(refs, new Set())).toEqual([]);
+  });
+
+  describe('current content', () => {
+    const contentDir = join(import.meta.dirname, '../content');
+    const realisationsDir = join(contentDir, 'realisations');
+    const refs = readdirSync(realisationsDir, { recursive: true, encoding: 'utf-8' })
+      .filter((file) => file.endsWith('.yaml'))
+      .map((file) => {
+        const data = parse(readFileSync(join(realisationsDir, file), 'utf-8')) as {
+          nodeId: string;
+          lang: string;
+          vocabulary?: ConceptRef['items'];
+        };
+        return { file, nodeId: data.nodeId, lang: data.lang, items: data.vocabulary ?? [] };
+      });
+    const exceptions = readFileSync(join(contentDir, 'gloss-exceptions.txt'), 'utf-8')
+      .split('\n')
+      .map((line) => line.trim())
+      .filter((line) => line && !line.startsWith('#'));
+
+    it('has no gloss that differs from its en-GB term outside the exception list', () => {
+      expect(refs.length).toBeGreaterThan(100);
+      expect(checkGlossMatchesConcept(refs, new Set(exceptions))).toEqual([]);
+    });
+
+    // Lower this number when an exception is removed. Never raise it.
+    it('has no more than the 21 exceptions counted on 2026-12-25', () => {
+      expect(exceptions.length).toBeLessThanOrEqual(21);
+    });
   });
 });
