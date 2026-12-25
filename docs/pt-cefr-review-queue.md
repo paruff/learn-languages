@@ -21,7 +21,7 @@ Each flagged item also carries a `# REVIEW #315 (A|B|C): …` comment above it i
 
 | Severity | Means                                                                                      | Count |
 | -------- | ------------------------------------------------------------------------------------------ | ----- |
-| A        | The card probably teaches a wrong or misleading pairing. Decide before learners rely on it | 3     |
+| A        | The card probably teaches a wrong or misleading pairing. Decide before learners rely on it | 1     |
 | B        | Doubt about sense, register or regional use. A speaker from Portugal should decide         | 13    |
 | C        | Minor: a literal rendering, an unnatural example, or a note                                | 9     |
 
@@ -42,21 +42,26 @@ Only errors with one possible correction were changed. No `term` changed, so no 
 | A2-NEWS-002-003  | `example` "trabajo" (Spanish) → "trabalho"                                    |
 | A2-NEWS-003-004  | `gender` of "importante" removed: one form for both genders                   |
 
+## Owner decisions (#342, 2026-12-25)
+
+Applied, so these rows are gone from the tables below. A speaker from Portugal has not reviewed the result.
+
+- **"Sei... / Não sei..."** (A1-CAPAB-001-003) is retired. "Sei..." (004, "I know how to...") and "Não sei..." (005, "I don't know how to...") replace it.
+- **"Com licença"** (A1-SORRY-001-002) keeps its ID and word, under its own concept `excuse-me-passing`, "Excuse me (to pass by)".
+
 ## Flagged for human review
 
 "Consider" is an unverified suggestion, not a replacement. A different word needs a new item ID (spec C12).
 
 ### A1
 
-| Item               | Sev | Concept              | Term                   | Concern                                                                                                                                                                                                                 | Consider                                                   |
-| ------------------ | --- | -------------------- | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| A1-CAPAB-001-003   | A   | `i-know`             | Sei... / Não sei...    | The prompt an English speaker sees is "I know", but the answer also contains its opposite, "Não sei..." (I don't know). Typed recall and cloze cannot match it either.                                                  | Sei... (with "Não sei..." as its own item)                 |
-| A1-CLARIFY-001-003 | B   | `i-don-t-understand` | Não entendo            | "Não percebo" is the everyday form I would expect in Portugal; "Não entendo" is correct but more typical of Brazil.                                                                                                     | Não percebo                                                |
-| A1-FEEL-001-004    | B   | `i-m-hungry`         | Tenho fome/sede        | Two words in one card: the concept is only "hungry" and the example only uses "fome".                                                                                                                                   | Tenho fome (with "Tenho sede" as its own item)             |
-| A1-REQUEST-001-002 | C   | `i-want`             | Quero... / Eu quero... | Same word as A1-WANT-001-001 "Quero...", and it lists two forms of one phrase.                                                                                                                                          | retire one of the two items                                |
-| A1-ROUTINE-001-006 | B   | `phone`              | telefone               | For a mobile phone, which the example "O meu telefone está na mesa" suggests, Portugal says "telemóvel".                                                                                                                | telemóvel                                                  |
-| A1-SORRY-001-002   | A   | `excuse-me`          | Com licença            | en-GB gloss problem: the prompt is "Excuse me (formal)" with the example "Excuse the disturbance", but "Com licença" is for passing by or leaving. A learner would use it to get attention, where "Desculpe" is needed. | en-GB term "Excuse me (to pass by)", or a separate concept |
-| A1-THANK-001-001   | C   | `thank-you`          | Obrigado               | The en-GB prompt is only "Thank you", so the card does not say that "Obrigado" is the form a man uses; 002 "Obrigada" does say so.                                                                                      | add the speaker to the en-GB prompt or a note              |
+| Item               | Sev | Concept              | Term                   | Concern                                                                                                                            | Consider                                       |
+| ------------------ | --- | -------------------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| A1-CLARIFY-001-003 | B   | `i-don-t-understand` | Não entendo            | "Não percebo" is the everyday form I would expect in Portugal; "Não entendo" is correct but more typical of Brazil.                | Não percebo                                    |
+| A1-FEEL-001-004    | B   | `i-m-hungry`         | Tenho fome/sede        | Two words in one card: the concept is only "hungry" and the example only uses "fome".                                              | Tenho fome (with "Tenho sede" as its own item) |
+| A1-REQUEST-001-002 | C   | `i-want`             | Quero... / Eu quero... | Same word as A1-WANT-001-001 "Quero...", and it lists two forms of one phrase.                                                     | retire one of the two items                    |
+| A1-ROUTINE-001-006 | B   | `phone`              | telefone               | For a mobile phone, which the example "O meu telefone está na mesa" suggests, Portugal says "telemóvel".                           | telemóvel                                      |
+| A1-THANK-001-001   | C   | `thank-you`          | Obrigado               | The en-GB prompt is only "Thank you", so the card does not say that "Obrigado" is the form a man uses; 002 "Obrigada" does say so. | add the speaker to the en-GB prompt or a note  |
 
 ### A2
 

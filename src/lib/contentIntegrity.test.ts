@@ -367,8 +367,8 @@ describe('gloss matches concept (spec C3, C9; #309)', () => {
     });
 
     // Lower this number when an exception is removed. Never raise it.
-    it('has no more than the 21 exceptions counted on 2026-12-25', () => {
-      expect(exceptions.length).toBeLessThanOrEqual(21);
+    it('has no more than the 17 exceptions counted on 2026-12-25', () => {
+      expect(exceptions.length).toBeLessThanOrEqual(17);
     });
   });
 });

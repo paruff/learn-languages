@@ -15,13 +15,20 @@ vocabulary:
     partOfSpeech: phrase
     example: 'No puedo encontrar el teléfono.'
     exampleTranslation: "I can't find the phone."
-  - id: es-ES-A1-CAPAB-001-003
-    concept: 'i-know'
-    term: 'Sé... / No sé...'
-    translation: "I know (how to)... / I don't know (how to)..."
+  - id: es-ES-A1-CAPAB-001-004
+    concept: 'i-know-how-to'
+    term: 'Sé...'
+    translation: 'I know how to...'
     partOfSpeech: phrase
     example: 'Sé nadar.'
     exampleTranslation: 'I know how to swim.'
+  - id: es-ES-A1-CAPAB-001-005
+    concept: 'i-don-t-know-how-to'
+    term: 'No sé...'
+    translation: "I don't know how to..."
+    partOfSpeech: phrase
+    example: 'No sé cocinar.'
+    exampleTranslation: "I don't know how to cook."
 grammar:
   - id: es-ES-A1-CAPAB-001-G1
     point: 'Poder vs. Saber for ability'

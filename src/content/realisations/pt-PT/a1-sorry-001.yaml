@@ -8,9 +8,8 @@ vocabulary:
     partOfSpeech: interjection
     example: 'Desculpe, onde fica a estação?'
     exampleTranslation: 'Excuse me, where is the station?'
-  # REVIEW #315 (A): en-GB gloss problem: the prompt is "Excuse me (formal)" with the example "Excuse the disturbance", but "Com licença" is for passing by or leaving. A learner would use it to get attention, where "Desculpe" is needed. Consider: en-GB term "Excuse me (to pass by)", or a separate concept.
   - id: pt-PT-A1-SORRY-001-002
-    concept: 'excuse-me'
+    concept: 'excuse-me-passing'
     term: 'Com licença'
     translation: 'Excuse me (to pass by)'
     partOfSpeech: phrase
