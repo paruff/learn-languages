@@ -384,6 +384,7 @@ button {
   width: 100%;
   height: 8px;
   background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border); /* the track alone barely shows on a card */
   border-radius: 9999px;
   overflow: hidden;
 }

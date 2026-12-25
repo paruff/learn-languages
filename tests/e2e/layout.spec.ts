@@ -72,10 +72,33 @@ test('a lesson card shows its progress bar, filled by the share mastered', async
       const { width, height } = el.getBoundingClientRect();
       return { width, height };
     });
-  const bar = await size('.progress-bar');
+  // Inside the outline (#337): the space the fill can take.
+  const bar = await card
+    .locator('.progress-bar')
+    .evaluate((el) => ({ width: el.clientWidth, height: el.clientHeight }));
   const fill = await size('.progress-bar__fill');
   expect.soft(bar.width).toBeGreaterThan(0);
   expect.soft(fill.height).toBe(bar.height);
   expect(fill.width).toBeGreaterThan(0);
   expect(Math.abs(fill.width - bar.width / total)).toBeLessThan(1);
 });
+
+// #337: an empty bar nearly matched the card behind it, so it needs an outline.
+for (const colorScheme of ['light', 'dark'] as const) {
+  for (const path of ['lessons', 'progress']) {
+    test(`an empty progress bar is outlined on ${path} in ${colorScheme} mode`, async ({
+      page,
+    }) => {
+      await page.emulateMedia({ colorScheme });
+      await page.goto(`/learn-languages/en-GB/pt-PT/${path}/`);
+      const bar = page.locator('.progress-bar').first();
+      await expect(bar).toBeVisible();
+      await expect(bar).toHaveCSS('border-top-width', '1px');
+      await expect(bar).toHaveCSS('border-top-style', 'solid');
+      await expect(bar).toHaveCSS(
+        'border-top-color',
+        colorScheme === 'light' ? 'rgb(229, 231, 235)' : 'rgb(55, 65, 81)' // --color-border
+      );
+    });
+  }
+}
