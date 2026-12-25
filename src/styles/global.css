@@ -389,6 +389,7 @@ button {
 }
 
 .progress-bar__fill {
+  display: block; /* also when it is a span, as on lesson cards */
   height: 100%;
   background-color: var(--color-primary);
   border-radius: 9999px;
