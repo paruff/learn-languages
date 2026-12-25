@@ -1,14 +1,7 @@
 import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
-import {
-  findConceptGaps,
-  findMissingNodes,
-  findRegressions,
-  summariseCoverage,
-  type CoverageBaseline,
-  type CoverageSummary,
-} from '../src/lib/coverage.ts';
+import { findRegressions, summariseLanguages, type CoverageBaseline } from '../src/lib/coverage.ts';
 
 interface VocabularyItem {
   concept?: string;
@@ -43,27 +36,17 @@ function loadConcepts(lang: string): Map<string, string[]> {
   return byNode;
 }
 
-const enGb = loadConcepts('en-GB');
-
 // en-GB is the canonical inventory: every realisation pairs through its English
-// gloss, and the pt-PT source occasionally uses an alternative key for the same
-// item (`media` vs `the-media`), which a union would double-count as a gap.
-const expectedConcepts = enGb;
-const expectedNodes = new Set(enGb.keys());
-
-const targetLanguages = readdirSync(REALISATIONS_DIR, { withFileTypes: true })
+// gloss. pt-PT sometimes uses an alternative key for the same item
+// (`on-the-left` vs `left`); those count as gaps and are held in the baseline.
+const languages = readdirSync(REALISATIONS_DIR, { withFileTypes: true })
   .filter((entry) => entry.isDirectory())
   .map((entry) => entry.name)
-  .filter((lang) => lang !== 'en-GB' && lang !== 'pt-PT')
   .sort();
 
-const current: Record<string, CoverageSummary> = {};
-for (const lang of targetLanguages) {
-  const actual = loadConcepts(lang);
-  const gaps = findConceptGaps(expectedConcepts, actual);
-  const missingNodes = findMissingNodes(expectedNodes, actual.keys());
-  current[lang] = summariseCoverage(gaps, missingNodes);
-}
+const current = summariseLanguages(
+  Object.fromEntries(languages.map((lang) => [lang, loadConcepts(lang)]))
+);
 
 const update = process.argv.includes('--update');
 if (update) {

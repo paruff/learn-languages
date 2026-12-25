@@ -7,6 +7,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ### Added
 
+- The concept-coverage gate now covers pt-PT, with its 63 missing concepts and 30 missing nodes as the accepted baseline, so a new pt-PT gap fails CI. `report:coverage` compares against the same en-GB set as the gate, so the two now agree (C5, #318).
 - CI fails when a vocabulary item's gloss is not exactly the en-GB term for its concept, so concepts re-keyed by position can't pass again (C9, #309). The 21 known differences are listed in `src/content/gloss-exceptions.txt`, which may only shrink.
 - Progress that can't be saved is no longer silent: the review page shows a "Progress not saved" notice with a link to the backup (S9, #288). Card state is re-read before every grade so two open tabs don't overwrite each other (S10, #289). State and backups carry a schema version, and older code never overwrites newer data (S11).
 - Grade-log entries record the scheduler, the suggested grade, whether the learner overrode it, and the typed result; retention can be computed per scheduler (L33).

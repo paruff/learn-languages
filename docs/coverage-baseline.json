@@ -15,6 +15,10 @@
     "it-IT": {
       "missingConcepts": 0,
       "missingNodes": 0
+    },
+    "pt-PT": {
+      "missingConcepts": 63,
+      "missingNodes": 30
     }
   }
 }

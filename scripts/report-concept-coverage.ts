@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
+import { findConceptGaps, findMissingNodes } from '../src/lib/coverage.ts';
 
 interface VocabularyItem {
   concept?: string;
@@ -69,27 +70,22 @@ if (!targetLang) {
 const levelsFilter = new Set(process.argv.slice(3).map((value) => value.toUpperCase()));
 const realisationsDir = join(import.meta.dirname, '../src/content/realisations');
 
+// The same expected set as the gate (check-concept-coverage.ts): en-GB only.
 const enConcepts = loadLangConcepts(realisationsDir, 'en-GB');
-const ptConcepts = loadLangConcepts(realisationsDir, 'pt-PT');
 const targetConcepts = loadLangConcepts(realisationsDir, targetLang);
 const enGlosses = loadEnglishGlosses(realisationsDir);
 
 const inLevel = (nodeId: string): boolean =>
   levelsFilter.size === 0 ? true : levelsFilter.has(nodeId.slice(0, 2));
-const expectedNodeIds = [...new Set([...enConcepts.keys(), ...ptConcepts.keys()])]
-  .filter(inLevel)
-  .sort();
+const expectedNodeIds = [...enConcepts.keys()].filter(inLevel);
 // A node the target has no realisation for is a gap too; without this a missing node never shows up.
-const missingNodeIds = expectedNodeIds.filter((nodeId) => !targetConcepts.has(nodeId));
-const nodeIds = expectedNodeIds.filter((nodeId) => targetConcepts.has(nodeId));
+const missingNodeIds = findMissingNodes(expectedNodeIds, targetConcepts.keys());
+const coveredNodeCount = expectedNodeIds.length - missingNodeIds.length;
+const gaps = findConceptGaps(enConcepts, targetConcepts).filter(({ nodeId }) => inLevel(nodeId));
 
 let totalMissing = 0;
-for (const nodeId of nodeIds) {
-  const expected = new Set([...(enConcepts.get(nodeId) ?? []), ...(ptConcepts.get(nodeId) ?? [])]);
-  const current = new Set(targetConcepts.get(nodeId) ?? []);
-  const missing = [...expected].filter((concept) => !current.has(concept)).sort();
+for (const { nodeId, missing } of gaps) {
   totalMissing += missing.length;
-  if (missing.length === 0) continue;
 
   console.log(`\n${nodeId} (${missing.length} missing)`);
   const nodeGlosses = enGlosses.get(nodeId);
@@ -102,7 +98,9 @@ for (const nodeId of nodeIds) {
 for (const nodeId of missingNodeIds) console.log(`\n${nodeId}: NO ${targetLang} realisation`);
 
 if (totalMissing === 0 && missingNodeIds.length === 0) {
-  console.log(`All clear: ${targetLang} has 0 missing concepts across ${nodeIds.length} node(s).`);
+  console.log(
+    `All clear: ${targetLang} has 0 missing concepts across ${coveredNodeCount} node(s).`
+  );
 } else {
   console.log(
     `\n${targetLang}: ${totalMissing} missing concept(s), ${missingNodeIds.length} missing node(s) (of ${expectedNodeIds.length} expected).`

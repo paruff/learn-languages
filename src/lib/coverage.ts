@@ -12,7 +12,7 @@ export interface CoverageBaseline {
   languages: Record<string, CoverageSummary>;
 }
 
-/** Concepts the expected (en-GB/pt-PT) inventory has but the target language does not. */
+/** Concepts the expected (en-GB) inventory has but the target language does not. */
 export function findConceptGaps(
   expected: Map<string, string[]>,
   actual: Map<string, string[]>
@@ -45,6 +45,25 @@ export function summariseCoverage(gaps: ConceptGap[], missingNodes: string[]): C
     missingConcepts: gaps.reduce((total, gap) => total + gap.missing.length, 0),
     missingNodes: missingNodes.length,
   };
+}
+
+/** Every other language is measured against this one; it is never measured itself. */
+export const CANONICAL_LANGUAGE = 'en-GB';
+
+/** Coverage of every language in `inventories` (language → node → concepts) against en-GB. */
+export function summariseLanguages(
+  inventories: Record<string, Map<string, string[]>>
+): Record<string, CoverageSummary> {
+  const expected = inventories[CANONICAL_LANGUAGE] ?? new Map<string, string[]>();
+  const summaries: Record<string, CoverageSummary> = {};
+  for (const [language, actual] of Object.entries(inventories)) {
+    if (language === CANONICAL_LANGUAGE) continue;
+    summaries[language] = summariseCoverage(
+      findConceptGaps(expected, actual),
+      findMissingNodes(expected.keys(), actual.keys())
+    );
+  }
+  return summaries;
 }
 
 /**
