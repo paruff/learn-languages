@@ -15,7 +15,7 @@ Goals open on evidence, not on dates. The first learner round has moved to 2027,
 | When      | Goal                                                                               | Outcome                                                        | Opens when                                                       | Done when                       | Signals          |
 | --------- | ---------------------------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------- | ---------------- |
 | **Now**   | [G2 Correct content](https://github.com/paruff/learn-languages/milestone/2)        | Every pair shows the right word, gloss and image               | Open (owner exception)                                           | All G2 rows are closed          | Supports SIG1    |
-| **Now**   | [G5 Delivery and quality](https://github.com/paruff/learn-languages/milestone/5)   | v0.2.0 is tagged; every deploy is checked                      | Always open, small changes only                                  | Never: a standing goal          | SIG5             |
+| **Now**   | [G5 Delivery and quality](https://github.com/paruff/learn-languages/milestone/5)   | Every deploy is checked; small bugs get fixed                  | Always open, small changes only                                  | Never: a standing goal          | SIG5             |
 | **2027**  | [G1 Prove learners succeed](https://github.com/paruff/learn-languages/milestone/1) | 3–5 real learners finish session 1, and we know who comes back | Open; waits for learners                                         | The verdict is recorded on #266 | SIG1, SIG2, SIG7 |
 | **Next**  | [G3 Strengthen the loop](https://github.com/paruff/learn-languages/milestone/3)    | Learners who come back get grammar, listening and fluency      | The verdict (row 1.4) is positive                                | All G3 rows are closed          | SIG3, SIG6, SIG8 |
 | **Later** | [G4 Breadth](https://github.com/paruff/learn-languages/milestone/4)                | Fuller levels, first graded texts, cross-language notes        | The verdict is positive and 2 observed learners return in week 2 | All G4 rows are closed          | SIG3, SIG4       |
@@ -32,7 +32,7 @@ Each is a GitHub issue labelled `question`, assigned to the owner, in _Needs hum
 - Content runs A1–C2 across all six languages, but not evenly: of 154 nodes, en-GB, fr-FR and it-IT have all 154 realisations, pt-PT has 124 (missing: 1 at A1, 10 at A2, 17 at B1, 2 at B2), and es-ES and de-DE have 142 (missing: 2 at A1, 10 at A2). Row 3.10 tracks those gaps. That happened ahead of the learner gate; it's kept, but no more is added until G1 says the loop works (except owner exceptions below).
 - **The gating risk is unchanged:** no persona-matched learner has been observed yet (intent SIG1, SIG2), and the first round is now in 2027. The owner's own attempt to learn Portuguese got lost quickly; the learner-journey audit (#194) is closed and its plan archived, and row 1.1 tests the result.
 - **Evidence review (2026-10-23, [`docs/research/2026-10-23-sla-evidence-review-and-product-audit.md`](../docs/research/2026-10-23-sla-evidence-review-and-product-audit.md)):** the loop applies the strongest learning-science findings well, but only to single words. Of Nation's four strands, Acquira covers language-focused learning and almost none of meaning-focused input, output or fluency. Rows 2.14–2.17 and 3.4 come from that review.
-- **Only human work moves G1** (planning audit, [`docs/audits/2026-11-12-planning-audit.md`](../docs/audits/2026-11-12-planning-audit.md)): a device run, learner sessions and the verdict. Named content reviewers (#298) block rows D.1, D.2 and 3.1, whose authoring is finished. Agents can help from the side: [Agent goals](#agent-goals) AG2 and AG3 make the first round safer and the human review shorter.
+- **Only human work moves G1** (planning audit, [`docs/audits/2026-11-12-planning-audit.md`](../docs/audits/2026-11-12-planning-audit.md)): a device run, learner sessions and the verdict. Named content reviewers (#298) block rows D.1, D.2 and 3.1, whose authoring is finished. Agents can help from the side: [Agent goals](#agent-goals) AG2 makes the first round safer and the human review shorter.
 
 ## Who does what next
 
@@ -40,22 +40,15 @@ G1–G5 say **why** and **when**. This section says **who**, and groups the agen
 
 ### Only the owner
 
-**Now, without learners.** Do 2 and 3 before 4, so the tagged words are the right ones.
-
-| Order | Do                                                    | Issue | What it unblocks                    |
-| ----- | ----------------------------------------------------- | ----- | ----------------------------------- |
-| 1     | Name a reviewer per language                          | #298  | #143, #185, #160                    |
-| 2     | Choose the prompt for `lusophone-flavour`             | #307  | The last shared-prompt fix          |
-| 3     | Decide the two mixed senses, `i-know` and `excuse-me` | #342  | A content fix an agent can make     |
-| 4     | Push the v0.2.0 tag after the release PR merges       | #311  | A fixed baseline for item IDs (C12) |
+**Now, without learners.** Name a reviewer per language (#298). It unblocks #143, #185 and #160.
 
 **In 2027, when learners are available.** These three open G3.
 
 | Order | Do                                               | Issue | What it unblocks                              |
 | ----- | ------------------------------------------------ | ----- | --------------------------------------------- |
-| 5     | Run the device checklist, just before the round  | #195  | Inviting learners                             |
-| 6     | Watch 3–5 learners; follow up on day 2 and day 7 | #21   | The verdict, and friction for an agent to fix |
-| 7     | Give the verdict                                 | #266  | G3 (and G4, with two week-2 returns)          |
+| 1     | Run the device checklist, just before the round  | #195  | Inviting learners                             |
+| 2     | Watch 3–5 learners; follow up on day 2 and day 7 | #21   | The verdict, and friction for an agent to fix |
+| 3     | Give the verdict                                 | #266  | G3 (and G4, with two week-2 returns)          |
 
 ### Agent goals
 
@@ -64,7 +57,6 @@ Each agent goal is a GitHub label. An issue belongs in one when a single Claude 
 | Agent goal                       | Done when                                                            | Issues, in order | Can start     |
 | -------------------------------- | -------------------------------------------------------------------- | ---------------- | ------------- |
 | **AG2 review packets**           | de-DE B1–C2 and it-IT A1–C2 each have a short worklist for a human   | #330, #316, #317 | Now           |
-| **AG3 release baseline**         | The v0.2.0 release PR is merged and ready to tag                     | #311             | Now           |
 | **AG4 grammar in the loop**      | A learner is graded on a grammar point and sees a contrastive note   | #126, #144       | When G3 opens |
 | **AG5 practice modes**           | The fluency round and listening cards work                           | #250, #248       | When G3 opens |
 | **AG6 right starting level**     | A learner with some Portuguese is offered a start above A1           | #255, #249       | When G3 opens |
@@ -148,9 +140,7 @@ Owner decision 2026-11-12 (planning audit, finding 14): these keep their issues 
 
 ## G5 Delivery and quality — **any time, small**
 
-| #   | Work                                                                                                                                                                                   | Spec | Issue | Exit criterion                                                                                                          |
-| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | ----- | ----------------------------------------------------------------------------------------------------------------------- |
-| 5.1 | Release v0.2.0 before the first invitation wave: bump `package.json`, move CHANGELOG `[Unreleased]` under the version, tag (AGENTS.md §9). The tag gives spec C12 its release baseline | C12  | #311  | `git describe --tags` prints `v0.2.0` on `main`, and `npm run check:item-ids` reports that it compared against that tag |
+No rows are open: v0.2.0 is tagged (#311), which gives spec C12 its baseline.
 
 Small bugs without a row (rule 3): #339 (unstyled Can-Do checklist, J3) and #340 (Playwright Firefox on the owner's Mac).
 
