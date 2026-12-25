@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+### Fixed
+
+- Three cards no longer pair words with different meanings (C9, C13, #342, #307). "Com licença" and "Con permiso" are prompted by "Excuse me (to pass by)", not "Excuse me (formal)". "Sei... / Não sei..." and "Sé... / No sé...", which held a phrase and its opposite, are each split into "I know how to..." and "I don't know how to...". Spanish "sabor hispánico" is prompted by "Hispanic flavour". Progress on the two retired cards stays in backups but is no longer used.
+
 ## [0.2.0] - 2026-12-24
 
 ### Added

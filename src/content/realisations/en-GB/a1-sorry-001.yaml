@@ -43,6 +43,13 @@ vocabulary:
     partOfSpeech: 'phrase'
     example: 'Excuse the disturbance.'
     exampleTranslation: 'Entschuldigen Sie die Störung.'
+  - id: 'en-GB-A1-SORRY-001-007'
+    concept: 'excuse-me-passing'
+    term: 'Excuse me (to pass by)'
+    translation: 'Com licença'
+    partOfSpeech: 'phrase'
+    example: 'Excuse me, can I pass?'
+    exampleTranslation: 'Com licença, posso passar?'
 grammar: []
 culturalNotes: '"Entschuldigung" literally means "removal of guilt" — it''s used
   both as "sorry" and "excuse me" in German, making it very versatile.'

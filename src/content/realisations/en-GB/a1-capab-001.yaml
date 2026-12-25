@@ -43,6 +43,20 @@ vocabulary:
     partOfSpeech: 'phrase'
     example: "I can't come today."
     exampleTranslation: 'Ich kann heute nicht kommen.'
+  - id: 'en-GB-A1-CAPAB-001-007'
+    concept: 'i-know-how-to'
+    term: 'I know how to...'
+    translation: 'Sei...'
+    partOfSpeech: 'phrase'
+    example: 'I know how to swim.'
+    exampleTranslation: 'Sei nadar.'
+  - id: 'en-GB-A1-CAPAB-001-008'
+    concept: 'i-don-t-know-how-to'
+    term: "I don't know how to..."
+    translation: 'Não sei...'
+    partOfSpeech: 'phrase'
+    example: "I don't know how to cook."
+    exampleTranslation: 'Não sei cozinhar.'
 grammar: []
 culturalNotes: 'The modal verb "können" is one of the most used in German; it expresses
   both ability ("I can swim") and possibility ("Can you help me?").'

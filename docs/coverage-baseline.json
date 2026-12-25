@@ -1,23 +1,23 @@
 {
   "languages": {
     "de-DE": {
-      "missingConcepts": 98,
+      "missingConcepts": 101,
       "missingNodes": 12
     },
     "es-ES": {
-      "missingConcepts": 144,
+      "missingConcepts": 147,
       "missingNodes": 12
     },
     "fr-FR": {
-      "missingConcepts": 125,
+      "missingConcepts": 128,
       "missingNodes": 0
     },
     "it-IT": {
-      "missingConcepts": 0,
+      "missingConcepts": 3,
       "missingNodes": 0
     },
     "pt-PT": {
-      "missingConcepts": 63,
+      "missingConcepts": 65,
       "missingNodes": 30
     }
   }

@@ -15,14 +15,20 @@ vocabulary:
     partOfSpeech: phrase
     example: 'Não consigo encontrar o telefone.'
     exampleTranslation: "I can't find the phone."
-  # REVIEW #315 (A): The prompt an English speaker sees is "I know", but the answer also contains its opposite, "Não sei..." (I don't know). Typed recall and cloze cannot match it either. Consider: Sei... (with "Não sei..." as its own item).
-  - id: pt-PT-A1-CAPAB-001-003
-    concept: 'i-know'
-    term: 'Sei... / Não sei...'
-    translation: "I know (how to)... / I don't know (how to)..."
+  - id: pt-PT-A1-CAPAB-001-004
+    concept: 'i-know-how-to'
+    term: 'Sei...'
+    translation: 'I know how to...'
     partOfSpeech: phrase
     example: 'Sei nadar.'
     exampleTranslation: 'I know how to swim.'
+  - id: pt-PT-A1-CAPAB-001-005
+    concept: 'i-don-t-know-how-to'
+    term: 'Não sei...'
+    translation: "I don't know how to..."
+    partOfSpeech: phrase
+    example: 'Não sei cozinhar.'
+    exampleTranslation: "I don't know how to cook."
 grammar:
   - id: pt-PT-A1-CAPAB-001-G1
     point: 'Consigo vs. Sei for ability'

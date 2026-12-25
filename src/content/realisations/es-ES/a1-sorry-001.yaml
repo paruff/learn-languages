@@ -9,7 +9,7 @@ vocabulary:
     example: 'Perdón, ¿dónde está la estación?'
     exampleTranslation: 'Excuse me, where is the station?'
   - id: es-ES-A1-SORRY-001-002
-    concept: 'excuse-me'
+    concept: 'excuse-me-passing'
     term: 'Con permiso'
     translation: 'Excuse me (to pass by)'
     partOfSpeech: phrase

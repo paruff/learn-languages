@@ -26,3 +26,6 @@ es-ES-C1-TEXT-001-003
 es-ES-C1-TEXT-003-002
 es-ES-C2-LITERARY-001-005
 es-ES-C2-MODALITY-003-003
+# Retired: one card held both "I know how to" and its opposite; split into two items with new IDs (#342).
+es-ES-A1-CAPAB-001-003
+pt-PT-A1-CAPAB-001-003
