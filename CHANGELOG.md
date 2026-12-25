@@ -5,6 +5,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-24
+
 ### Added
 
 - The concept-coverage gate now covers pt-PT, with its 63 missing concepts and 30 missing nodes as the accepted baseline, so a new pt-PT gap fails CI. `report:coverage` compares against the same en-GB set as the gate, so the two now agree (C5, #318).
@@ -93,5 +95,6 @@ First tagged release. Captures everything shipped since the repository was creat
 
 - Updated `http-cache-semantics` (build-time dependency of Astro) to address GHSA-ch52-4w7c-c8xp.
 
-[Unreleased]: https://github.com/paruff/learn-languages/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/paruff/learn-languages/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/paruff/learn-languages/releases/tag/v0.2.0
 [0.1.0]: https://github.com/paruff/learn-languages/releases/tag/v0.1.0
