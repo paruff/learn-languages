@@ -189,6 +189,40 @@ export function checkPairAlignment(refs: ConceptRef[]): string[] {
 import { GLOSS_LANG } from './pairing.ts';
 
 /**
+ * Every gloss must be exactly the en-GB term for the same node and concept (#309). Stricter than
+ * checkPairAlignment, which accepts one shared alternative and so let concepts re-keyed by
+ * position through (#155). An item whose concept en-GB lacks in that node can't be checked.
+ * `exceptions` holds known differences by item ID; one that is no longer needed is an error.
+ */
+export function checkGlossMatchesConcept(
+  refs: ConceptRef[],
+  exceptions: ReadonlySet<string>
+): string[] {
+  const key = (nodeId: string, concept: string | undefined) => `${nodeId}::${concept}`;
+  const english = new Map(
+    refs
+      .filter((ref) => ref.lang === GLOSS_LANG)
+      .flatMap((ref) => ref.items.map((item) => [key(ref.nodeId, item.concept), item.term]))
+  );
+
+  const errors: string[] = [];
+  const unused = new Set(exceptions);
+  for (const ref of refs) {
+    if (ref.lang === GLOSS_LANG) continue;
+    for (const item of ref.items) {
+      const expected = english.get(key(ref.nodeId, item.concept));
+      if (expected === undefined || item.translation === expected) continue;
+      if (unused.delete(item.id)) continue;
+      errors.push(
+        `${item.id}: concept "${item.concept}" is "${expected}" in ${GLOSS_LANG}, but the gloss is "${item.translation}" (${ref.file})`
+      );
+    }
+  }
+  for (const id of unused) errors.push(`${id}: exception no longer needed, remove it`);
+  return errors;
+}
+
+/**
  * Every image referenced from content must have a row in
  * `public/vocab-images/CREDITS.md`: the site is published under CC-BY-4.0, so
  * an uncredited image is a licensing liability, not just a missing reference.

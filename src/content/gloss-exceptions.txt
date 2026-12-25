@@ -1,0 +1,27 @@
+# Items whose English gloss differs from the en-GB term for their concept (spec C9, #309).
+# One item ID per line. The unit test in src/lib/contentIntegrity.test.ts fails on any other
+# difference and on an ID here that is no longer needed. The list may only shrink: fix the gloss
+# (or the en-GB term) and delete the ID; don't add one.
+#
+# Counted on 2026-12-25: 21 (de-DE 9, es-ES 7, fr-FR 1, pt-PT 4, it-IT 0).
+de-DE-A1-FAMILY-001-005
+de-DE-A1-FOOD-001-006
+de-DE-A1-LOC-001-006
+de-DE-A1-OFFER-001-006
+de-DE-A1-SORRY-001-001
+de-DE-A1-SORRY-001-004
+de-DE-A1-TIME-001-005
+de-DE-B1-DISCOURSE-001-001
+de-DE-B1-DISCOURSE-001-004
+es-ES-A1-CAPAB-001-003
+es-ES-A1-LOC-001-004
+es-ES-A1-SORRY-001-001
+es-ES-A1-SORRY-001-002
+es-ES-A1-SORRY-001-003
+es-ES-A2-CULT-001-001
+es-ES-A2-NEWS-002-001
+fr-FR-C1-NUANCED-001-001
+pt-PT-A1-CAPAB-001-003
+pt-PT-A1-LOC-001-004
+pt-PT-A1-SORRY-001-002
+pt-PT-A1-THANK-001-001

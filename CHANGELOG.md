@@ -7,6 +7,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ### Added
 
+- CI fails when a vocabulary item's gloss is not exactly the en-GB term for its concept, so concepts re-keyed by position can't pass again (C9, #309). The 21 known differences are listed in `src/content/gloss-exceptions.txt`, which may only shrink.
 - Progress that can't be saved is no longer silent: the review page shows a "Progress not saved" notice with a link to the backup (S9, #288). Card state is re-read before every grade so two open tabs don't overwrite each other (S10, #289). State and backups carry a schema version, and older code never overwrites newer data (S11).
 - Grade-log entries record the scheduler, the suggested grade, whether the learner overrode it, and the typed result; retention can be computed per scheduler (L33).
 - `npm run check:item-ids` (in CI) fails when a released item ID is removed or changes its word (C12, #290). Sense-tagged concept slugs now have a ser/estar fixture (C13, #291).
