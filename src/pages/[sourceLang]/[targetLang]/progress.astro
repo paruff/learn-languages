@@ -111,7 +111,9 @@ const targetName = languageName(targetLang);
 </BaseLayout>
 
 <style>
-  .progress-level {
+  /* :global — the script below creates the level bars and the Can-Do list, so Astro's
+     scoping never reaches them. Each rule hangs off a static parent. */
+  #progress-levels :global(.progress-level) {
     margin-bottom: calc(var(--spacing-unit) * 2);
   }
   .backup__actions {
@@ -142,19 +144,19 @@ const targetName = languageName(targetLang);
     font-size: 0.8rem;
     color: var(--color-text-muted);
   }
-  .cando {
+  #progress-cando :global(.cando) {
     list-style: none;
     padding: 0;
   }
-  .cando__item {
+  #progress-cando :global(.cando__item) {
     margin-bottom: var(--spacing-unit);
   }
-  .cando__marks {
+  #progress-cando :global(.cando__marks) {
     display: block;
     font-size: 0.85rem;
     color: var(--color-text-muted);
   }
-  .progress-level__label {
+  #progress-levels :global(.progress-level__label) {
     display: flex;
     justify-content: space-between;
     font-weight: 600;
