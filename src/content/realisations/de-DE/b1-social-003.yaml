@@ -9,10 +9,10 @@ vocabulary:
     gender: neuter
     example: 'Wie fühlst du dich?'
     exampleTranslation: 'How are you feeling?'
-  # REVIEW #316 (A): "freuen" without "sich" means to please, so the card teaches the wrong verb. The example "Ich freue mich darauf." also means "I am looking forward to it", not "to be glad". The gloss is a double (a / b). Consider: sich freuen, with the example Ich freue mich sehr darüber.
+  # REVIEW #316 (B): The example "Ich freue mich darauf." means "I am looking forward to it", not "to be glad". The gloss is a double (a / b). Consider: Ich freue mich sehr darüber.
   - id: de-DE-B1-SOCIAL-003-002
     concept: 'to-be-glad'
-    term: 'freuen'
+    term: 'sich freuen'
     translation: 'to be glad / to be happy'
     partOfSpeech: verb
     gender: n/a
