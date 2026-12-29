@@ -84,6 +84,22 @@ test.describe('progress page', () => {
     await expect(levels.nth(1)).toHaveJSProperty('open', false);
   });
 
+  test('sets the Can-Do marks on their own line below the text (J3, #339)', async ({ page }) => {
+    await page.goto(PROGRESS_URL);
+    const item = page.locator('#progress-cando details[open] .cando__item').first();
+    const text = (await item.locator(':scope > span').first().boundingBox())!;
+    const marks = (await item.locator('.cando__marks').boundingBox())!;
+    expect(marks.y).toBeGreaterThanOrEqual(text.y + text.height);
+  });
+
+  test('spreads each level bar label: badge left, count right (#339)', async ({ page }) => {
+    await page.goto(PROGRESS_URL);
+    const label = page.locator('#progress-levels .progress-level__label').first();
+    const row = (await label.boundingBox())!;
+    const count = (await label.locator('span').last().boundingBox())!;
+    expect(count.x + count.width).toBeCloseTo(row.x + row.width, 0);
+  });
+
   test('the Listen button plays the recorded pt-PT audio for the answer', async ({ page }) => {
     await page.goto(REVIEW_URL);
     await page.locator('#review-reveal').click();
