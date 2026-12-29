@@ -1,6 +1,7 @@
 nodeId: B2-SPOKEN-005
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (C): "script" is an anglicism for a speaker's script. Consider: allontanarsi dal copione.
   - id: it-IT-B2-SPOKEN-005-001
     concept: 'to-depart-from-the-script'
     term: 'allontanarsi dallo script'
@@ -41,6 +42,7 @@ vocabulary:
     gender: 'n/a'
     example: 'I bravi oratori sanno coinvolgere il pubblico con naturalezza.'
     exampleTranslation: 'Good speakers engage with their audience naturally.'
+  # REVIEW #317 (B): "ragionare sul momento" misses the idiom "to think on one's feet". Consider: avere la risposta pronta.
   - id: it-IT-B2-SPOKEN-005-006
     concept: 'to-think-on-one-s-feet'
     term: 'ragionare sul momento'

@@ -1,6 +1,7 @@
 nodeId: B2-SPOKEN-001
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (C): "il discorso esteso" is a literal rendering of "extended speech". Consider: discorsi lunghi e articolati.
   - id: it-IT-B2-SPOKEN-001-001
     concept: 'to-understand-extended-speech'
     term: 'capire il discorso esteso'
