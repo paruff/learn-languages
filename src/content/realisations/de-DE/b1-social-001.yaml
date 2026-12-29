@@ -1,6 +1,7 @@
 nodeId: B1-SOCIAL-001
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-SOCIAL-001-001
     concept: 'trip'
     term: 'Reise'
@@ -33,6 +34,7 @@ vocabulary:
     gender: n/a
     example: 'Ich möchte ein Zimmer buchen.'
     exampleTranslation: 'I would like to book a room.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-SOCIAL-001-005
     concept: 'excuse-me'
     term: 'Entschuldigung'

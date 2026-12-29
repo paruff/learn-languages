@@ -1,6 +1,7 @@
 nodeId: B1-EXPERIENCE-001
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): Term "ein Erlebnis erzählen", but the example uses "von ihrem Erlebnis erzählte", the more usual pattern. Consider: von einem Erlebnis erzählen.
   - id: de-DE-B1-EXPERIENCE-001-001
     concept: 'to-relate-an-experience'
     term: 'ein Erlebnis erzählen'

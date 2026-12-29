@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich kann Zeitungsartikel zu aktuellen Themen verstehen.'
     exampleTranslation: 'I can understand newspaper articles on current topics.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-TEXT-002-008
     concept: 'to-read-technical-reports'
     term: 'Fachberichte lesen'
@@ -33,6 +34,7 @@ vocabulary:
     gender: n/a
     example: 'Ich muss in dem Artikel Tatsachen von Meinungen unterscheiden.'
     exampleTranslation: 'I need to distinguish facts from opinions in the article.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-TEXT-002-011
     concept: 'to-identify-the-purpose-of-the-text'
     term: 'die Absicht des Textes erkennen'

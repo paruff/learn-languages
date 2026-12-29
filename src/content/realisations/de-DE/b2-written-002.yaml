@@ -1,6 +1,7 @@
 nodeId: B2-WRITTEN-002
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-WRITTEN-002-007
     concept: 'to-write-an-essay'
     term: 'einen Aufsatz schreiben'
@@ -25,6 +26,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist wichtig, die These mit Argumenten zu entwickeln.'
     exampleTranslation: 'It is important to develop the thesis with arguments.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-WRITTEN-002-010
     concept: 'to-present-supporting-data'
     term: 'belegende Daten anführen'
@@ -33,6 +35,7 @@ vocabulary:
     gender: n/a
     example: 'Ich führe im Aufsatz belegende Daten an.'
     exampleTranslation: 'I will present supporting data in the essay.'
+  # REVIEW #316 (B): "Fachsprache" is specialist language, not "academic vocabulary". Consider: wissenschaftlichen Wortschatz verwenden.
   - id: de-DE-B2-WRITTEN-002-011
     concept: 'to-use-academic-vocabulary'
     term: 'Fachsprache verwenden'

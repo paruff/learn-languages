@@ -33,6 +33,7 @@ vocabulary:
     gender: n/a
     example: 'Er zeigte Zurückhaltung gegenüber den optimistischsten Prognosen.'
     exampleTranslation: 'He showed reserve regarding the most optimistic forecasts.'
+  # REVIEW #316 (B): "die eigene Meinung absichern" is possible, but the concept "to guard one's opinion" is itself unclear (hedging?). Same doubt in es-ES. Consider: sich absichern.
   - id: de-DE-C1-ARGUE-003-011
     concept: 'to-guard-one-s-opinion'
     term: 'die eigene Meinung absichern'

@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich kann die Fernsehnachrichten zu aktuellen Themen verstehen.'
     exampleTranslation: 'I can understand TV news on current topics.'
+  # REVIEW #316 (C): The example uses "aktuelle Magazinsendungen", not the term "aktuelle Sendungen".
   - id: de-DE-B2-SPOKEN-002-008
     concept: 'to-follow-current-affairs-programmes'
     term: 'aktuelle Sendungen verfolgen'
@@ -41,6 +42,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist nützlich, kulturelle Anspielungen in den Nachrichten zu verstehen.'
     exampleTranslation: 'It is useful to understand cultural references in the news.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-SPOKEN-002-012
     concept: 'to-synthesise-oral-information'
     term: 'Gehörtes zusammenfassen'

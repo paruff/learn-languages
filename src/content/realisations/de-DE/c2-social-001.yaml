@@ -1,6 +1,7 @@
 nodeId: C2-SOCIAL-001
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (B): "muttersprachliche Flüssigkeit": see C2-MODALITY-001-008. Consider: Sprachfluss wie ein Muttersprachler.
   - id: de-DE-C2-SOCIAL-001-007
     concept: 'native-fluency'
     term: 'muttersprachliche Flüssigkeit'
@@ -17,6 +18,7 @@ vocabulary:
     gender: n/a
     example: 'Ich habe in meinen Interaktionen völlige Spontaneität.'
     exampleTranslation: 'I have total spontaneity in my interactions.'
+  # REVIEW #316 (C): "muttersprachliche Präzision": "muttersprachlich" for native-like is worth a check. Consider: Präzision auf muttersprachlichem Niveau.
   - id: de-DE-C2-SOCIAL-001-009
     concept: 'native-precision'
     term: 'muttersprachliche Präzision'

@@ -33,6 +33,7 @@ vocabulary:
     gender: n/a
     example: 'Ich erfasse Stil und Zwischentöne von Texten.'
     exampleTranslation: 'I appreciate the style and implicit meaning of texts.'
+  # REVIEW #316 (C): Same concept, term and example as C2-LITERARY-001-008.
   - id: de-DE-C2-MEDIATION-002-011
     concept: 'contemporary-literature'
     term: 'die Gegenwartsliteratur'

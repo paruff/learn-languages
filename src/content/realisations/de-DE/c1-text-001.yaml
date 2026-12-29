@@ -25,6 +25,7 @@ vocabulary:
     gender: n/a
     example: 'Nur ein erfahrener Leser kann die Ironie des Textes erkennen.'
     exampleTranslation: 'Only an experienced reader can discern the irony of the text.'
+  # REVIEW #316 (C): "der längere Text" is "the longer text", not a named text type. Consider: der Langtext.
   - id: de-DE-C1-TEXT-001-010
     concept: 'long-form-text'
     term: 'der längere Text'

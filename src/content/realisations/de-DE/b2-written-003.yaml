@@ -1,6 +1,7 @@
 nodeId: B2-WRITTEN-003
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): "korrekt schreiben" does not say spelling; the example adds "orthografisch". Consider: richtig schreiben / orthografisch korrekt schreiben.
   - id: de-DE-B2-WRITTEN-003-007
     concept: 'to-write-with-correct-spelling'
     term: 'korrekt schreiben'
@@ -17,6 +18,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist wichtig, im Text passende Satzzeichen zu setzen.'
     exampleTranslation: 'It is important to use appropriate punctuation in the text.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-WRITTEN-003-009
     concept: 'to-review-the-text'
     term: 'den Text überarbeiten'
@@ -41,6 +43,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist nützlich, Schreibmuster zu nutzen, um besser zu werden.'
     exampleTranslation: 'It is useful to use writing models to improve.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-WRITTEN-003-012
     concept: 'to-write-with-precision'
     term: 'präzise schreiben'

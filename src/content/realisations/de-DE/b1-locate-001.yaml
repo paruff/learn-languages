@@ -1,6 +1,7 @@
 nodeId: B1-LOCATE-001
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): "überfliegen" is closer to skimming than to scanning for one piece of information. Consider: einen Text absuchen.
   - id: de-DE-B1-LOCATE-001-001
     concept: 'to-scan-a-text'
     term: 'einen Text überfliegen'

@@ -9,6 +9,7 @@ vocabulary:
     gender: feminine
     example: 'Die heikle Meinungsverschiedenheit schadete der Freundschaft nicht.'
     exampleTranslation: 'The delicate disagreement did not harm the friendship.'
+  # REVIEW #316 (B): Spelling of the term: I expect "fein abstimmen" as two words (the noun "Feinabstimmung" is one). Check Duden. Consider: die Wortwahl fein abstimmen.
   - id: de-DE-C1-NUANCED-001-008
     concept: 'to-fine-tune-one-s-language'
     term: 'die Wortwahl feinabstimmen'
@@ -16,7 +17,7 @@ vocabulary:
     partOfSpeech: phrase
     gender: n/a
     example: 'Als das Gespräch hitziger wurde, stimmte er seine Wortwahl fein ab, um nicht zu verletzen.'
-    exampleTranslation: 'As the conversation heated up, he fine-tunes his language so as not to hurt.'
+    exampleTranslation: 'As the conversation heated up, he fine-tuned his language so as not to hurt.'
   - id: de-DE-C1-NUANCED-001-009
     concept: 'to-tread-carefully'
     term: 'behutsam vorgehen'
@@ -42,6 +43,7 @@ vocabulary:
     example: 'Das Innehalten vor der Antwort vermeidet Missverständnisse.'
     exampleTranslation: 'Pausing for thought before answering avoids misunderstandings.'
   # REVIEW #307 (B): "unangebracht sein" is "to be inappropriate", a little weaker than "to be frowned upon". Consider: verpönt sein.
+  # REVIEW #316 (B): "unangebracht sein" is "to be inappropriate"; "frowned upon" is usually "verpönt". Consider: verpönt sein.
   - id: de-DE-C1-NUANCED-001-012
     concept: 'to-be-frowned-upon'
     term: 'unangebracht sein'

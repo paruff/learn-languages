@@ -17,6 +17,7 @@ vocabulary:
     gender: neuter
     example: 'Das Thema war interessant.'
     exampleTranslation: 'The topic was interesting.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-SOCIAL-002-003
     concept: 'to-tell'
     term: 'erzählen'
@@ -25,6 +26,7 @@ vocabulary:
     gender: n/a
     example: 'Erzähl mir mehr darüber!'
     exampleTranslation: 'Tell me more about it!'
+  # REVIEW #316 (C): The example "Können Sie das bitte erklären?" does not use the term "nachfragen". Consider: Darf ich kurz nachfragen?.
   - id: de-DE-B1-SOCIAL-002-004
     concept: 'to-ask'
     term: 'nachfragen'
@@ -89,6 +91,7 @@ vocabulary:
     gender: n/a
     example: 'Darf ich das Gehörte umformulieren, um zu prüfen, ob ich es verstanden habe?'
     exampleTranslation: 'May I rephrase what I heard to check that I understood it?'
+  # REVIEW #316 (C): "sich vergewissern, dass man verstanden hat" is marked for a check in de-cefr-mapping.md. Correct, but long for a card.
   - id: de-DE-B1-SOCIAL-002-012
     concept: 'to-confirm-understanding'
     term: 'sich vergewissern, dass man verstanden hat'

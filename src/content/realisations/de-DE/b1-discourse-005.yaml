@@ -73,6 +73,7 @@ vocabulary:
     gender: n/a
     example: 'Ich beschreibe die Situation im Detail.'
     exampleTranslation: 'I describe the situation in detail.'
+  # REVIEW #316 (C): "eine Analyse machen" is plain; written German usually says "durchführen". Consider: eine Analyse durchführen.
   - id: de-DE-B1-DISCOURSE-005-010
     concept: 'to-do-an-analysis'
     term: 'eine Analyse machen'

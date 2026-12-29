@@ -25,6 +25,7 @@ vocabulary:
     gender: n/a
     example: 'Wir tauschten sachliche Informationen über die Verspätung aus.'
     exampleTranslation: 'We exchanged factual information about the delay.'
+  # REVIEW #316 (C): "eine Nachricht weitergeben" is marked for a check in de-cefr-mapping.md. It reads correct to the auditor.
   - id: de-DE-B1-EXCHANGE-001-004
     concept: 'to-relay-a-message'
     term: 'eine Nachricht weitergeben'

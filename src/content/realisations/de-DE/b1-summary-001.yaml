@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Bitte fasse die wichtigsten Ergebnisse zusammen.'
     exampleTranslation: 'Please summarise the main findings.'
+  # REVIEW #316 (C): "eine sachliche Quelle" is marked for a check in de-cefr-mapping.md. It reads correct to the auditor.
   - id: de-DE-B1-SUMMARY-001-002
     concept: 'a-factual-source'
     term: 'eine sachliche Quelle'

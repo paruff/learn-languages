@@ -1,6 +1,7 @@
 nodeId: C1-ACADEMIC-001
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): "wissenschaftliche Abhandlung" is a treatise more than a dissertation, and the exampleTranslation "articulates" is a calque of "verbindet". Consider: die Dissertation / die Abschlussarbeit.
   - id: de-DE-C1-ACADEMIC-001-007
     concept: 'academic-dissertation'
     term: 'die wissenschaftliche Abhandlung'

@@ -41,6 +41,7 @@ vocabulary:
     gender: masculine
     example: 'Die ehrlichen Vorbehalte verleihen dem Bericht Glaubwürdigkeit.'
     exampleTranslation: 'The honest caveats lend credibility to the account.'
+  # REVIEW #316 (A): "der Effekt in einem Zug" does not read as German; it looks like a calque of pt-PT "de um só fôlego". The example repeats it. Consider: sich in einem Zug lesen (lassen).
   - id: de-DE-C1-WRITTEN-003-012
     concept: 'a-one-breath-effect'
     term: 'der Effekt in einem Zug'

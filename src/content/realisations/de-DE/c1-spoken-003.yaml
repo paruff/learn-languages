@@ -1,6 +1,7 @@
 nodeId: C1-SPOKEN-003
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (B): Example "traf er den Nagel auf den Kopf der Debatte" is wrong: the idiom takes no complement. Consider: Mit dieser Frage traf er den Nagel auf den Kopf.
   - id: de-DE-C1-SPOKEN-003-007
     concept: 'to-hit-the-nail-on-the-head'
     term: 'den Nagel auf den Kopf treffen'
@@ -25,6 +26,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist schwer, dem Gesprächsfaden zu folgen, wenn alle durcheinanderreden.'
     exampleTranslation: 'It is hard to follow the thread of the conversation when everyone speaks at once.'
+  # REVIEW #316 (C): "nebensächlich" is "unimportant"; "beside the point" can also mean off the subject. Consider: am Thema vorbei.
   - id: de-DE-C1-SPOKEN-003-010
     concept: 'beside-the-point'
     term: 'nebensächlich'

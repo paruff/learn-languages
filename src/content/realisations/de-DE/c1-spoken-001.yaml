@@ -48,6 +48,6 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: 'Seine lebhafte Beschreibung des Wochenmarkts ließ uns glauben, wir seien dort.'
-    exampleTranslation: 'His vivid description of the local market made us feel we were there.'
+    exampleTranslation: 'His vivid description of the weekly market made us feel we were there.'
 grammar: []
 culturalNotes: 'German lectures ("Vorlesungen") at C1 level follow strict structures; students are expected to follow complex chains of reasoning and engage critically with the material.'

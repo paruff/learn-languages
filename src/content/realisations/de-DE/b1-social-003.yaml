@@ -9,9 +9,10 @@ vocabulary:
     gender: neuter
     example: 'Wie fühlst du dich?'
     exampleTranslation: 'How are you feeling?'
+  # REVIEW #316 (B): The example "Ich freue mich darauf." means "I am looking forward to it", not "to be glad". The gloss is a double (a / b). Consider: Ich freue mich sehr darüber.
   - id: de-DE-B1-SOCIAL-003-002
     concept: 'to-be-glad'
-    term: 'freuen'
+    term: 'sich freuen'
     translation: 'to be glad / to be happy'
     partOfSpeech: verb
     gender: n/a
@@ -25,6 +26,7 @@ vocabulary:
     gender: n/a
     example: 'Ich bin etwas traurig.'
     exampleTranslation: 'I am a little sad.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-SOCIAL-003-004
     concept: 'excited'
     term: 'aufgeregt'

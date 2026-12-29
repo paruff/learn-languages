@@ -1,6 +1,7 @@
 nodeId: B2-ARGUE-002
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-002-007
     concept: 'to-justify-the-position'
     term: 'die Position begründen'
@@ -25,6 +26,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist wichtig, Belege vorzulegen, die die Meinung stützen.'
     exampleTranslation: 'It is important to present evidence that supports the opinion.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-002-010
     concept: 'to-present-the-pros-and-cons'
     term: 'das Für und Wider darstellen'

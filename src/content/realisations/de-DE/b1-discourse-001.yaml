@@ -1,11 +1,12 @@
 nodeId: B1-DISCOURSE-001
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): translation "furthermore / besides" differs from the en-GB term "furthermore" (spec C9). Listed in gloss-exceptions.txt, which this audit does not edit: fix both together. Consider: furthermore.
   - id: de-DE-B1-DISCOURSE-001-001
     concept: 'furthermore'
     term: 'außerdem'
     translation: 'furthermore / besides'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Es war teuer. Außerdem war es schlecht.'
     exampleTranslation: 'It was expensive. Furthermore, it was bad.'
@@ -13,7 +14,7 @@ vocabulary:
     concept: 'therefore'
     term: 'deshalb'
     translation: 'therefore'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Es regnete. Deshalb blieb ich zu Hause.'
     exampleTranslation: 'It was raining. Therefore, I stayed home.'
@@ -21,15 +22,16 @@ vocabulary:
     concept: 'nevertheless'
     term: 'trotzdem'
     translation: 'nevertheless'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Es war kalt. Trotzdem ging ich spazieren.'
     exampleTranslation: 'It was cold. Nevertheless, I went for a walk.'
+  # REVIEW #316 (C): translation "however / though" differs from the en-GB term "however" (spec C9). Listed in gloss-exceptions.txt, which this audit does not edit: fix both together. Consider: however.
   - id: de-DE-B1-DISCOURSE-001-004
     concept: 'however'
     term: 'allerdings'
     translation: 'however / though'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Das ist gut. Allerdings gibt es Probleme.'
     exampleTranslation: 'That is good. However, there are problems.'
@@ -45,7 +47,7 @@ vocabulary:
     concept: 'on-the-other-hand'
     term: 'dagegen'
     translation: 'on the other hand'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Hier ist es warm. Dagegen ist es dort kalt.'
     exampleTranslation: 'Here it is warm. On the other hand, it is cold there.'

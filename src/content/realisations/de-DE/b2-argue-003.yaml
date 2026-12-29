@@ -17,6 +17,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist wichtig, die wichtigsten Punkte hervorzuheben.'
     exampleTranslation: 'It is important to highlight the most important points.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-003-009
     concept: 'to-present-relevant-details'
     term: 'relevante Einzelheiten anführen'
@@ -40,7 +41,8 @@ vocabulary:
     partOfSpeech: phrase
     gender: n/a
     example: 'Es ist nützlich, Diskursmarker zu verwenden, um den Text zu ordnen.'
-    exampleTranslation: 'It is useful to use discourse markers to organise.'
+    exampleTranslation: 'It is useful to use discourse markers to organise the text.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-003-012
     concept: 'to-conclude-the-reasoning'
     term: 'die Argumentation abschließen'
