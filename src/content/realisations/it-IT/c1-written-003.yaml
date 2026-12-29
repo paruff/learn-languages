@@ -41,6 +41,7 @@ vocabulary:
     gender: feminine
     example: Le riserve oneste danno credibilità al racconto.
     exampleTranslation: The honest caveats lend credibility to the account.
+  # REVIEW #317 (A): "effetto di un solo respiro" is a literal rendering that does not read as Italian. Consider: (si legge) tutto d'un fiato.
   - id: it-IT-C1-WRITTEN-003-006
     concept: a-one-breath-effect
     term: effetto di un solo respiro

@@ -33,6 +33,7 @@ vocabulary:
     gender: n/a
     example: Ha mostrato riserbo sulle previsioni più ottimistiche.
     exampleTranslation: He showed reserve regarding the most optimistic forecasts.
+  # REVIEW #317 (A): "custodire la propria opinione" is to keep an opinion to oneself, and the example does not make sense; the English concept is itself unclear. Consider: settle the meaning of the concept first.
   - id: it-IT-C1-ARGUE-003-005
     concept: to-guard-one-s-opinion
     term: custodire la propria opinione

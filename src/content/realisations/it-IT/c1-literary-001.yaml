@@ -9,6 +9,7 @@ vocabulary:
     gender: masculine
     example: Il racconto rivela livelli di significato che sfuggono a una prima lettura.
     exampleTranslation: The story reveals layers of meaning that escape a first reading.
+  # REVIEW #317 (C): The usual term is "metafora continuata". Consider: metafora continuata.
   - id: it-IT-C1-LITERARY-001-002
     concept: extended-metaphor
     term: metafora estesa
