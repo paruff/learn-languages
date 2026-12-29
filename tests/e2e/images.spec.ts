@@ -9,8 +9,13 @@ test.describe('card images from the concept index (C7a, #345)', () => {
     await expect(image).toHaveAttribute('alt', /bread/i);
   });
 
-  test('a review card shows the shared image', async ({ page }) => {
+  // Review shows the picture only as a prompt, in "Picture prompt" mode.
+  test('a review picture prompt shows the shared image', async ({ page }) => {
     await page.goto('/learn-languages/en-GB/de-DE/review/?lesson=A1-FOOD-001');
+    const modeToggle = page.locator('#review-recall-mode-toggle');
+    await modeToggle.click();
+    await modeToggle.click();
+    await expect(modeToggle).toHaveText('Picture prompt');
     const image = page.locator('#review-image');
     await expect(image).toBeVisible();
     await expect(image).toHaveAttribute('src', /\/vocab-images\/[a-z]+\.webp$/);
