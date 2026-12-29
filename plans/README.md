@@ -175,6 +175,7 @@ Small bugs and polish without a row (rule 3):
 - #355 say why a word comes back (L23c)
 - #356 public claims match what the site does
 - #357 a separate address for learner feedback (U5)
+- #362 a slow browser install times out Smoke Production (D1, Q5)
 - #340 Playwright Firefox on the owner's Mac
 - #350 Dependabot alerts in dev tooling
 
