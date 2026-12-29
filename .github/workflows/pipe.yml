@@ -187,10 +187,11 @@ jobs:
       # npm ci's lefthook postinstall runs git; the container user doesn't own the checkout.
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - run: npm ci
-      # The image's browsers must match the installed Playwright exactly.
+      # The image's browsers must match the installed Playwright exactly. sort -u: every
+      # image tag in this file (here and smoke-production) has to be that one version.
       - run: |
           v=$(npx playwright --version | awk '{print $2}')
-          img=$(grep -o 'playwright:v[0-9.]*-noble' .github/workflows/pipe.yml | head -1)
+          img=$(grep -o 'playwright:v[0-9.]*-noble' .github/workflows/pipe.yml | sort -u)
           [ "$img" = "playwright:v$v-noble" ] || { echo "Playwright $v does not match image $img: bump the tag in pipe.yml"; exit 1; }
       - uses: actions/download-artifact@v8
         with:
@@ -269,7 +270,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     needs: deploy-production
+    # Same image as e2e-shard: browsers and OS libraries are baked in, so there is no
+    # apt/CDN install step that can run past the timeout.
+    container:
+      image: mcr.microsoft.com/playwright:v1.63.0-noble # keep equal to the locked @playwright/test version
+      options: --ipc=host
     env:
+      HOME: /root
       LIVE_URL: ${{ needs.deploy-production.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
@@ -277,6 +284,8 @@ jobs:
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: 'npm'
+      # npm ci's lefthook postinstall runs git; the container user doesn't own the checkout.
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - run: npm ci
       - uses: actions/download-artifact@v8
         with:
@@ -290,19 +299,29 @@ jobs:
             echo "attempt $i: live page not yet the new build"; sleep 10
           done
           echo "::error::New deploy not served at ${LIVE_URL} after 5 minutes"; exit 1
-      - run: npx playwright install --with-deps chromium
       - name: Playwright smoke (first-run, layout, report, a11y, journey)
         env:
           SMOKE_BASE_URL: ${{ env.LIVE_ORIGIN }}
         run: npx playwright test --project=chromium --project=mobile-chrome first-run layout report a11y journey
       - name: Every internal page URL is live
         run: node scripts/check-links.mjs --live "$LIVE_ORIGIN"
-      - name: Point lighthouserc at the live site
+      # The image has no jq, and its Chromium is not on PATH, where Lighthouse looks.
+      - name: Point Lighthouse at the image's Chromium
         run: |
-          jq --arg o "${LIVE_URL%/learn-languages/}" \
-            'del(.ci.collect.startServerCommand, .ci.collect.startServerReadyPattern)
-             | .ci.collect.url |= map(sub("http://localhost:4321"; $o))' \
-            lighthouserc.json > lighthouserc.live.json
+          echo "CHROME_PATH=$(node -e "console.log(require('@playwright/test').chromium.executablePath())")" >> "$GITHUB_ENV"
+      - name: Point lighthouserc at the live site
+        # Chrome runs as root in the container, so it needs --no-sandbox.
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const { ci } = JSON.parse(fs.readFileSync("lighthouserc.json", "utf8"));
+            delete ci.collect.startServerCommand;
+            delete ci.collect.startServerReadyPattern;
+            ci.collect.url = ci.collect.url.map((u) =>
+              u.replace("http://localhost:4321", process.env.LIVE_ORIGIN));
+            ci.collect.settings = { ...ci.collect.settings, chromeFlags: "--no-sandbox" };
+            fs.writeFileSync("lighthouserc.live.json", JSON.stringify({ ci }, null, 2));
+          '
       - uses: treosh/lighthouse-ci-action@v12
         with:
           configPath: './lighthouserc.live.json'
