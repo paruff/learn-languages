@@ -237,3 +237,33 @@ export function checkImageCredits(
     .sort()
     .map((file) => `missing credit row: ${file}`);
 }
+
+export interface ExampleRef {
+  file: string;
+  nodeId: string;
+  lang: string;
+  items: { id: string; example: string }[];
+}
+
+/**
+ * A non-English `example` identical to an en-GB one in the same node was never translated (#330):
+ * the learner sees English as the corrective sentence, and no cloze card is offered.
+ */
+export function checkTranslatedExamples(refs: ExampleRef[]): string[] {
+  const english = new Map(
+    refs
+      .filter((ref) => ref.lang === GLOSS_LANG)
+      .map((ref) => [ref.nodeId, new Set(ref.items.map((item) => item.example.trim()))])
+  );
+
+  return refs
+    .filter((ref) => ref.lang !== GLOSS_LANG)
+    .flatMap((ref) =>
+      ref.items
+        .filter((item) => english.get(ref.nodeId)?.has(item.example.trim()))
+        .map(
+          (item) =>
+            `${item.id}: example is the ${GLOSS_LANG} sentence, not ${ref.lang} (${ref.file})`
+        )
+    );
+}
