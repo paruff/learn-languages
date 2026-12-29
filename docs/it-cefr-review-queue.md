@@ -19,7 +19,7 @@ Item-by-item audit of every it-IT A1–C2 vocabulary item against its concept, i
 - Each item was read for four things: the `term` has the sense of the `concept`; `translation` is the single en-GB term; `exampleTranslation` translates the Italian `example`; the Italian is correct and plausible for Italy.
 - Grammar points were not audited.
 - No positional drift of the kind reverted in #155 was found.
-- **Most A1 example translations did not translate their Italian example.** 121 of the 157 A1 translations were rewritten. Several named another language or place ("in German", "Fahrrad", "Lisbon"), so they seem to have been written for other sentences. They were visible in lessons and in reviews.
+- **Most A1 example translations did not translate their Italian example.** 121 of the 157 A1 translations were rewritten. Most said something else altogether; the rest added or dropped words. Several named another language or place ("in German", "Fahrrad", "Lisbon"), so they seem to have been written for other sentences. They were visible in lessons and in reviews.
 - 23 nouns have no `gender`. Most carry their article or are plural. They were left as they are.
 - Items not listed here read as correct to the auditor. That is an AI opinion, not a sign-off.
 
