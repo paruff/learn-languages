@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+### Added
+
+- A word shown again in the same review session says why: a new word is back to check you remember it, and a known word is back because you chose Again (L23c, #355).
+
 ### Changed
 
 - "Why this works" and the README now claim only what is true or sourced (#356). The page drops Krashen's "i+1", which had no checked source, and the claim that audio with text is cognitive load theory; says the nine-in-ten figure is the scheduler's target and not measured on learners; lists what the site does not practise; and names its sources. The README no longer calls progress verifiable or the scheduler SM-2.
