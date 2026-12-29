@@ -96,13 +96,13 @@ Also worth doing first, without holding the round: #355 (say why a word comes ba
 
 ### After the first round
 
-The decision rule is in the [learner session protocol](../docs/phase-1-learner-session-protocol.md) and the answer goes on #266. A handful of people shows a direction, not a pass mark.
+The [learner session protocol](../docs/phase-1-learner-session-protocol.md#decision-rule-n--35) says what counts as each verdict, and the answer goes on #266. A handful of people shows a direction, not a pass mark.
 
-| Verdict  | When                                                                                              | What happens next                                                                                                                                                                                                                                |
-| -------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Positive | At least 3 of 5 (or 2 of 3, 3 of 4) finish unaided **and** at least 1 returns on day 2 unprompted | G3 opens. Look at listening cards (row 2.14) early, unless what stopped learners points elsewhere. G4 opens only with 2 week-2 returns. Then offer the site to class teachers and newcomer groups, and add search basics (no spec ID or row yet) |
-| Negative | Fewer than half finish, or nobody returns with every learner reached                              | G3 and G4 stay closed. No new content or features. Fix what stopped people (row 1.3), worst first, rethink the offer from what was seen, and test again. G2 and G5 continue                                                                      |
-| Unclear  | Anything else                                                                                     | Gates stay closed. Fix the friction seen (row 1.3) and run a larger or more targeted round                                                                                                                                                       |
+| Verdict  | What happens next                                                                                                                                                                                                                                |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Positive | G3 opens. Look at listening cards (row 2.14) early, unless what stopped learners points elsewhere. G4 opens only with 2 week-2 returns. Then offer the site to class teachers and newcomer groups, and add search basics (no spec ID or row yet) |
+| Negative | G3 and G4 stay closed. No new content or features. Fix what stopped people (row 1.3), worst first, rethink the offer from what was seen, and test again. G2 and G5 continue                                                                      |
+| Unclear  | Gates stay closed. Fix the friction seen (row 1.3) and run a larger or more targeted round                                                                                                                                                       |
 
 ## G2 Correct content (concept-keyed) — **now, owner exception**
 
