@@ -10,6 +10,7 @@ vocabulary:
     example: 'Genug um den heißen Brei geredet; kommen wir zur Sache.'
     exampleTranslation: "Enough beating about the bush; let's get down to business."
   # REVIEW #307 (B): New term, drafted by an AI model for the corrected concept. Consider: confirm "wie angegossen passen".
+  # REVIEW #316 (B): New term (#307), drafted by an AI model. "wie angegossen passen" is mostly said of clothes. Consider: wie gerufen kommen / perfekt passen.
   - id: de-DE-C1-SPOKEN-002-014
     concept: 'to-fit-perfectly'
     term: 'wie angegossen passen'
@@ -49,6 +50,7 @@ vocabulary:
     gender: n/a
     example: 'Er löste das Problem im Handumdrehen.'
     exampleTranslation: 'He solved the problem in no time at all.'
+  # REVIEW #316 (B): "fehl am Platz sein" means out of place, not "to be a superfluous addition" (a de-DE only concept). Consider: überflüssig sein.
   - id: de-DE-C1-SPOKEN-002-013
     concept: 'to-be-a-superfluous-addition'
     term: 'fehl am Platz sein'

@@ -17,6 +17,7 @@ vocabulary:
     gender: feminine
     example: 'Der Autor stellt Thesen und Antithesen gegenüber, bevor er schließt.'
     exampleTranslation: 'The author confronts theses and antitheses before concluding.'
+  # REVIEW #316 (C): Example says the "Indizienbeweis" does not prove the thesis, though "Beweis" means proof. Consider: Die Indizien legen die These nahe ….
   - id: de-DE-C1-TEXT-004-009
     concept: 'circumstantial-evidence'
     term: 'der Indizienbeweis'

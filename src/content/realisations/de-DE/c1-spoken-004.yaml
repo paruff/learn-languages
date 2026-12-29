@@ -41,6 +41,7 @@ vocabulary:
     gender: n/a
     example: 'Die Absicht der Frage erfassten wir erst am Ende der Rede.'
     exampleTranslation: 'We only grasped the intention of the question at the end of the speech.'
+  # REVIEW #316 (B): "unmarkierte Kommunikation" is a literal rendering, and the concept "unmarked communication" is unclear (no discourse markers?). es-ES rates its version A.
   - id: de-DE-C1-SPOKEN-004-012
     concept: 'unmarked-communication'
     term: 'die unmarkierte Kommunikation'

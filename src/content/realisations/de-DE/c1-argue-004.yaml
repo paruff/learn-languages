@@ -17,6 +17,7 @@ vocabulary:
     gender: n/a
     example: 'Gute Argumentation führt den Leser ganz natürlich zur Schlussfolgerung.'
     exampleTranslation: 'Good argumentation guides the reader naturally towards the conclusion.'
+  # REVIEW #316 (B): "die Gedanken ordnen" is to organise one's thoughts, not "to articulate the ideas". Consider: die Gedanken formulieren.
   - id: de-DE-C1-ARGUE-004-009
     concept: 'to-articulate-the-ideas'
     term: 'die Gedanken ordnen'

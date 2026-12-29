@@ -8,7 +8,8 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: 'Das Gedicht offenbart bei jeder erneuten Lektüre neue Bedeutungsebenen.'
-    exampleTranslation: 'The poem reveals layers of meaning with every re-reading.'
+    exampleTranslation: 'The poem reveals new layers of meaning with every re-reading.'
+  # REVIEW #316 (B): I am not sure "ausgeführte Metapher" is the term for an extended metaphor. Consider: die fortgeführte Metapher.
   - id: de-DE-C1-LITERARY-001-008
     concept: 'extended-metaphor'
     term: 'die ausgeführte Metapher'
@@ -41,6 +42,7 @@ vocabulary:
     gender: n/a
     example: 'Der Autor verwebt die biblischen und maritimen Anspielungen mit Talent.'
     exampleTranslation: 'The author weaves the biblical and maritime references together with talent.'
+  # REVIEW #316 (C): exampleTranslation "with rigour" follows "mit Strenge" literally; both read oddly.
   - id: de-DE-C1-LITERARY-001-012
     concept: 'flavour-of-the-era'
     term: 'das Zeitkolorit'

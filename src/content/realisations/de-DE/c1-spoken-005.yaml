@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Sie kann einen Film schon von Anfang bis Ende ohne Untertitel verfolgen.'
     exampleTranslation: 'She can already follow a film without subtitles from start to finish.'
+  # REVIEW #316 (C): Example "verlangt große Wendigkeit": "Wendigkeit" is mostly said of vehicles. Consider: große geistige Beweglichkeit.
   - id: de-DE-C1-SPOKEN-005-008
     concept: 'fast-paced-dialogue'
     term: 'der schnelle Dialog'

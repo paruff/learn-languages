@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Der Redner arbeitete die Unterthemen mit beneidenswerter Stimmigkeit aus.'
     exampleTranslation: 'The speaker developed the sub-topics with enviable coherence.'
+  # REVIEW #316 (C): exampleTranslation adds "Knowing how to", which the German does not say.
   - id: de-DE-C1-ARGUE-001-008
     concept: 'to-structure-the-presentation'
     term: 'den Vortrag gliedern'

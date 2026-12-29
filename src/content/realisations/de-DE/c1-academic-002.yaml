@@ -41,6 +41,7 @@ vocabulary:
     gender: n/a
     example: 'Man muss die Redezeit einteilen, um das Schlusswort nicht zu hetzen.'
     exampleTranslation: 'It is essential to manage speaking time so as not to rush the conclusion.'
+  # REVIEW #316 (C): Example "indem er ohne Aggression zu widerlegen wusste" is awkward.
   - id: de-DE-C1-ACADEMIC-002-012
     concept: 'to-refute-without-aggression'
     term: 'ohne Aggression widerlegen'
