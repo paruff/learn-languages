@@ -17,6 +17,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ### Fixed
 
+- Italian A1 examples are now translated correctly: the translation was rewritten on 121 of the 157 A1 items, most because it translated a different sentence. In all, 137 it-IT items are corrected, including three misspellings of "parafrasare" and seven genders, and 51 doubtful ones are listed in `docs/it-cefr-review-queue.md`. The audit was done by AI and no Italian speaker has reviewed it (C3, C6, #317).
 - Italian B1 and B2 words now show Italian example sentences: 328 items had the English sentence, and the B2 ones had Portuguese or French as its translation. `validate:content` fails when a non-English example is identical to the en-GB one (C3, L10, L24, #330). The sentences are an AI draft that no speaker has reviewed yet.
 - Progress names one next lesson, the same one as Home and Lessons. The separate "Next up" card, which could point somewhere else, is gone (J1, #353).
 - The Can-Do checklist and level bars on Progress are styled again: each statement's marks sit on their own line, smaller and muted (J3, #339).
