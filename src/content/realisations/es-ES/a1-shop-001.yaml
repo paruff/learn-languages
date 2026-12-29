@@ -9,8 +9,6 @@ vocabulary:
     gender: feminine
     example: 'La tienda cierra a las siete de la tarde.'
     exampleTranslation: 'The shop closes at seven in the evening.'
-    imageUrl: 'loja.webp'
-    imageAlt: 'A small shop storefront with display windows'
   - id: es-ES-A1-SHOP-001-002
     concept: 'money'
     term: 'dinero'
@@ -19,8 +17,6 @@ vocabulary:
     gender: masculine
     example: 'No tengo dinero conmigo.'
     exampleTranslation: 'I do not have money with me.'
-    imageUrl: 'dinheiro.webp'
-    imageAlt: 'A hand holding a fan of 50-euro banknotes'
   - id: es-ES-A1-SHOP-001-003
     concept: 'price'
     term: 'precio'
@@ -29,8 +25,6 @@ vocabulary:
     gender: masculine
     example: '¿Cuál es el precio de este abrigo?'
     exampleTranslation: 'What is the price of this coat?'
-    imageUrl: 'preco.webp'
-    imageAlt: 'Price tag labels on a shelf'
   - id: es-ES-A1-SHOP-001-004
     concept: 'euro'
     term: 'euro'
@@ -39,8 +33,6 @@ vocabulary:
     gender: masculine
     example: 'Cuesta diez euros.'
     exampleTranslation: 'It costs ten euros.'
-    imageUrl: 'euro.webp'
-    imageAlt: 'Euro banknotes and coins of different denominations'
   - id: es-ES-A1-SHOP-001-005
     concept: 'to-pay'
     term: 'pagar'
@@ -48,8 +40,6 @@ vocabulary:
     partOfSpeech: verb
     example: '¿Puedo pagar con tarjeta?'
     exampleTranslation: 'Can I pay by card?'
-    imageUrl: 'pagar.webp'
-    imageAlt: 'A customer paying a cashier at a shop counter'
   - id: es-ES-A1-SHOP-001-006
     concept: 'till'
     term: 'caja'
@@ -58,7 +48,5 @@ vocabulary:
     gender: feminine
     example: 'La cola en la caja es larga.'
     exampleTranslation: 'The queue at the till is long.'
-    imageUrl: 'caixa.webp'
-    imageAlt: 'A supermarket checkout aisle with tills'
 grammar: []
 culturalNotes: 'Small independent shops (tiendas) are common in Spanish town centres alongside supermarkets; asking the price before buying is normal, even in small shops.'

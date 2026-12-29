@@ -9,8 +9,6 @@ vocabulary:
     gender: feminine
     example: 'Estudo na Universidade de Lisboa.'
     exampleTranslation: 'I study at the University of Lisbon.'
-    imageUrl: 'universidade.webp'
-    imageAlt: 'A university campus building illuminated at dusk'
   - id: pt-PT-A2-STUDY-001-002
     concept: 'course'
     term: 'curso'
@@ -28,8 +26,6 @@ vocabulary:
     gender: masculine
     example: 'Tenho um diploma em engenharia.'
     exampleTranslation: 'I have a degree in engineering.'
-    imageUrl: 'diploma.webp'
-    imageAlt: 'A graduation diploma certificate with a cap and ring'
   - id: pt-PT-A2-STUDY-001-004
     concept: 'to-study'
     term: 'estudar'
@@ -46,8 +42,6 @@ vocabulary:
     gender: masculine
     example: 'Tenho um exame na semana seguinte.'
     exampleTranslation: 'I have an exam next week.'
-    imageUrl: 'exame.webp'
-    imageAlt: 'A hand writing on a multiple-choice exam answer sheet'
   # REVIEW #315 (A): "aprovar" is "to approve". A student who passes an exam "passa no exame"; "aprovar no exame" looks like a calque from Spanish. Consider: passar (Espero passar no exame de matemática).
   - id: pt-PT-A2-STUDY-001-006
     concept: 'to-pass'

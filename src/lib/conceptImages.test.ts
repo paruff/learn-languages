@@ -184,41 +184,27 @@ describe('checkConceptImages', () => {
     expect(new Set(concepts).size).toBe(concepts.length);
   });
 
-  it('covers every A2/B1 concrete-noun concept with a concept-image entry', () => {
-    const source = readFileSync('./src/content/concept-images/index.yaml', 'utf-8');
-    const images = parse(source) as ConceptImage[];
-    const ledgerConcepts = new Set(images.map((image) => image.concept));
-    const ledgerFiles = new Set(
-      images.flatMap((image) => [
-        image.file,
-        ...Object.values(image.overrides ?? {}).map((override) => override.file),
-      ])
-    );
-
-    const requiredConcepts = new Set<string>();
-    const requiredFiles = new Set<string>();
-
-    for (const file of readdirSync('./src/content/realisations/pt-PT')) {
-      if (!file.endsWith('.yaml')) continue;
-      const realisation = parse(
-        readFileSync(`./src/content/realisations/pt-PT/${file}`, 'utf-8')
-      ) as {
-        nodeId?: string;
-        vocabulary?: { concept?: string; imageUrl?: string }[];
-      };
-      if (
-        !realisation.nodeId ||
-        (!realisation.nodeId.startsWith('A2-') && !realisation.nodeId.startsWith('B1-'))
-      )
-        continue;
-      for (const item of realisation.vocabulary ?? []) {
-        if (!item.concept || !item.imageUrl) continue;
-        requiredConcepts.add(item.concept);
-        requiredFiles.add(item.imageUrl);
+  it('keeps card images in the index, not in realisations (C7a, #345)', () => {
+    const withOwnImage: string[] = [];
+    for (const lang of readdirSync('./src/content/realisations')) {
+      for (const file of readdirSync(`./src/content/realisations/${lang}`)) {
+        const realisation = parse(
+          readFileSync(`./src/content/realisations/${lang}/${file}`, 'utf-8')
+        ) as { vocabulary?: { imageUrl?: string; imageAlt?: string }[] };
+        if ((realisation.vocabulary ?? []).some((item) => item.imageUrl || item.imageAlt)) {
+          withOwnImage.push(`${lang}/${file}`);
+        }
       }
     }
+    expect(withOwnImage).toEqual([]);
+  });
 
-    expect([...requiredConcepts].filter((concept) => !ledgerConcepts.has(concept))).toEqual([]);
-    expect([...requiredFiles].filter((file) => !ledgerFiles.has(file))).toEqual([]);
+  it('indexes every image file, including both concepts that share the dance photo', () => {
+    const images = parse(
+      readFileSync('./src/content/concept-images/index.yaml', 'utf-8')
+    ) as ConceptImage[];
+    expect(checkConceptImages(images, readdirSync('./public/vocab-images'))).toEqual([]);
+    expect(resolveConceptImage('dance', 'pt-PT', images)?.file).toBe('dancar.webp');
+    expect(resolveConceptImage('to-dance', 'pt-PT', images)?.file).toBe('dancar.webp');
   });
 });

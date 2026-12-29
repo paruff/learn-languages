@@ -9,8 +9,6 @@ vocabulary:
     gender: feminine
     example: 'Tengo dolor de cabeza.'
     exampleTranslation: 'I have a headache.'
-    imageUrl: 'cabeca.webp'
-    imageAlt: 'A mannequin head with long brown hair, seen from the front'
   - id: es-ES-A1-BODY-001-002
     concept: 'hand'
     term: 'mano'
@@ -27,8 +25,6 @@ vocabulary:
     gender: masculine
     example: 'Me duele el pie después de correr.'
     exampleTranslation: 'My foot hurts after running.'
-    imageUrl: 'pe.webp'
-    imageAlt: 'A pair of bare feet standing on a rock outdoors'
   - id: es-ES-A1-BODY-001-004
     concept: 'eye'
     term: 'ojo'
@@ -37,8 +33,6 @@ vocabulary:
     gender: masculine
     example: 'Él tiene los ojos verdes.'
     exampleTranslation: 'He has green eyes.'
-    imageUrl: 'olho.webp'
-    imageAlt: 'An extreme close-up of a human eye with a brown iris'
   - id: es-ES-A1-BODY-001-005
     concept: 'arm'
     term: 'brazo'
@@ -47,8 +41,6 @@ vocabulary:
     gender: masculine
     example: 'Me rompí el brazo el año pasado.'
     exampleTranslation: 'I broke my arm last year.'
-    imageUrl: 'braco.webp'
-    imageAlt: 'An extended human arm and open hand against a plain background'
   - id: es-ES-A1-BODY-001-006
     concept: 'leg'
     term: 'pierna'
