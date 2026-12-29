@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+### Changed
+
+- After a review session, the main button opens the next unstudied lesson, the same one as Continue on Home; Practise more is the second button, and stays the main one when no lesson is left. Before any lesson, "start here" on the review page now opens the first lesson in teaching order (J1, #354).
+
 ### Fixed
 
 - Progress names one next lesson, the same one as Home and Lessons. The separate "Next up" card, which could point somewhere else, is gone (J1, #353).
