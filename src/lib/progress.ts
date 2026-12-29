@@ -15,12 +15,6 @@ export interface LevelProgress {
   percent: number;
 }
 
-export interface NextRecommended {
-  nodeId: string;
-  cefrLevel: string;
-  canDo: string;
-}
-
 // Spec L9 / intent SIG4: mastered = scheduled at least 21 days out.
 export const MASTERED_INTERVAL_DAYS = 21;
 const isMastered = (i: { interval: number }) => i.interval >= MASTERED_INTERVAL_DAYS;
@@ -32,13 +26,7 @@ const LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
  * DOM/storage-free so it's unit-testable; the progress page supplies
  * `repetitions` read from localStorage per item.
  */
-export function computeCefrProgress(
-  items: TrackedItem[],
-  prerequisites: Record<string, string[]> = {}
-): {
-  levels: LevelProgress[];
-  nextRecommended: NextRecommended | null;
-} {
+export function computeCefrProgress(items: TrackedItem[]): { levels: LevelProgress[] } {
   const byLevel = new Map<string, TrackedItem[]>();
   for (const item of items) {
     const bucket = byLevel.get(item.cefrLevel) ?? [];
@@ -57,24 +45,7 @@ export function computeCefrProgress(
     };
   });
 
-  const all = LEVEL_ORDER.flatMap((level) => byLevel.get(level) ?? []);
-  const unmastered = (nodeId: string) => all.find((i) => i.nodeId === nodeId && !isMastered(i));
-  // L12: soft prerequisites. Redirect to the first unmastered prerequisite (transitively); never locks.
-  let nextItem = all.find((item) => !isMastered(item));
-  const seen = new Set<string>();
-  while (nextItem && !seen.has(nextItem.nodeId)) {
-    seen.add(nextItem.nodeId);
-    const pre = (prerequisites[nextItem.nodeId] ?? []).map(unmastered).find(Boolean);
-    if (!pre) break;
-    nextItem = pre;
-  }
-
-  return {
-    levels,
-    nextRecommended: nextItem
-      ? { nodeId: nextItem.nodeId, cefrLevel: nextItem.cefrLevel, canDo: nextItem.canDo }
-      : null,
-  };
+  return { levels };
 }
 
 export interface NodeProgress {

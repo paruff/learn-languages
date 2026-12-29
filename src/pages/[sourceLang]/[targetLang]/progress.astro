@@ -20,9 +20,6 @@ const [items, nodes] = await Promise.all([
 
 const nodeMeta = new Map(nodes.map((n) => [n.data.nodeId, n.data]));
 
-const prerequisites = Object.fromEntries(
-  nodes.map((n) => [n.data.nodeId, n.data.prerequisiteNodes])
-);
 const trackedItems = items
   .filter((item) => nodeMeta.has(item.nodeId))
   .map((item) => {
@@ -54,7 +51,6 @@ const targetName = languageName(targetLang);
   <ContinueCard sourceLang={sourceLang} targetLang={targetLang} lessons={a1Path} />
   <section id="progress-cando" aria-label="What you can do"></section>
   <div id="progress-levels"></div>
-  <p id="progress-next" class="card" hidden></p>
   <p id="progress-calibration" class="card" hidden></p>
 
   <!-- ponytail: English-only tester-facing copy for M1/M2; localise if this outlives the first test rounds. -->
@@ -106,7 +102,7 @@ const targetName = languageName(targetLang);
   <script
     type="application/json"
     id="progress-data"
-    set:html={JSON.stringify({ sourceLang, targetLang, trackedItems, prerequisites })}
+    set:html={JSON.stringify({ sourceLang, targetLang, trackedItems })}
   />
 </BaseLayout>
 
@@ -194,13 +190,10 @@ const targetName = languageName(targetLang);
   }
 
   const dataEl = document.getElementById('progress-data');
-  const { sourceLang, targetLang, trackedItems, prerequisites } = JSON.parse(
-    dataEl?.textContent ?? '{}'
-  ) as {
+  const { sourceLang, targetLang, trackedItems } = JSON.parse(dataEl?.textContent ?? '{}') as {
     sourceLang: string;
     targetLang: string;
     trackedItems: DataItem[];
-    prerequisites: Record<string, string[]>;
   };
 
   const items: TrackedItem[] = trackedItems.map((item) => ({
@@ -208,7 +201,7 @@ const targetName = languageName(targetLang);
     ...loadState(sourceLang, targetLang, 'forward', item.itemId),
   }));
 
-  const { levels, nextRecommended } = computeCefrProgress(items, prerequisites);
+  const { levels } = computeCefrProgress(items);
 
   const masteredLabel = getString(sourceLang, 'progressMastered');
   const levelsEl = document.getElementById('progress-levels')!;
@@ -227,17 +220,8 @@ const targetName = languageName(targetLang);
         .join('')
     : `<p>${getString(sourceLang, 'progressNoContent')}</p>`;
 
-  const nextEl = document.getElementById('progress-next')!;
-  nextEl.textContent = nextRecommended
-    ? format(getString(sourceLang, 'progressNextUp'), {
-        canDo: nextRecommended.canDo,
-        level: levelLabel(sourceLang, nextRecommended.cefrLevel),
-      })
-    : getString(sourceLang, 'progressAllMastered');
-
   // Revealed in the same task that renders the levels above them, so they
   // never shift after first paint (CLS) and stay hidden when JS is unavailable.
-  nextEl.hidden = false;
   document.getElementById('backup')!.hidden = false;
 
   // Safari may delete progress after 7 days away (spec S8): one-time hint when persistence was refused.
@@ -369,7 +353,7 @@ const targetName = languageName(targetLang);
       return;
     }
     statusEl.textContent = format(getString(sourceLang, 'backupImported'), { n: result.count });
-    // Re-render levels/next-up from the restored state.
+    // Re-render the page from the restored state.
     setTimeout(() => window.location.reload(), 1200);
   });
 </script>
