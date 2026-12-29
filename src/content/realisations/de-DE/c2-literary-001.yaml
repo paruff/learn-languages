@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich lese komplexe literarische Texte mit vollem Verständnis.'
     exampleTranslation: 'I read complex literary texts with full comprehension.'
+  # REVIEW #316 (C): "Ich beherrsche die Gegenwartsliteratur" is odd (one masters a skill, not a literature), and the card repeats C2-MEDIATION-002-011. Consider: Ich kenne mich in der Gegenwartsliteratur aus.
   - id: de-DE-C2-LITERARY-001-008
     concept: 'contemporary-literature'
     term: 'die Gegenwartsliteratur'

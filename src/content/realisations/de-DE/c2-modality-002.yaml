@@ -16,7 +16,7 @@ vocabulary:
     partOfSpeech: phrase
     gender: n/a
     example: 'Ich wähle den passenden Stil für Kontext und Publikum.'
-    exampleTranslation: 'I adapt the appropriate style to the context and audience.'
+    exampleTranslation: 'I select the appropriate style for the context and audience.'
   - id: de-DE-C2-MODALITY-002-009
     concept: 'complex-subject'
     term: 'ein komplexes Thema'

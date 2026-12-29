@@ -8,7 +8,7 @@ vocabulary:
     partOfSpeech: phrase
     gender: n/a
     example: 'Ich beherrsche das fortgeschrittene wissenschaftliche Schreiben auf Deutsch.'
-    exampleTranslation: 'I master advanced academic writing in English.'
+    exampleTranslation: 'I master advanced academic writing in German.'
   - id: de-DE-C2-ACADEMIC-001-008
     concept: 'coherent-and-convincing-text'
     term: 'ein stimmiger und überzeugender Text'

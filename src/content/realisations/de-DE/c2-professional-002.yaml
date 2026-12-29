@@ -1,6 +1,7 @@
 nodeId: C2-PROFESSIONAL-002
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (B): "spontane Flüssigkeit": see C2-MODALITY-001-008. Consider: spontaner Redefluss.
   - id: de-DE-C2-PROFESSIONAL-002-007
     concept: 'spontaneous-fluency'
     term: 'spontane Flüssigkeit'
@@ -9,6 +10,7 @@ vocabulary:
     gender: n/a
     example: 'Ich spreche in jedem Kontext spontan und flüssig.'
     exampleTranslation: 'I speak with spontaneous fluency in any context.'
+  # REVIEW #316 (B): "muttersprachlicher Wortschatz" reads as "vocabulary of one's mother tongue" rather than native-like. Consider: Wortschatz auf muttersprachlichem Niveau.
   - id: de-DE-C2-PROFESSIONAL-002-008
     concept: 'native-vocabulary'
     term: 'muttersprachlicher Wortschatz'

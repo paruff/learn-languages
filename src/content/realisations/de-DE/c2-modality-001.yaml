@@ -9,6 +9,7 @@ vocabulary:
     gender: masculine
     example: 'Mein spontaner Ausdruck ist jetzt präzise und flüssig.'
     exampleTranslation: 'My spontaneous expression is now precise and fluent.'
+  # REVIEW #316 (B): "muttersprachliche Flüssigkeit": "Flüssigkeit" for fluency is doubtful. Same in C2-SOCIAL-001-007 and C2-PROFESSIONAL-002-007. Consider: Sprachfluss wie ein Muttersprachler.
   - id: de-DE-C2-MODALITY-001-008
     concept: 'native-fluency'
     term: 'muttersprachliche Flüssigkeit'

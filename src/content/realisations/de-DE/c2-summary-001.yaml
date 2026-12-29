@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich erstelle eine knappe Zusammenfassung umfangreicher Informationen.'
     exampleTranslation: 'I make a concise summary of extensive information.'
+  # REVIEW #316 (C): "erweiterte Quellen" is a literal rendering of "extended sources". Consider: umfangreiche Quellen.
   - id: de-DE-C2-SUMMARY-001-008
     concept: 'extended-sources'
     term: 'erweiterte Quellen'
@@ -17,6 +18,7 @@ vocabulary:
     gender: n/a
     example: 'Ich ziehe erweiterte Quellen heran, um eine getreue Zusammenfassung zu erstellen.'
     exampleTranslation: 'I consult extended sources to produce a faithful summary.'
+  # REVIEW #316 (C): "eine vielfältige Argumentation" mirrors an odd shared gloss ("diversified argumentation"). Same in es-ES.
   - id: de-DE-C2-SUMMARY-001-009
     concept: 'diversified-argumentation'
     term: 'eine vielfältige Argumentation'

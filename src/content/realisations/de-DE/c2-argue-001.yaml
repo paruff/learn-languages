@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich wähle für jeden Gedanken die präziseste Formulierung.'
     exampleTranslation: 'I select the most precise formulation for each idea.'
+  # REVIEW #316 (B): Example "mit natürlicher Flüssigkeit": "Flüssigkeit" mainly means a liquid, not fluency. Consider: ganz natürlich und flüssig.
   - id: de-DE-C2-ARGUE-001-008
     concept: 'range-of-linguistic-means'
     term: 'ein Spektrum sprachlicher Mittel'

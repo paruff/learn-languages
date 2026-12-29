@@ -1,6 +1,7 @@
 nodeId: C2-MEDIATION-001
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): Concept is the noun "effective mediation"; the term is the verb phrase "wirksam vermitteln". Consider: die wirksame Vermittlung.
   - id: de-DE-C2-MEDIATION-001-007
     concept: 'effective-mediation'
     term: 'wirksam vermitteln'
