@@ -7,15 +7,15 @@ vocabulary:
     translation: brief report
     partOfSpeech: phrase
     gender: masculine
-    example: I will make a brief report of my experience.
-    exampleTranslation: I will make a brief report of my experience.
+    example: Farò un breve rapporto sulla mia esperienza.
+    exampleTranslation: I will make a brief report on my experience.
   - id: it-IT-B1-DISCOURSE-005-002
     concept: to-summarise-the-facts
     term: riassumere i fatti
     translation: to summarise the facts
     partOfSpeech: phrase
     gender: n/a
-    example: It is important to summarise the main facts.
+    example: È importante riassumere i fatti principali.
     exampleTranslation: It is important to summarise the main facts.
   - id: it-IT-B1-DISCOURSE-005-003
     concept: to-describe-the-situation
@@ -23,15 +23,15 @@ vocabulary:
     translation: to describe the situation
     partOfSpeech: phrase
     gender: n/a
-    example: I will describe the situation in detail.
-    exampleTranslation: I will describe the situation in detail.
+    example: Ora vorrei descrivere la situazione in dettaglio.
+    exampleTranslation: Now I would like to describe the situation in detail.
   - id: it-IT-B1-DISCOURSE-005-004
     concept: to-do-an-analysis
     term: fare un'analisi
     translation: to do an analysis
     partOfSpeech: phrase
     gender: feminine
-    example: We need to do a careful analysis.
+    example: Dobbiamo fare un'analisi attenta.
     exampleTranslation: We need to do a careful analysis.
   - id: it-IT-B1-DISCOURSE-005-005
     concept: to-draw-conclusions
@@ -39,16 +39,16 @@ vocabulary:
     translation: to draw conclusions
     partOfSpeech: phrase
     gender: n/a
-    example: Let us draw conclusions based on the data.
-    exampleTranslation: Let us draw conclusions based on the data.
+    example: Cerchiamo di trarre conclusioni basate sui dati.
+    exampleTranslation: Let us try to draw conclusions based on the data.
   - id: it-IT-B1-DISCOURSE-005-006
     concept: to-present-recommendations
     term: presentare raccomandazioni
     translation: to present recommendations
     partOfSpeech: phrase
     gender: n/a
-    example: I will present recommendations for improvement.
-    exampleTranslation: I will present recommendations for improvement.
+    example: Vorrei presentare raccomandazioni per migliorare.
+    exampleTranslation: I would like to present recommendations for improvement.
 grammar:
   - id: B1-GRAMMAR-014
     point: Report structure with logical flow

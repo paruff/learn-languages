@@ -7,7 +7,7 @@ vocabulary:
     translation: connected text
     partOfSpeech: phrase
     gender: masculine
-    example: I will write a connected text about my experience.
+    example: Scriverò un testo collegato sulla mia esperienza.
     exampleTranslation: I will write a connected text about my experience.
   - id: it-IT-B1-TEXT-004-002
     concept: familiar-topic
@@ -15,31 +15,31 @@ vocabulary:
     translation: familiar topic
     partOfSpeech: phrase
     gender: masculine
-    example: I prefer to write about familiar topics.
-    exampleTranslation: I prefer to write about familiar topics.
+    example: Preferisco scrivere di un argomento familiare.
+    exampleTranslation: I prefer to write about a familiar topic.
   - id: it-IT-B1-TEXT-004-003
     concept: to-describe-experiences
     term: descrivere esperienze
     translation: to describe experiences
     partOfSpeech: phrase
     gender: n/a
-    example: I like to describe my travel experiences.
-    exampleTranslation: I like to describe my travel experiences.
+    example: Mi piace descrivere esperienze di viaggio.
+    exampleTranslation: I like to describe travel experiences.
   - id: it-IT-B1-TEXT-004-004
     concept: to-express-impressions
     term: esprimere impressioni
     translation: to express impressions
     partOfSpeech: phrase
     gender: n/a
-    example: It is important to express my impressions clearly.
-    exampleTranslation: It is important to express my impressions clearly.
+    example: È importante esprimere impressioni con chiarezza.
+    exampleTranslation: It is important to express impressions clearly.
   - id: it-IT-B1-TEXT-004-005
     concept: to-use-connectors
     term: usare i connettori
     translation: to use connectors
     partOfSpeech: phrase
     gender: n/a
-    example: I need to use connectors to organise the text.
+    example: Devo usare i connettori per organizzare il testo.
     exampleTranslation: I need to use connectors to organise the text.
   - id: it-IT-B1-TEXT-004-006
     concept: to-rewrite-the-text
@@ -47,8 +47,8 @@ vocabulary:
     translation: to rewrite the text
     partOfSpeech: phrase
     gender: n/a
-    example: I will rewrite the text to improve clarity.
-    exampleTranslation: I will rewrite the text to improve clarity.
+    example: Voglio riscrivere il testo per renderlo più chiaro.
+    exampleTranslation: I want to rewrite the text to make it clearer.
 grammar:
   - id: B1-GRAMMAR-018
     point: Cohesive writing with discourse markers

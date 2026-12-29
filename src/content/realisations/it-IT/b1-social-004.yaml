@@ -7,23 +7,23 @@ vocabulary:
     translation: to invite opinion
     partOfSpeech: phrase
     gender: n/a
-    example: I would like to invite your opinion on this topic.
-    exampleTranslation: I would like to invite your opinion on this topic.
+    example: Vorrei invitare un'opinione su questo tema.
+    exampleTranslation: I would like to invite an opinion on this topic.
   - id: it-IT-B1-SOCIAL-004-002
     concept: to-react-to-news
     term: reagire alle notizie
     translation: to react to news
     partOfSpeech: phrase
     gender: n/a
-    example: How did you react to the news about the weather?
-    exampleTranslation: How did you react to the news about the weather?
+    example: Come hai fatto a reagire alle notizie sul tempo con tanta calma?
+    exampleTranslation: How did you manage to react to the news about the weather so calmly?
   - id: it-IT-B1-SOCIAL-004-003
     concept: to-change-the-subject-politely
     term: cambiare argomento in modo educato
     translation: to change the subject politely
     partOfSpeech: phrase
     gender: n/a
-    example: We can change the subject politely if you prefer.
+    example: Se preferisci, possiamo cambiare argomento in modo educato.
     exampleTranslation: We can change the subject politely if you prefer.
   - id: it-IT-B1-SOCIAL-004-004
     concept: to-follow-up
@@ -31,7 +31,7 @@ vocabulary:
     translation: to follow up
     partOfSpeech: phrase
     gender: n/a
-    example: I would like to follow up on what was said earlier.
+    example: Vorrei fare seguito a quanto detto prima.
     exampleTranslation: I would like to follow up on what was said earlier.
   - id: it-IT-B1-SOCIAL-004-005
     concept: to-find-common-ground
@@ -39,7 +39,7 @@ vocabulary:
     translation: to find common ground
     partOfSpeech: phrase
     gender: n/a
-    example: It is important to find common ground in a discussion.
+    example: È importante trovare un punto in comune in una discussione.
     exampleTranslation: It is important to find common ground in a discussion.
   - id: it-IT-B1-SOCIAL-004-006
     concept: to-conclude-the-conversation
@@ -47,8 +47,8 @@ vocabulary:
     translation: to conclude the conversation
     partOfSpeech: phrase
     gender: n/a
-    example: Shall we conclude the conversation for now?
-    exampleTranslation: Shall we conclude the conversation for now?
+    example: Per ora possiamo concludere la conversazione?
+    exampleTranslation: Can we conclude the conversation for now?
 grammar:
   - id: B1-GRAMMAR-005
     point: Discourse management phrases

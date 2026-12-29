@@ -7,7 +7,7 @@ vocabulary:
     translation: opinion article
     partOfSpeech: phrase
     gender: masculine
-    example: I read an opinion article about the future of work.
+    example: Ho letto un articolo di opinione sul futuro del lavoro.
     exampleTranslation: I read an opinion article about the future of work.
   - id: it-IT-B1-OPINION-004-002
     concept: to-write-about
@@ -15,15 +15,15 @@ vocabulary:
     translation: to write about
     partOfSpeech: phrase
     gender: n/a
-    example: I am going to write about the importance of education.
-    exampleTranslation: I am going to write about the importance of education.
+    example: Voglio scrivere di scuola e del suo valore.
+    exampleTranslation: I want to write about school and its value.
   - id: it-IT-B1-OPINION-004-003
     concept: to-express-my-position
     term: esprimere la mia posizione
     translation: to express my position
     partOfSpeech: phrase
     gender: n/a
-    example: It is important to express my position clearly.
+    example: È importante esprimere la mia posizione con chiarezza.
     exampleTranslation: It is important to express my position clearly.
   - id: it-IT-B1-OPINION-004-004
     concept: to-support-my-opinion
@@ -31,7 +31,7 @@ vocabulary:
     translation: to support my opinion
     partOfSpeech: phrase
     gender: n/a
-    example: I need to support my opinion with facts.
+    example: Devo sostenere la mia opinione con i fatti.
     exampleTranslation: I need to support my opinion with facts.
   - id: it-IT-B1-OPINION-004-005
     concept: current-events
@@ -39,7 +39,7 @@ vocabulary:
     translation: current events
     partOfSpeech: noun
     gender: feminine
-    example: I follow current events daily.
+    example: Seguo gli eventi attuali ogni giorno.
     exampleTranslation: I follow current events daily.
   - id: it-IT-B1-OPINION-004-006
     concept: the-media
@@ -47,7 +47,7 @@ vocabulary:
     translation: the media
     partOfSpeech: phrase
     gender: masculine
-    example: The media are important for democracy.
+    example: I media sono importanti per la democrazia.
     exampleTranslation: The media are important for democracy.
 grammar:
   - id: B1-GRAMMAR-009

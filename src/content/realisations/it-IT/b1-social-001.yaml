@@ -7,15 +7,15 @@ vocabulary:
     translation: Excuse me, can you help me?
     partOfSpeech: phrase
     gender: n/a
-    example: Excuse me, can you help me find the metro?
-    exampleTranslation: Excuse me, can you help me find the metro?
+    example: Scusi, mi può aiutare? Cerco la metropolitana.
+    exampleTranslation: Excuse me, can you help me? I am looking for the metro.
   - id: it-IT-B1-SOCIAL-001-002
     concept: pardon-me
     term: mi scusi
     translation: Pardon me
     partOfSpeech: phrase
     gender: n/a
-    example: Pardon me, where is the train station?
+    example: Mi scusi, dov'è la stazione dei treni?
     exampleTranslation: Pardon me, where is the train station?
   - id: it-IT-B1-SOCIAL-001-003
     concept: to-talk-about
@@ -23,15 +23,15 @@ vocabulary:
     translation: to talk about
     partOfSpeech: verb
     gender: n/a
-    example: I would like to talk about Portuguese culture.
-    exampleTranslation: I would like to talk about Portuguese culture.
+    example: Vorrei parlare di cultura italiana.
+    exampleTranslation: I would like to talk about Italian culture.
   - id: it-IT-B1-SOCIAL-001-004
     concept: the-conversation-was-interesting
     term: la conversazione è stata interessante
     translation: the conversation was interesting
     partOfSpeech: phrase
     gender: n/a
-    example: The conversation was very interesting, thank you.
+    example: La conversazione è stata interessante, grazie.
     exampleTranslation: The conversation was very interesting, thank you.
   - id: it-IT-B1-SOCIAL-001-005
     concept: in-my-experience
@@ -39,15 +39,15 @@ vocabulary:
     translation: in my experience
     partOfSpeech: phrase
     gender: n/a
-    example: In my experience, Portuguese people are very friendly.
-    exampleTranslation: In my experience, Portuguese people are very friendly.
+    example: In mia esperienza, gli italiani sono molto cordiali.
+    exampleTranslation: In my experience, Italians are very friendly.
   - id: it-IT-B1-SOCIAL-001-006
     concept: it-depends-on-the-circumstances
     term: dipende dalle circostanze
     translation: it depends on the circumstances
     partOfSpeech: phrase
     gender: n/a
-    example: It depends on the circumstances, but I usually help.
+    example: Dipende dalle circostanze, ma di solito do una mano.
     exampleTranslation: It depends on the circumstances, but I usually help.
 grammar:
   - id: B1-GRAMMAR-001

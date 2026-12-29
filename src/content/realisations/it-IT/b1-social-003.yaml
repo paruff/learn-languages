@@ -7,39 +7,39 @@ vocabulary:
     translation: to feel
     partOfSpeech: verb
     gender: n/a
-    example: I feel very good when I am with my friends.
-    exampleTranslation: I feel very good when I am with my friends.
+    example: Comincio a sentire il calore dell'amicizia quando sono con i miei amici.
+    exampleTranslation: I start to feel the warmth of friendship when I am with my friends.
   - id: it-IT-B1-SOCIAL-003-002
     concept: to-express-feelings
     term: esprimere i sentimenti
     translation: to express feelings
     partOfSpeech: phrase
     gender: n/a
-    example: It is important to express our feelings.
-    exampleTranslation: It is important to express our feelings.
+    example: È importante esprimere i sentimenti.
+    exampleTranslation: It is important to express feelings.
   - id: it-IT-B1-SOCIAL-003-003
     concept: to-agree-with
     term: essere d'accordo con
     translation: to agree with
     partOfSpeech: phrase
     gender: n/a
-    example: I completely agree with your opinion.
-    exampleTranslation: I completely agree with your opinion.
+    example: Devo essere d'accordo con la tua opinione.
+    exampleTranslation: I have to agree with your opinion.
   - id: it-IT-B1-SOCIAL-003-004
     concept: to-disagree-politely
     term: essere in disaccordo in modo educato
     translation: to disagree politely
     partOfSpeech: phrase
     gender: n/a
-    example: I understand your point, but I disagree politely.
-    exampleTranslation: I understand your point, but I disagree politely.
+    example: Si può essere in disaccordo in modo educato.
+    exampleTranslation: It is possible to disagree politely.
   - id: it-IT-B1-SOCIAL-003-005
     concept: to-show-interest
     term: mostrare interesse
     translation: to show interest
     partOfSpeech: phrase
     gender: n/a
-    example: It is good to show interest when someone tells us something.
+    example: È bene mostrare interesse quando qualcuno ci racconta qualcosa.
     exampleTranslation: It is good to show interest when someone tells us something.
   - id: it-IT-B1-SOCIAL-003-006
     concept: to-share-my-perspective
@@ -47,7 +47,7 @@ vocabulary:
     translation: to share my perspective
     partOfSpeech: phrase
     gender: n/a
-    example: I would like to share my perspective on this topic.
+    example: Vorrei condividere la mia prospettiva su questo tema.
     exampleTranslation: I would like to share my perspective on this topic.
 grammar:
   - id: B1-GRAMMAR-004

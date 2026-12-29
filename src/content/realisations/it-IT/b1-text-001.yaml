@@ -7,15 +7,15 @@ vocabulary:
     translation: factual article
     partOfSpeech: phrase
     gender: masculine
-    example: I read a factual article about the Portuguese economy.
-    exampleTranslation: I read a factual article about the Portuguese economy.
+    example: Ho letto un articolo di attualità sull'economia italiana.
+    exampleTranslation: I read a current-affairs article about the Italian economy.
   - id: it-IT-B1-TEXT-001-002
     concept: topic-of-interest
     term: argomento di interesse
     translation: topic of interest
     partOfSpeech: phrase
     gender: masculine
-    example: I found an article about a topic of interest.
+    example: Ho trovato un articolo su un argomento di interesse.
     exampleTranslation: I found an article about a topic of interest.
   - id: it-IT-B1-TEXT-001-003
     concept: to-understand-the-text
@@ -23,7 +23,7 @@ vocabulary:
     translation: to understand the text
     partOfSpeech: phrase
     gender: n/a
-    example: I can understand the text without a dictionary.
+    example: Riesco a capire il testo senza dizionario.
     exampleTranslation: I can understand the text without a dictionary.
   - id: it-IT-B1-TEXT-001-004
     concept: to-identify-main-ideas
@@ -31,7 +31,7 @@ vocabulary:
     translation: to identify main ideas
     partOfSpeech: phrase
     gender: n/a
-    example: It is important to identify the main ideas.
+    example: È importante individuare le idee principali.
     exampleTranslation: It is important to identify the main ideas.
   - id: it-IT-B1-TEXT-001-005
     concept: to-extract-information
@@ -39,15 +39,15 @@ vocabulary:
     translation: to extract information
     partOfSpeech: phrase
     gender: n/a
-    example: I need to extract relevant information.
-    exampleTranslation: I need to extract relevant information.
+    example: Devo estrarre informazioni utili.
+    exampleTranslation: I need to extract useful information.
   - id: it-IT-B1-TEXT-001-006
     concept: to-read-carefully
     term: leggere attentamente
     translation: to read carefully
     partOfSpeech: phrase
     gender: n/a
-    example: You need to read carefully to understand.
+    example: Bisogna leggere attentamente per capire.
     exampleTranslation: You need to read carefully to understand.
 grammar:
   - id: B1-GRAMMAR-015
