@@ -41,6 +41,7 @@ vocabulary:
     gender: n/a
     example: 'Das ist eine persönliche Erfahrung.'
     exampleTranslation: 'That is a personal experience.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-TEXT-005-006
     concept: 'answer'
     term: 'Antwort'

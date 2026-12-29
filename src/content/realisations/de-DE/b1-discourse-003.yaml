@@ -25,7 +25,7 @@ vocabulary:
     gender: n/a
     example: 'Er war krank. Folglich konnte er nicht kommen.'
     exampleTranslation: 'He was sick. Consequently, he could not come.'
-  # REVIEW #316 (B): The example does not use the term "führen zu" (it uses "verursacht"), and rain "causing the traffic" is odd. Consider: Der starke Regen führte zu Staus.
+  # REVIEW #316 (B): The example does not use the term "führen zu" (it uses "verursacht"), and rain "causing the traffic" is odd. The gloss is also a double (a / b). Consider: Der starke Regen führte zu Staus.
   - id: de-DE-B1-DISCOURSE-003-004
     concept: 'to-lead-to'
     term: 'führen zu'

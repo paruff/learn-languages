@@ -1,6 +1,7 @@
 nodeId: B1-DISCOURSE-004
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-DISCOURSE-004-001
     concept: 'narrative'
     term: 'Erzählung'
@@ -17,7 +18,7 @@ vocabulary:
     gender: feminine
     example: 'Die Zeitfolge ist wichtig.'
     exampleTranslation: 'The temporal sequence is important.'
-  # REVIEW #316 (B): Term is the noun "Geschehen" (what is going on) glossed "events / occurrences"; the example uses the verb "geschehen" instead. Consider: die Ereignisse, with a new example.
+  # REVIEW #316 (B): Term is the noun "Geschehen" (what is going on) glossed "events / occurrences"; the example uses the verb "geschehen" instead. The gloss is also a double (a / b). Consider: die Ereignisse, with a new example.
   - id: de-DE-B1-DISCOURSE-004-003
     concept: 'events'
     term: 'Geschehen'
@@ -26,6 +27,7 @@ vocabulary:
     gender: neuter
     example: 'Was ist geschehen?'
     exampleTranslation: 'What happened?'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-DISCOURSE-004-004
     concept: 'to-describe'
     term: 'schildern'

@@ -33,6 +33,7 @@ vocabulary:
     gender: n/a
     example: 'Der Text ist zusammenhängend geschrieben.'
     exampleTranslation: 'The text is written coherently.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-TEXT-004-005
     concept: 'context'
     term: 'Zusammenhang'
@@ -41,6 +42,7 @@ vocabulary:
     gender: masculine
     example: 'Der Zusammenhang ist klar.'
     exampleTranslation: 'The context is clear.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-TEXT-004-006
     concept: 'to-write'
     term: 'verfassen'

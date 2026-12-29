@@ -41,6 +41,7 @@ vocabulary:
     gender: n/a
     example: 'Ich denke, das ist eine gute Idee.'
     exampleTranslation: 'I think that is a good idea.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-OPINION-001-006
     concept: 'reasoning'
     term: 'Begründung'

@@ -17,6 +17,7 @@ vocabulary:
     gender: neuter
     example: 'Das Thema war interessant.'
     exampleTranslation: 'The topic was interesting.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-SOCIAL-002-003
     concept: 'to-tell'
     term: 'erzählen'

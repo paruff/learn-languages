@@ -26,9 +26,10 @@ vocabulary:
     gender: n/a
     example: 'Ich lade dich zum Kaffee ein.'
     exampleTranslation: 'I invite you for coffee.'
+  # REVIEW #316 (A): "unterhalten" without "sich" means to entertain or to maintain; "to converse" is "sich unterhalten", as the example has it. Consider: sich unterhalten.
   - id: de-DE-B1-SOCIAL-004-004
     concept: 'to-converse'
-    term: 'sich unterhalten'
+    term: 'unterhalten'
     translation: 'to converse'
     partOfSpeech: verb
     gender: n/a

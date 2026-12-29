@@ -17,6 +17,7 @@ vocabulary:
     gender: masculine
     example: 'Die Fachbegriffe waren schwer zu verstehen.'
     exampleTranslation: 'The technical terms were difficult to understand.'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-TEXT-003-003
     concept: 'instruction'
     term: 'Anleitung'
@@ -33,14 +34,16 @@ vocabulary:
     gender: feminine
     example: 'Wie lautet Ihre Berufsbezeichnung?'
     exampleTranslation: 'What is your job title?'
+  # REVIEW #316 (C): Example "In welchem Arbeitsbereich tätig?" has no verb or subject; acceptable on a form, odd as a spoken question. Consider: In welchem Arbeitsbereich sind Sie tätig?.
   - id: de-DE-B1-TEXT-003-005
     concept: 'field-of-work'
     term: 'Arbeitsbereich'
     translation: 'field of work'
     partOfSpeech: noun
     gender: masculine
-    example: 'In welchem Arbeitsbereich sind Sie tätig?'
+    example: 'In welchem Arbeitsbereich tätig?'
     exampleTranslation: 'In which field are you active?'
+  # REVIEW #316 (C): translation is a double ("a / b") and en-GB has no term for this concept. Choose one.
   - id: de-DE-B1-TEXT-003-006
     concept: 'to-check'
     term: 'prüfen'
