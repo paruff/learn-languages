@@ -9,8 +9,6 @@ vocabulary:
     gender: feminine
     example: 'A loja fecha às sete da tarde.'
     exampleTranslation: 'The shop closes at seven in the evening.'
-    imageUrl: 'loja.webp'
-    imageAlt: 'A small shop storefront with display windows'
   - id: pt-PT-A1-SHOP-001-002
     concept: 'money'
     term: 'dinheiro'
@@ -19,8 +17,6 @@ vocabulary:
     gender: masculine
     example: 'Não tenho dinheiro comigo.'
     exampleTranslation: 'I do not have money with me.'
-    imageUrl: 'dinheiro.webp'
-    imageAlt: 'A hand holding a fan of 50-euro banknotes'
   - id: pt-PT-A1-SHOP-001-003
     concept: 'price'
     term: 'preço'
@@ -29,8 +25,6 @@ vocabulary:
     gender: masculine
     example: 'Qual é o preço deste casaco?'
     exampleTranslation: 'What is the price of this coat?'
-    imageUrl: 'preco.webp'
-    imageAlt: 'Price tag labels on a shelf'
   - id: pt-PT-A1-SHOP-001-004
     concept: 'euro'
     term: 'euro'
@@ -39,8 +33,6 @@ vocabulary:
     gender: masculine
     example: 'Custa dez euros.'
     exampleTranslation: 'It costs ten euros.'
-    imageUrl: 'euro.webp'
-    imageAlt: 'Euro banknotes and coins of different denominations'
   - id: pt-PT-A1-SHOP-001-005
     concept: 'to-pay'
     term: 'pagar'
@@ -48,8 +40,6 @@ vocabulary:
     partOfSpeech: verb
     example: 'Posso pagar com cartão?'
     exampleTranslation: 'Can I pay by card?'
-    imageUrl: 'pagar.webp'
-    imageAlt: 'A customer paying a cashier at a shop counter'
   - id: pt-PT-A1-SHOP-001-006
     concept: 'till'
     term: 'caixa'
@@ -58,7 +48,5 @@ vocabulary:
     gender: feminine
     example: 'A fila na caixa é longa.'
     exampleTranslation: 'The queue at the till is long.'
-    imageUrl: 'caixa.webp'
-    imageAlt: 'A supermarket checkout aisle with tills'
 grammar: []
 culturalNotes: 'Small independent shops (lojas) are common in Portuguese town centres alongside supermarkets; asking the price before buying is normal, even in small shops.'

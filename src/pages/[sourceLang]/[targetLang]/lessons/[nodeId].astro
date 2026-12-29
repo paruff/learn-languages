@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 import { withBase } from '../../../../lib/urls';
 import { exercisesForTarget } from '../../../../lib/exerciseLang';
 import { getAvailablePairs } from '../../../../lib/pairLoader';
+import { attachImages } from '../../../../lib/conceptImages';
 import { splitAtTerm } from '../../../../lib/glossText';
 import { getSkillIcon } from '../../../../lib/skillIcon';
 import { getString, type StringKey } from '../../../../lib/strings';
@@ -62,6 +63,8 @@ export async function getStaticPaths() {
 const { sourceLang, targetLang, nodeId } = Astro.params;
 const { node, source, target, hasExercises, nextNodeId } = Astro.props;
 const sourceByConcept = new Map(source.vocabulary.map((v) => [v.concept, v]));
+const images = (await getCollection('concept-images')).map((entry) => entry.data);
+const vocabulary = attachImages(target.vocabulary, targetLang, images);
 ---
 
 <BaseLayout
@@ -96,15 +99,15 @@ const sourceByConcept = new Map(source.vocabulary.map((v) => [v.concept, v]));
     <h2>Vocabulary</h2>
     <ul class="vocab-list">
       {
-        target.vocabulary.map((targetItem) => {
+        vocabulary.map((targetItem) => {
           const sourceItem = sourceByConcept.get(targetItem.concept);
           return (
             <li class="vocab-item">
-              {targetItem.imageUrl && (
+              {targetItem.image && (
                 <img
                   class="vocab-item__image"
-                  src={withBase(`/vocab-images/${targetItem.imageUrl}`)}
-                  alt={targetItem.imageAlt}
+                  src={withBase(`/vocab-images/${targetItem.image.file}`)}
+                  alt={targetItem.image.alt}
                   width="96"
                   height="96"
                   loading="lazy"

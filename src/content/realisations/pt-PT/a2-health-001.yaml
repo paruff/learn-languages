@@ -9,8 +9,6 @@ vocabulary:
     gender: masculine
     example: 'Preciso de ir ao médico.'
     exampleTranslation: 'I need to go to the doctor.'
-    imageUrl: 'medico.webp'
-    imageAlt: 'A female doctor listening to a patient with a stethoscope'
   - id: pt-PT-A2-HEALTH-001-002
     concept: 'illness'
     term: 'doença'
@@ -43,8 +41,6 @@ vocabulary:
     gender: feminine
     example: 'Vou à farmácia buscar o medicamento.'
     exampleTranslation: "I'm going to the pharmacy to get the medicine."
-    imageUrl: 'farmacia.webp'
-    imageAlt: 'The interior of a pharmacy shop with shelves of products'
   - id: pt-PT-A2-HEALTH-001-006
     concept: 'appointment'
     term: 'consulta'

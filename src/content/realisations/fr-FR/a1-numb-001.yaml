@@ -8,8 +8,6 @@ vocabulary:
     partOfSpeech: adjective
     example: "J'ai un frère."
     exampleTranslation: 'I have one brother.'
-    imageUrl: 'um.webp'
-    imageAlt: 'A large red number 1 shaped as a birthday candle'
   - id: fr-FR-A1-NUMB-001-002
     concept: 'two'
     term: 'Deux'
@@ -17,8 +15,6 @@ vocabulary:
     partOfSpeech: adjective
     example: 'Il y a deux chats.'
     exampleTranslation: 'There are two cats.'
-    imageUrl: 'dois.webp'
-    imageAlt: 'A large red number 2 shaped as a birthday candle'
   - id: fr-FR-A1-NUMB-001-003
     concept: 'three'
     term: 'Trois'
@@ -26,8 +22,6 @@ vocabulary:
     partOfSpeech: adjective
     example: 'Je voudrais trois cafés.'
     exampleTranslation: 'I would like three coffees.'
-    imageUrl: 'tres.webp'
-    imageAlt: 'A large red number 3 shaped as a birthday candle'
   - id: fr-FR-A1-NUMB-001-004
     concept: 'ten'
     term: 'Dix'

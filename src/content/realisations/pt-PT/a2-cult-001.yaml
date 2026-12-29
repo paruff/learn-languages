@@ -33,8 +33,6 @@ vocabulary:
     gender: feminine
     example: 'A música portuguesa é muito bonita.'
     exampleTranslation: 'Portuguese music is very beautiful.'
-    imageUrl: 'musica.webp'
-    imageAlt: 'A handwritten sheet of musical notation'
   - id: pt-PT-A2-CULT-001-005
     concept: 'dance'
     term: 'dança'
@@ -43,8 +41,6 @@ vocabulary:
     gender: feminine
     example: 'A dança tradicional é bonita de ver.'
     exampleTranslation: 'The traditional dance is beautiful to watch.'
-    imageUrl: 'dancar.webp'
-    imageAlt: 'People dancing together in a dance studio'
   # REVIEW #315 (C): The example "A festa popular" is a public festival, not the "party" of the gloss. Consider: an example about a party.
   - id: pt-PT-A2-CULT-001-006
     concept: 'party'
@@ -54,8 +50,6 @@ vocabulary:
     gender: feminine
     example: 'A festa popular é muito animada.'
     exampleTranslation: 'The popular festival is very lively.'
-    imageUrl: 'festa.webp'
-    imageAlt: 'A birthday party table with balloons and a cake'
 grammar:
   - id: pt-PT-A2-CULT-001-G01
     point: 'describing cultural events'

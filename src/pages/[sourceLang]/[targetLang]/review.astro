@@ -6,6 +6,7 @@ import { getCollection } from 'astro:content';
 import { getString } from '../../../lib/strings';
 import { withBase } from '../../../lib/urls';
 import { orderLessons } from '../../../lib/path';
+import { attachImages } from '../../../lib/conceptImages';
 
 export async function getStaticPaths() {
   const pairs = await getAvailablePairs();
@@ -14,25 +15,19 @@ export async function getStaticPaths() {
 
 const { sourceLang, targetLang } = Astro.params;
 // The review script reads only these fields; the rest of the pair would bloat every page.
-const side = ({
+const side = ({ id, term, example, exampleTranslation }: VocabularyPairItem) => ({
   id,
   term,
-  imageUrl,
-  imageAlt,
-  example,
-  exampleTranslation,
-}: VocabularyPairItem) => ({
-  id,
-  term,
-  imageUrl,
-  imageAlt,
   example,
   exampleTranslation,
 });
-const items = (await loadPair(sourceLang, targetLang)).map((i) => ({
+const images = (await getCollection('concept-images')).map((entry) => entry.data);
+const pairs = attachImages(await loadPair(sourceLang, targetLang), targetLang, images);
+const items = pairs.map((i) => ({
   nodeId: i.nodeId,
   source: side(i.source),
   target: side(i.target),
+  image: i.image && { file: i.image.file, alt: i.image.alt },
 }));
 const targetName = languageName(targetLang);
 // First grammar point per node in the target language — shown as corrective
@@ -449,8 +444,6 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
   interface PairSide {
     id: string;
     term: string;
-    imageUrl?: string;
-    imageAlt?: string;
     example: string;
     exampleTranslation: string;
   }
@@ -459,6 +452,7 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
     nodeId: string;
     source: PairSide;
     target: PairSide;
+    image?: { file: string; alt: string };
   }
 
   const dataEl = document.getElementById('review-data');
@@ -637,16 +631,6 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
   function backLang(): string {
     return direction === 'forward' ? targetLang : sourceLang;
   }
-  // The image lives on whichever side of the pair happens to have one (in
-  // practice the target-language vocabulary item) — independent of which
-  // side is currently "front" vs "back", since it's a memory cue for the
-  // concept, not tied to review direction.
-  function imageOf(item: PairItem): PairSide | undefined {
-    if (item.source.imageUrl) return item.source;
-    if (item.target.imageUrl) return item.target;
-    return undefined;
-  }
-
   function updateDirectionToggle(): void {
     directionToggle.textContent =
       direction === 'forward'
@@ -730,10 +714,10 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
       current: reviewed + 1,
       total: reviewed + queue.length,
     });
-    const image = imageOf(item);
-    if (image?.imageUrl) {
-      imageEl.src = withBase(`/vocab-images/${image.imageUrl}`);
-      imageEl.alt = image.imageAlt ?? '';
+    const image = item.image;
+    if (image) {
+      imageEl.src = withBase(`/vocab-images/${image.file}`);
+      imageEl.alt = image.alt;
       imageEl.hidden = false;
     } else {
       imageEl.hidden = true;
@@ -751,7 +735,7 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
       .querySelectorAll('[data-suggested]')
       .forEach((b) => b.removeAttribute('data-suggested'));
 
-    const picturePrompt = recallMode === 'picture' && !!image?.imageUrl;
+    const picturePrompt = recallMode === 'picture' && !!image;
     if (recallMode === 'type') {
       revealBtn.hidden = true;
       typeFormEl.hidden = false;
