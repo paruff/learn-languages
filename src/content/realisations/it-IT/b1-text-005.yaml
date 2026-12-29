@@ -7,7 +7,7 @@ vocabulary:
     translation: formal letter
     partOfSpeech: phrase
     gender: feminine
-    example: I need to write a formal letter to the employer.
+    example: Devo scrivere una lettera formale al datore di lavoro.
     exampleTranslation: I need to write a formal letter to the employer.
   - id: it-IT-B1-TEXT-005-002
     concept: professional-email
@@ -15,7 +15,7 @@ vocabulary:
     translation: professional email
     partOfSpeech: phrase
     gender: masculine
-    example: I sent a professional email to the colleague.
+    example: Ho inviato un'e-mail professionale al collega.
     exampleTranslation: I sent a professional email to the colleague.
   - id: it-IT-B1-TEXT-005-003
     concept: greeting
@@ -23,7 +23,7 @@ vocabulary:
     translation: greeting
     partOfSpeech: noun
     gender: feminine
-    example: The greeting should be appropriate to the context.
+    example: Il saluto deve essere adatto al contesto.
     exampleTranslation: The greeting should be appropriate to the context.
   - id: it-IT-B1-TEXT-005-004
     concept: farewell
@@ -31,23 +31,23 @@ vocabulary:
     translation: farewell
     partOfSpeech: noun
     gender: feminine
-    example: I used a formal farewell in the letter.
-    exampleTranslation: I used a formal farewell in the letter.
+    example: Ho usato un saluto finale formale nella lettera.
+    exampleTranslation: I used a formal closing in the letter.
   - id: it-IT-B1-TEXT-005-005
     concept: courtesy-formula
     term: formula di cortesia
     translation: courtesy formula
     partOfSpeech: phrase
     gender: feminine
-    example: Courtesy formulas are important in formal writing.
-    exampleTranslation: Courtesy formulas are important in formal writing.
+    example: Una formula di cortesia è importante nella scrittura formale.
+    exampleTranslation: A courtesy formula is important in formal writing.
   - id: it-IT-B1-TEXT-005-006
     concept: to-sign-the-email
     term: firmare l'e-mail
     translation: to sign the email
     partOfSpeech: phrase
     gender: n/a
-    example: I did not forget to sign the email.
+    example: Non ho dimenticato di firmare l'e-mail.
     exampleTranslation: I did not forget to sign the email.
 grammar:
   - id: B1-GRAMMAR-019

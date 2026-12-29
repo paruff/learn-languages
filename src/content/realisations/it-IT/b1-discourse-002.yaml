@@ -7,7 +7,7 @@ vocabulary:
     translation: following
     partOfSpeech: phrase
     gender: n/a
-    example: Following the meeting, we made a decision.
+    example: In seguito alla riunione, abbiamo preso una decisione.
     exampleTranslation: Following the meeting, we made a decision.
   - id: it-IT-B1-DISCOURSE-002-002
     concept: after-that
@@ -15,7 +15,7 @@ vocabulary:
     translation: after that
     partOfSpeech: phrase
     gender: n/a
-    example: After that, we went to dinner.
+    example: Dopo di ciò siamo andati a cena.
     exampleTranslation: After that, we went to dinner.
   - id: it-IT-B1-DISCOURSE-002-003
     concept: first-of-all
@@ -23,7 +23,7 @@ vocabulary:
     translation: first of all
     partOfSpeech: phrase
     gender: n/a
-    example: First of all, I want to thank everyone for being here.
+    example: Prima di tutto, voglio ringraziare tutti di essere qui.
     exampleTranslation: First of all, I want to thank everyone for being here.
   - id: it-IT-B1-DISCOURSE-002-004
     concept: meanwhile
@@ -31,7 +31,7 @@ vocabulary:
     translation: meanwhile
     partOfSpeech: phrase
     gender: n/a
-    example: Meanwhile, the situation improved.
+    example: Nel frattempo, la situazione è migliorata.
     exampleTranslation: Meanwhile, the situation improved.
   - id: it-IT-B1-DISCOURSE-002-005
     concept: next
@@ -39,7 +39,7 @@ vocabulary:
     translation: next
     partOfSpeech: phrase
     gender: n/a
-    example: Next, we presented the results.
+    example: Successivamente abbiamo presentato i risultati.
     exampleTranslation: Next, we presented the results.
   - id: it-IT-B1-DISCOURSE-002-006
     concept: finally
@@ -47,7 +47,7 @@ vocabulary:
     translation: finally
     partOfSpeech: phrase
     gender: n/a
-    example: Finally, we reached a conclusion.
+    example: Infine siamo arrivati a una conclusione.
     exampleTranslation: Finally, we reached a conclusion.
 grammar:
   - id: B1-GRAMMAR-011

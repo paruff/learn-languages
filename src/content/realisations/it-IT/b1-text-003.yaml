@@ -7,7 +7,7 @@ vocabulary:
     translation: technical information
     partOfSpeech: phrase
     gender: feminine
-    example: I can understand simple technical information.
+    example: Riesco a capire informazioni tecniche semplici.
     exampleTranslation: I can understand simple technical information.
   - id: it-IT-B1-TEXT-003-002
     concept: professional-field
@@ -15,7 +15,7 @@ vocabulary:
     translation: professional field
     partOfSpeech: phrase
     gender: feminine
-    example: I work in a specific professional field.
+    example: Lavoro in un campo professionale specifico.
     exampleTranslation: I work in a specific professional field.
   - id: it-IT-B1-TEXT-003-003
     concept: instruction-manual
@@ -23,7 +23,7 @@ vocabulary:
     translation: instruction manual
     partOfSpeech: phrase
     gender: masculine
-    example: I read the computer instruction manual.
+    example: Leggo il manuale di istruzioni del computer.
     exampleTranslation: I read the computer instruction manual.
   - id: it-IT-B1-TEXT-003-004
     concept: technical-report
@@ -31,7 +31,7 @@ vocabulary:
     translation: technical report
     partOfSpeech: phrase
     gender: masculine
-    example: I need to write a technical report.
+    example: Devo scrivere un rapporto tecnico.
     exampleTranslation: I need to write a technical report.
   - id: it-IT-B1-TEXT-003-005
     concept: specific-terminology
@@ -39,7 +39,7 @@ vocabulary:
     translation: specific terminology
     partOfSpeech: phrase
     gender: feminine
-    example: The specific terminology is difficult to understand.
+    example: La terminologia specifica è difficile da capire.
     exampleTranslation: The specific terminology is difficult to understand.
   - id: it-IT-B1-TEXT-003-006
     concept: to-consult-references
@@ -47,7 +47,7 @@ vocabulary:
     translation: to consult references
     partOfSpeech: phrase
     gender: n/a
-    example: It is useful to consult references to understand the text.
+    example: È utile consultare le fonti per capire il testo.
     exampleTranslation: It is useful to consult references to understand the text.
 grammar:
   - id: B1-GRAMMAR-017

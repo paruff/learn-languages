@@ -7,48 +7,48 @@ vocabulary:
     translation: 'to depart from the script'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'The speaker departed from the script to address a question.'
-    exampleTranslation: "L'orateur s'est écarté du texte préparé pour répondre à une question."
+    example: 'L’oratore ha dovuto allontanarsi dallo script per rispondere a una domanda.'
+    exampleTranslation: 'The speaker had to depart from the script to address a question.'
   - id: it-IT-B2-SPOKEN-005-002
     concept: 'to-improvise'
     term: 'improvvisare'
     translation: 'to improvise'
     partOfSpeech: 'verb'
     gender: 'n/a'
-    example: 'She had to improvise when the audience asked unexpected questions.'
-    exampleTranslation: "Elle a dû improviser quand l'auditoire a posé des questions inattendues."
+    example: 'Ha dovuto improvvisare quando il pubblico ha fatto domande inaspettate.'
+    exampleTranslation: 'She had to improvise when the audience asked unexpected questions.'
   - id: it-IT-B2-SPOKEN-005-003
     concept: 'to-follow-up-on-a-point'
     term: 'approfondire un punto'
     translation: 'to follow up on a point'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'He followed up on the point raised by a listener.'
-    exampleTranslation: 'Il a repris le point soulevé par un auditeur.'
+    example: 'Ha voluto approfondire un punto sollevato da un ascoltatore.'
+    exampleTranslation: 'He wanted to follow up on a point raised by a listener.'
   - id: it-IT-B2-SPOKEN-005-004
     concept: 'to-adapt-spontaneously'
     term: 'adattarsi spontaneamente'
     translation: 'to adapt spontaneously'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'The presenter adapted spontaneously to the audience reaction.'
-    exampleTranslation: "Le présentateur s'est adapté spontanément à la réaction du public."
+    example: 'Il presentatore ha saputo adattarsi spontaneamente alla reazione del pubblico.'
+    exampleTranslation: 'The presenter managed to adapt spontaneously to the audience reaction.'
   - id: it-IT-B2-SPOKEN-005-005
     concept: 'to-engage-with-the-audience'
     term: 'coinvolgere il pubblico'
     translation: 'to engage with the audience'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'Good speakers engage with their audience naturally.'
-    exampleTranslation: 'De bons orateurs interagissent naturellement avec leur auditoire.'
+    example: 'I bravi oratori sanno coinvolgere il pubblico con naturalezza.'
+    exampleTranslation: 'Good speakers engage with their audience naturally.'
   - id: it-IT-B2-SPOKEN-005-006
     concept: 'to-think-on-one-s-feet'
     term: 'ragionare sul momento'
     translation: "to think on one's feet"
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'You need to think on your feet during Q&A sessions.'
-    exampleTranslation: 'Il faut réagir vite pendant les sessions de questions-réponses.'
+    example: 'Nelle sessioni di domande e risposte bisogna ragionare sul momento.'
+    exampleTranslation: 'You need to think on your feet during Q&A sessions.'
 grammar:
   - id: it-IT-B2-SPOKEN-005-G01
     point: 'Discourse markers for spontaneous adaptation'

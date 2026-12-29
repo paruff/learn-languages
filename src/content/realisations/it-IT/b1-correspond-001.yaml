@@ -6,41 +6,41 @@ vocabulary:
     term: una lettera personale
     translation: a personal letter
     partOfSpeech: phrase
-    example: She writes a personal letter every month.
+    example: Scrive una lettera personale ogni mese.
     exampleTranslation: She writes a personal letter every month.
   - id: it-IT-B1-CORRESPOND-001-002
     concept: a-pen-friend
     term: un amico epistolare
     translation: a pen friend
     partOfSpeech: phrase
-    example: I have a pen friend in Lyon.
+    example: Ho un amico epistolare a Lione.
     exampleTranslation: I have a pen friend in Lyon.
   - id: it-IT-B1-CORRESPOND-001-003
     concept: to-keep-up-a-correspondence
     term: mantenere una corrispondenza
     translation: to keep up a correspondence
     partOfSpeech: phrase
-    example: They kept up a correspondence for years.
-    exampleTranslation: They kept up a correspondence for years.
+    example: Sono riusciti a mantenere una corrispondenza per anni.
+    exampleTranslation: They managed to keep up a correspondence for years.
   - id: it-IT-B1-CORRESPOND-001-004
     concept: wishes
     term: desideri
     translation: wishes
     partOfSpeech: noun
-    example: The letter expressed her wishes for the future.
+    example: La lettera esprimeva i suoi desideri per il futuro.
     exampleTranslation: The letter expressed her wishes for the future.
   - id: it-IT-B1-CORRESPOND-001-005
     concept: to-give-news
     term: dare notizie
     translation: to give news
     partOfSpeech: phrase
-    example: He wrote to give news after the move.
+    example: Ha scritto per dare notizie dopo il trasloco.
     exampleTranslation: He wrote to give news after the move.
   - id: it-IT-B1-CORRESPOND-001-006
     concept: feelings
     term: sentimenti
     translation: feelings
     partOfSpeech: noun
-    example: The e-mail shared her feelings about the change.
+    example: L'e-mail parlava dei suoi sentimenti riguardo al cambiamento.
     exampleTranslation: The e-mail shared her feelings about the change.
 grammar: []

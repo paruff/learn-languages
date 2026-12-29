@@ -7,15 +7,15 @@ vocabulary:
     translation: news
     partOfSpeech: noun
     gender: feminine
-    example: I read an interesting news article in the newspaper.
-    exampleTranslation: I read an interesting news article in the newspaper.
+    example: Ho letto notizie interessanti sul giornale.
+    exampleTranslation: I read some interesting news in the newspaper.
   - id: it-IT-B1-TEXT-002-002
     concept: news-summary
     term: riassunto delle notizie
     translation: news summary
     partOfSpeech: phrase
     gender: masculine
-    example: The news summary is very clear.
+    example: Il riassunto delle notizie è molto chiaro.
     exampleTranslation: The news summary is very clear.
   - id: it-IT-B1-TEXT-002-003
     concept: main-headline
@@ -23,7 +23,7 @@ vocabulary:
     translation: main headline
     partOfSpeech: phrase
     gender: masculine
-    example: The main headline caught my attention.
+    example: Il titolo principale ha attirato la mia attenzione.
     exampleTranslation: The main headline caught my attention.
   - id: it-IT-B1-TEXT-002-004
     concept: to-read-quickly
@@ -31,7 +31,7 @@ vocabulary:
     translation: to read quickly
     partOfSpeech: phrase
     gender: n/a
-    example: I can read quickly to find the information.
+    example: So leggere rapidamente per trovare le informazioni.
     exampleTranslation: I can read quickly to find the information.
   - id: it-IT-B1-TEXT-002-005
     concept: to-underline-key-words
@@ -39,7 +39,7 @@ vocabulary:
     translation: to underline key words
     partOfSpeech: phrase
     gender: n/a
-    example: I like to underline key words when I read.
+    example: Mi piace sottolineare le parole chiave quando leggo.
     exampleTranslation: I like to underline key words when I read.
   - id: it-IT-B1-TEXT-002-006
     concept: to-make-notes
@@ -47,7 +47,7 @@ vocabulary:
     translation: to make notes
     partOfSpeech: phrase
     gender: n/a
-    example: It is useful to make notes while I read.
+    example: È utile prendere appunti mentre leggo.
     exampleTranslation: It is useful to make notes while I read.
 grammar:
   - id: B1-GRAMMAR-016

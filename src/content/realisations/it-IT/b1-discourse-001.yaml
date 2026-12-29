@@ -7,7 +7,7 @@ vocabulary:
     translation: furthermore
     partOfSpeech: phrase
     gender: n/a
-    example: Furthermore, the product quality is excellent.
+    example: Inoltre, la qualità del prodotto è eccellente.
     exampleTranslation: Furthermore, the product quality is excellent.
   - id: it-IT-B1-DISCOURSE-001-002
     concept: however
@@ -15,7 +15,7 @@ vocabulary:
     translation: however
     partOfSpeech: phrase
     gender: n/a
-    example: However, there are some exceptions to consider.
+    example: Tuttavia, ci sono alcune eccezioni da considerare.
     exampleTranslation: However, there are some exceptions to consider.
   - id: it-IT-B1-DISCOURSE-001-003
     concept: on-the-other-hand
@@ -23,7 +23,7 @@ vocabulary:
     translation: on the other hand
     partOfSpeech: phrase
     gender: n/a
-    example: On the other hand, the benefits are significant.
+    example: D'altra parte, i vantaggi sono notevoli.
     exampleTranslation: On the other hand, the benefits are significant.
   - id: it-IT-B1-DISCOURSE-001-004
     concept: although
@@ -31,7 +31,7 @@ vocabulary:
     translation: although
     partOfSpeech: conjunction
     gender: n/a
-    example: Although it is difficult, it is worth trying.
+    example: Sebbene sia difficile, vale la pena provare.
     exampleTranslation: Although it is difficult, it is worth trying.
   - id: it-IT-B1-DISCOURSE-001-005
     concept: therefore
@@ -39,7 +39,7 @@ vocabulary:
     translation: therefore
     partOfSpeech: phrase
     gender: n/a
-    example: Therefore, we should act quickly.
+    example: Dobbiamo quindi agire in fretta.
     exampleTranslation: Therefore, we should act quickly.
   - id: it-IT-B1-DISCOURSE-001-006
     concept: despite
@@ -47,7 +47,7 @@ vocabulary:
     translation: despite
     partOfSpeech: phrase
     gender: n/a
-    example: Despite the rain, we went out for a walk.
+    example: Nonostante la pioggia, siamo usciti a fare una passeggiata.
     exampleTranslation: Despite the rain, we went out for a walk.
 grammar:
   - id: B1-GRAMMAR-010

@@ -7,7 +7,9 @@ import {
   checkConcepts,
   checkPairAlignment,
   checkImageCredits,
+  checkTranslatedExamples,
   type ConceptRef,
+  type ExampleRef,
   type RealisationRef,
   type VocabularyRef,
 } from '../src/lib/contentIntegrity.ts';
@@ -80,6 +82,25 @@ function loadConceptRefs(dir: string): ConceptRef[] {
   });
 }
 
+function loadExampleRefs(dir: string): ExampleRef[] {
+  return findYamlFiles(dir).map((file) => {
+    const data = parse(readFileSync(file, 'utf-8')) as {
+      nodeId?: string;
+      lang?: string;
+      vocabulary?: { id?: string; example?: string }[];
+    };
+    return {
+      file,
+      nodeId: data?.nodeId ?? '',
+      lang: data?.lang ?? '',
+      items: (data?.vocabulary ?? []).map((item) => ({
+        id: item.id ?? '',
+        example: item.example ?? '',
+      })),
+    };
+  });
+}
+
 function loadImageRefs(dir: string): string[] {
   const files: string[] = [];
   for (const file of findYamlFiles(dir)) {
@@ -138,6 +159,16 @@ if (conceptErrors.length > 0 || alignmentErrors.length > 0) {
   for (const line of alignmentErrors) console.error(`  ${line}`);
   globalThis.process.exit(1);
 }
+
+const exampleErrors = checkTranslatedExamples(
+  existsOrEmpty(realisationsDir) ? loadExampleRefs(realisationsDir) : []
+);
+if (exampleErrors.length > 0) {
+  console.error('\nContent integrity check FAILED (untranslated examples, spec C3):');
+  for (const line of exampleErrors) console.error(`  ${line}`);
+  globalThis.process.exit(1);
+}
+console.log('Example language check passed.');
 
 // Every image referenced from content must exist and carry a credit row.
 // Orphan files are allowed: the legacy `imageUrl` items were sourced before the
