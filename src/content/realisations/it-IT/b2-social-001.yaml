@@ -9,6 +9,7 @@ vocabulary:
     gender: 'n/a'
     example: 'Possiamo approfondire la discussione su questo tema?'
     exampleTranslation: 'Can we deepen the discussion about this topic?'
+  # REVIEW #317 (C): "mantenere la conversazione" lacks "viva". Consider: mantenere viva la conversazione.
   - id: it-IT-B2-SOCIAL-001-002
     concept: 'to-keep-the-conversation-going'
     term: 'mantenere la conversazione'

@@ -33,6 +33,7 @@ vocabulary:
     gender: n/a
     example: Nella pratica le cose sono diverse.
     exampleTranslation: In practice, things are different.
+  # REVIEW #317 (A): "in mia esperienza" is a calque of the English. Consider: nella mia esperienza / per esperienza.
   - id: it-IT-B1-DISCOURSE-004-005
     concept: in-my-experience
     term: in mia esperienza

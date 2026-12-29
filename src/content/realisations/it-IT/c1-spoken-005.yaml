@@ -41,6 +41,7 @@ vocabulary:
     gender: masculine
     example: Il gergo e le espressioni quotidiane compaiono senza preavviso.
     exampleTranslation: Slang and everyday expressions appear without warning.
+  # REVIEW #317 (C): The example does not contain "interpretare il tono".
   - id: it-IT-C1-SPOKEN-005-006
     concept: to-interpret-the-tone
     term: interpretare il tono

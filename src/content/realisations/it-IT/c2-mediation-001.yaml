@@ -1,6 +1,7 @@
 nodeId: C2-MEDIATION-001
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (C): The example uses "intermediario efficace", not the term "mediazione efficace".
   - id: it-IT-C2-MEDIATION-001-001
     concept: effective-mediation
     term: 'mediazione efficace'

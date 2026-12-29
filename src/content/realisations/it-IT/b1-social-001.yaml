@@ -32,7 +32,8 @@ vocabulary:
     partOfSpeech: phrase
     gender: n/a
     example: La conversazione è stata interessante, grazie.
-    exampleTranslation: The conversation was very interesting, thank you.
+    exampleTranslation: The conversation was interesting, thank you.
+  # REVIEW #317 (A): "in mia esperienza" is a calque of the English. Consider: nella mia esperienza / per esperienza.
   - id: it-IT-B1-SOCIAL-001-005
     concept: in-my-experience
     term: in mia esperienza

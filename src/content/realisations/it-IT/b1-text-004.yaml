@@ -1,6 +1,7 @@
 nodeId: B1-TEXT-004
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (B): "testo collegato" reads as "linked text". Consider: testo coeso.
   - id: it-IT-B1-TEXT-004-001
     concept: connected-text
     term: testo collegato

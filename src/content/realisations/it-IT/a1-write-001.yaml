@@ -8,40 +8,41 @@ vocabulary:
     partOfSpeech: adjective
     gender: masculine
     example: Caro amico, come stai?
-    exampleTranslation: Dear Claire, here is a photo of my town.
+    exampleTranslation: Dear friend, how are you?
   - id: it-IT-A1-WRITE-001-002
     concept: here-is
     term: ecco
     translation: Here is…
     partOfSpeech: phrase
     example: Ecco la mia foto.
-    exampleTranslation: Here is my new address.
+    exampleTranslation: Here is my photo.
   - id: it-IT-A1-WRITE-001-003
     concept: i-live-in
     term: abito a
     translation: I live in…
     partOfSpeech: phrase
     example: Abito a Firenze.
-    exampleTranslation: I live in Bristol.
+    exampleTranslation: I live in Florence.
+  # REVIEW #317 (A): The gloss is "He/She is … years old" but the term "lui" is only "he". Consider: ha … anni (new ID).
   - id: it-IT-A1-WRITE-001-004
     concept: he
     term: lui
     translation: He/She is … years old
     partOfSpeech: pronoun
     example: Lui è il mio amico.
-    exampleTranslation: She is twelve years old.
+    exampleTranslation: He is my friend.
   - id: it-IT-A1-WRITE-001-005
     concept: see-you-soon
     term: a presto
     translation: See you soon
     partOfSpeech: phrase
     example: A presto, ci vediamo presto.
-    exampleTranslation: See you soon, see you on Sunday!
+    exampleTranslation: See you soon, we'll meet again soon.
   - id: it-IT-A1-WRITE-001-006
     concept: best-wishes
     term: un caro saluto
     translation: Best wishes
     partOfSpeech: phrase
     example: Un caro saluto e a presto.
-    exampleTranslation: Best wishes, Anna.
+    exampleTranslation: Best wishes, and see you soon.
 grammar: []

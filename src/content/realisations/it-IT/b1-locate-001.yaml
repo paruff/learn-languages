@@ -1,6 +1,7 @@
 nodeId: B1-LOCATE-001
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (A): "scansionare" is to scan with a scanner, not to look through a text for information. Consider: scorrere un testo.
   - id: it-IT-B1-LOCATE-001-001
     concept: to-scan-a-text
     term: scansionare un testo

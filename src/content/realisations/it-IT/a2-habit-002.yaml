@@ -29,6 +29,7 @@ vocabulary:
     partOfSpeech: adverb
     example: Sono ancora stanco dopo il lavoro.
     exampleTranslation: I am still tired after work.
+  # REVIEW #317 (C): "L'attività preferita" has no "my", though the translation does. Consider: La mia attività preferita è il nuoto.
   - id: it-IT-A2-HABIT-002-005
     concept: activity
     term: attività

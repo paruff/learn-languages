@@ -35,7 +35,7 @@ vocabulary:
     exampleTranslation: It is important to listen actively when someone is speaking.
   - id: it-IT-B1-SOCIAL-002-005
     concept: to-rephrase-what-was-heard
-    term: paraffrare ciò che è stato ascoltato
+    term: parafrasare ciò che è stato ascoltato
     translation: to rephrase what was heard
     partOfSpeech: phrase
     gender: n/a

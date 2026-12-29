@@ -15,7 +15,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Il mio cognome è Rossi.
-    exampleTranslation: My surname is Silva.
+    exampleTranslation: My surname is Rossi.
   - id: it-IT-A1-FORM-001-003
     concept: nationality
     term: nazionalità
@@ -23,7 +23,7 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: La mia nazionalità è italiana.
-    exampleTranslation: 'Nationality: British.'
+    exampleTranslation: 'My nationality is Italian.'
   - id: it-IT-A1-FORM-001-004
     concept: address
     term: indirizzo
@@ -31,12 +31,12 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Il suo indirizzo è via Roma 12.
-    exampleTranslation: Please write your address in the box below.
+    exampleTranslation: Your address is 12 Via Roma.
   - id: it-IT-A1-FORM-001-005
     concept: date-of-birth
     term: data di nascita
     translation: Date of birth
     partOfSpeech: phrase
     example: 'Data di nascita: 15/03/1992.'
-    exampleTranslation: 'Date of birth: 12/05/1990.'
+    exampleTranslation: 'Date of birth: 15/03/1992.'
 grammar: []

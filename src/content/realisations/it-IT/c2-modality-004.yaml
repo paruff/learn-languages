@@ -33,6 +33,7 @@ vocabulary:
     gender: n/a
     example: 'So ricostruire argomentazioni complesse in modo coerente.'
     exampleTranslation: 'I can reconstruct complex arguments in a coherent way.'
+  # REVIEW #317 (C): The example uses "con agio", not the term "lettura agevole".
   - id: it-IT-C2-MODALITY-004-005
     concept: reading-with-ease
     term: 'lettura agevole'

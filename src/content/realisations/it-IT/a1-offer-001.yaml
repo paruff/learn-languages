@@ -7,14 +7,14 @@ vocabulary:
     translation: Would you like...?
     partOfSpeech: phrase
     example: Vorresti un tè?
-    exampleTranslation: Would you like a coffee?
+    exampleTranslation: Would you like a tea?
   - id: it-IT-A1-OFFER-001-002
     concept: shall-we
     term: andiamo?
     translation: Shall we...?
     partOfSpeech: phrase
     example: Andiamo a mangiare?
-    exampleTranslation: Shall we go to the cinema?
+    exampleTranslation: Shall we go and eat?
   - id: it-IT-A1-OFFER-001-003
     concept: do-you-want
     term: vuoi?
@@ -22,6 +22,7 @@ vocabulary:
     partOfSpeech: phrase
     example: Vuoi venire con me?
     exampleTranslation: Do you want to come along?
+  # REVIEW #317 (C): The term is the noun "invito" but the example uses the verb "ti invito". Consider: Grazie per l'invito.
   - id: it-IT-A1-OFFER-001-004
     concept: invitation
     term: invito
@@ -29,19 +30,19 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Ti invito a cena.
-    exampleTranslation: Thank you very much for the invitation.
+    exampleTranslation: I'm inviting you to dinner.
   - id: it-IT-A1-OFFER-001-005
     concept: to-offer
     term: offrire
     translation: to offer
     partOfSpeech: verb
     example: Posso offrirti un drink?
-    exampleTranslation: Can I offer you something?
+    exampleTranslation: Can I offer you a drink?
   - id: it-IT-A1-OFFER-001-006
     concept: gladly
     term: volentieri
     translation: gladly
     partOfSpeech: adverb
     example: Volentieri, grazie.
-    exampleTranslation: Yes, with pleasure!
+    exampleTranslation: With pleasure, thank you.
 grammar: []

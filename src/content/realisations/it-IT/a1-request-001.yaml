@@ -7,42 +7,42 @@ vocabulary:
     translation: Can you help me?
     partOfSpeech: phrase
     example: Mi può aiutare, per favore?
-    exampleTranslation: Excuse me, can you help me?
+    exampleTranslation: Can you help me, please?
   - id: it-IT-A1-REQUEST-001-002
     concept: i-would-like
     term: vorrei
     translation: I would like...
     partOfSpeech: phrase
     example: Vorrei un tavolo per due.
-    exampleTranslation: I would like to order a coffee.
+    exampleTranslation: I would like a table for two.
   - id: it-IT-A1-REQUEST-001-003
     concept: please
     term: per favore
     translation: Please
     partOfSpeech: phrase
     example: Per favore, mi dia un tavolo.
-    exampleTranslation: A water, please.
+    exampleTranslation: Please give me a table.
   - id: it-IT-A1-REQUEST-001-004
     concept: thank-you
     term: grazie
     translation: Thank you
     partOfSpeech: phrase
     example: Grazie mille per l’aiuto.
-    exampleTranslation: Thank you for your help.
+    exampleTranslation: Thank you very much for your help.
   - id: it-IT-A1-REQUEST-001-005
     concept: may-i
     term: posso
     translation: May I...?
     partOfSpeech: phrase
     example: Posso sedermi qui?
-    exampleTranslation: May I pass?
+    exampleTranslation: May I sit here?
   - id: it-IT-A1-REQUEST-001-006
     concept: can-you-repeat-that-please
     term: può ripetere per favore?
     translation: Can you repeat that, please?
     partOfSpeech: phrase
     example: Può ripetere per favore?
-    exampleTranslation: Can you say that more slowly, please?
+    exampleTranslation: Can you repeat that, please?
   - concept: could-you
     term: Potresti...?
     translation: Could you...?

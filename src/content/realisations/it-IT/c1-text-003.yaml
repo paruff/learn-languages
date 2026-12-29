@@ -41,6 +41,7 @@ vocabulary:
     gender: feminine
     example: La posizione estetica dell'autore divide la critica.
     exampleTranslation: The author's aesthetic stance divides the critics.
+  # REVIEW #317 (C): "Lusophone flavour" is a Portuguese-specific concept that teaches little about Italian; it is in the shared inventory, so it affects every language.
   - id: it-IT-C1-TEXT-003-006
     concept: lusophone-flavour
     term: sapore lusofono

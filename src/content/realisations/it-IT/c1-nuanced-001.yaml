@@ -16,7 +16,7 @@ vocabulary:
     partOfSpeech: phrase
     gender: n/a
     example: Mentre la conversazione si scaldava, ha calibrato il linguaggio per non ferire.
-    exampleTranslation: As the conversation heated up, he fine-tunes his language so as not to hurt.
+    exampleTranslation: As the conversation heated up, he fine-tuned his language so as not to hurt.
   - id: it-IT-C1-NUANCED-001-003
     concept: to-tread-carefully
     term: andare con i piedi di piombo
@@ -24,7 +24,7 @@ vocabulary:
     partOfSpeech: phrase
     gender: n/a
     example: Nei dibattiti in famiglia è saggio andare con i piedi di piombo.
-    exampleTranslation: In family debates, it is wise to tread carefully when touching the matter.
+    exampleTranslation: In family debates, it is wise to tread carefully.
   - id: it-IT-C1-NUANCED-001-004
     concept: sensitive-matter
     term: questione delicata

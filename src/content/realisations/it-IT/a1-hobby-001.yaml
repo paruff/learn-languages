@@ -8,7 +8,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Gioco a calcio il sabato.
-    exampleTranslation: I like to play football on Sundays.
+    exampleTranslation: I play football on Saturdays.
   - id: it-IT-A1-HOBBY-001-002
     concept: music
     term: musica
@@ -16,7 +16,7 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: Ascolto musica ogni giorno.
-    exampleTranslation: She listens to music every night.
+    exampleTranslation: I listen to music every day.
   - id: it-IT-A1-HOBBY-001-003
     concept: book
     term: libro
@@ -32,7 +32,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Vado al cinema il venerdì.
-    exampleTranslation: Shall we go to the cinema on Saturday?
+    exampleTranslation: I go to the cinema on Fridays.
   - id: it-IT-A1-HOBBY-001-005
     concept: beach
     term: spiaggia
@@ -40,7 +40,7 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: Mi piace andare in spiaggia.
-    exampleTranslation: In summer I go to the beach every day.
+    exampleTranslation: I like going to the beach.
   - id: it-IT-A1-HOBBY-001-006
     concept: to-dance
     term: ballare

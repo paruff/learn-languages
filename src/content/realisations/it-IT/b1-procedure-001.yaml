@@ -29,6 +29,7 @@ vocabulary:
     partOfSpeech: phrase
     example: Il passo successivo è collegare il cavo.
     exampleTranslation: The next step is to connect the cable.
+  # REVIEW #317 (A): The concept is "in order" meaning in sequence (en-GB "Carry out the tasks in order"); "per" means "in order to". Consider: in ordine (new ID).
   - id: it-IT-B1-PROCEDURE-001-005
     concept: in-order
     term: per

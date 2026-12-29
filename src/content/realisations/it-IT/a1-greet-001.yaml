@@ -14,14 +14,14 @@ vocabulary:
     translation: Good morning
     partOfSpeech: phrase
     example: Buongiorno, signor Rossi.
-    exampleTranslation: Good morning, Mr. Schmidt.
+    exampleTranslation: Good morning, Mr Rossi.
   - id: it-IT-A1-GREET-001-003
     concept: good-evening
     term: buonasera
     translation: Good evening
     partOfSpeech: phrase
     example: Buonasera, signora Bianchi.
-    exampleTranslation: Good evening, ladies and gentlemen.
+    exampleTranslation: Good evening, Mrs Bianchi.
   - id: it-IT-A1-GREET-001-004
     concept: how-are-you
     term: come stai?

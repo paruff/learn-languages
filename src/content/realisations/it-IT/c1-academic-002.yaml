@@ -41,6 +41,7 @@ vocabulary:
     gender: n/a
     example: È essenziale gestire il tempo di parola per non affrettare la conclusione.
     exampleTranslation: It is essential to manage speaking time so as not to rush the conclusion.
+  # REVIEW #317 (C): The example "Ha risposto sapendo confutare senza aggressività" is awkward. Consider: Ha saputo confutare senza aggressività.
   - id: it-IT-C1-ACADEMIC-002-006
     concept: to-refute-without-aggression
     term: confutare senza aggressività

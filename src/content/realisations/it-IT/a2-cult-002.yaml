@@ -9,6 +9,7 @@ vocabulary:
     gender: feminine
     example: La cultura italiana è molto varia.
     exampleTranslation: Italian culture is very varied.
+  # REVIEW #317 (C): The example uses "usanza", not the term "consuetudine". Consider: Questa consuetudine è molto antica.
   - id: it-IT-A2-CULT-002-002
     concept: custom
     term: consuetudine
@@ -38,7 +39,7 @@ vocabulary:
     term: persone
     translation: people
     partOfSpeech: noun
-    gender: n/a
+    gender: feminine
     example: Le persone qui sono molto gentili.
     exampleTranslation: The people here are very kind.
   - id: it-IT-A2-CULT-002-006

@@ -7,14 +7,14 @@ vocabulary:
     translation: happy
     partOfSpeech: adjective
     example: Sono felice oggi.
-    exampleTranslation: I am very happy today.
+    exampleTranslation: I am happy today.
   - id: it-IT-A1-FEEL-001-002
     concept: sad
     term: triste
     translation: sad
     partOfSpeech: adjective
     example: Sono triste per la notizia.
-    exampleTranslation: He is sad.
+    exampleTranslation: I am sad about the news.
   - id: it-IT-A1-FEEL-001-003
     concept: tired
     term: stanco
@@ -22,7 +22,7 @@ vocabulary:
     partOfSpeech: adjective
     gender: masculine
     example: Sono molto stanco questa sera.
-    exampleTranslation: I am very tired.
+    exampleTranslation: I am very tired this evening.
   - id: it-IT-A1-FEEL-001-004
     concept: hungry
     term: affamato
@@ -38,7 +38,7 @@ vocabulary:
     partOfSpeech: adjective
     gender: masculine
     example: Sono malato e resto a casa.
-    exampleTranslation: She is sick.
+    exampleTranslation: I am ill and I am staying at home.
   - id: it-IT-A1-FEEL-001-006
     concept: well
     term: bene
@@ -69,7 +69,7 @@ vocabulary:
     id: it-IT-A1-FEEL-001-009
   - concept: i-m-hungry
     term: Ho fame
-    translation: I'm hungry/thirsty
+    translation: I'm hungry
     partOfSpeech: phrase
     example: Ho molta fame.
     exampleTranslation: I'm very hungry.

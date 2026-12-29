@@ -7,40 +7,41 @@ vocabulary:
     translation: Sorry
     partOfSpeech: interjection
     example: Scusa, non ti avevo visto.
-    exampleTranslation: Excuse me, where is the train station?
+    exampleTranslation: Sorry, I hadn't seen you.
   - id: it-IT-A1-SORRY-001-002
     concept: i-m-sorry
     term: mi dispiace
     translation: I'm sorry
     partOfSpeech: phrase
     example: Mi dispiace, non l’ho fatto apposta.
-    exampleTranslation: I'm sorry, I can't come.
+    exampleTranslation: I'm sorry, I didn't do it on purpose.
   - id: it-IT-A1-SORRY-001-003
     concept: no-problem
     term: non c’è problema
     translation: No problem
     partOfSpeech: phrase
     example: Non c’è problema, va bene.
-    exampleTranslation: No problem, that happens.
+    exampleTranslation: No problem, it's fine.
   - id: it-IT-A1-SORRY-001-004
     concept: it-s-okay
     term: va bene
     translation: It's okay
     partOfSpeech: phrase
     example: Va bene, tutto okay.
-    exampleTranslation: It's okay, try again.
+    exampleTranslation: It's fine, everything's okay.
+  # REVIEW #317 (B): "perdono" is mainly the noun "forgiveness"; to get past, "permesso?" is usual. Consider: permesso? / scusi.
   - id: it-IT-A1-SORRY-001-005
     concept: pardon
     term: perdono
     translation: Pardon
     partOfSpeech: interjection
     example: Perdono, posso passare?
-    exampleTranslation: Pardon, I didn't hear you.
+    exampleTranslation: Pardon me, may I get past?
   - id: it-IT-A1-SORRY-001-006
     concept: excuse-me
     term: scusi
     translation: Excuse me (formal)
     partOfSpeech: interjection
     example: Scusi, dove si trova il bagno?
-    exampleTranslation: Excuse the disturbance.
+    exampleTranslation: Excuse me, where is the toilet?
 grammar: []

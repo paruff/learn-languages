@@ -15,7 +15,7 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: Gira a sinistra alla piazza.
-    exampleTranslation: Go left.
+    exampleTranslation: Turn left at the square.
   - id: it-IT-A1-LOC-001-003
     concept: right
     term: destra
@@ -23,14 +23,14 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: Vai dritto e poi a destra.
-    exampleTranslation: The restaurant is on the right.
+    exampleTranslation: Go straight on and then right.
   - id: it-IT-A1-LOC-001-004
     concept: straight-ahead
     term: dritto
     translation: straight ahead
     partOfSpeech: adverb
     example: Continua dritto per due minuti.
-    exampleTranslation: Go straight ahead.
+    exampleTranslation: Carry straight on for two minutes.
   - id: it-IT-A1-LOC-001-005
     concept: street
     term: strada
@@ -38,14 +38,14 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: La strada è molto lunga.
-    exampleTranslation: The street is long.
+    exampleTranslation: The street is very long.
   - id: it-IT-A1-LOC-001-006
     concept: away
     term: lontano
     translation: away
     partOfSpeech: adverb
     example: Il negozio è lontano da qui.
-    exampleTranslation: How far away is it?
+    exampleTranslation: The shop is far from here.
   - concept: on-the-left
     term: a sinistra
     translation: On the left

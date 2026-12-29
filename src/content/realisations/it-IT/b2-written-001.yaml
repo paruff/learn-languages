@@ -9,6 +9,7 @@ vocabulary:
     gender: 'n/a'
     example: 'So scrivere testi chiari e dettagliati su vari temi.'
     exampleTranslation: 'I can write clear and detailed texts on various topics.'
+  # REVIEW #317 (C): "sviluppare la scrittura" is awkward, as is the shared English gloss. Consider: sviluppare il testo.
   - id: it-IT-B2-WRITTEN-001-002
     concept: 'to-develop-the-writing'
     term: 'sviluppare la scrittura'

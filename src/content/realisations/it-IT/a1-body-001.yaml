@@ -16,7 +16,7 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: Ho una mano ferita.
-    exampleTranslation: Her hand is cold.
+    exampleTranslation: I have an injured hand.
   - id: it-IT-A1-BODY-001-003
     concept: foot
     term: piede
@@ -24,7 +24,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Mi fa male un piede.
-    exampleTranslation: My foot hurts after running.
+    exampleTranslation: My foot hurts.
   - id: it-IT-A1-BODY-001-004
     concept: eye
     term: occhio
@@ -32,7 +32,8 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Ho due occhi.
-    exampleTranslation: He has green eyes.
+    exampleTranslation: I have two eyes.
+  # REVIEW #317 (C): The example "Ho un braccio stanco" is unnatural Italian. Consider: Ho il braccio stanco.
   - id: it-IT-A1-BODY-001-005
     concept: arm
     term: braccio
@@ -40,7 +41,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Ho un braccio stanco.
-    exampleTranslation: I broke my arm last year.
+    exampleTranslation: My arm is tired.
   - id: it-IT-A1-BODY-001-006
     concept: leg
     term: gamba
@@ -48,5 +49,5 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: Mi fa male una gamba.
-    exampleTranslation: His leg is swollen.
+    exampleTranslation: My leg hurts.
 grammar: []

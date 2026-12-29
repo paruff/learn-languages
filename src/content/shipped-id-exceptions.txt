@@ -34,3 +34,7 @@ de-DE-B1-OPINION-002-006
 # de-DE "sich" added to two reflexive verbs (same verb); the owner asked for it on 2026-12-29 (#316).
 de-DE-B1-SOCIAL-003-002
 de-DE-B1-SOCIAL-004-004
+# it-IT misspellings of "parafrasare" fixed by the #317 audit (same word); for the owner to confirm in the PR.
+it-IT-B1-CLARIFY-001-003
+it-IT-B1-SOCIAL-002-005
+it-IT-B1-SUMMARY-001-004

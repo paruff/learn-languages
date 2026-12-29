@@ -17,6 +17,7 @@ vocabulary:
     gender: feminine
     example: L'obiezione dei soci ha costretto a fare un passo indietro sul calendario.
     exampleTranslation: The objection of the partners forced a step back on the timetable.
+  # REVIEW #317 (B): "chiarire la situazione" is "to clarify the situation"; setting the record straight corrects a wrong account. Consider: mettere le cose in chiaro.
   - id: it-IT-C1-PROFESSIONAL-001-003
     concept: to-set-the-record-straight
     term: chiarire la situazione

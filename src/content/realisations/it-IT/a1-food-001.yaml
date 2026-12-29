@@ -9,6 +9,7 @@ vocabulary:
     gender: feminine
     example: Un bicchiere d’acqua, per favore.
     exampleTranslation: A glass of water, please.
+  # REVIEW #317 (C): "un panino con pane" (a bread roll with bread) is a nonsense example. Consider: Vorrei un po' di pane.
   - id: it-IT-A1-FOOD-001-002
     concept: bread
     term: pane
@@ -16,7 +17,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Vorrei un panino con pane.
-    exampleTranslation: I eat bread for breakfast.
+    exampleTranslation: I would like a sandwich with bread.
   - id: it-IT-A1-FOOD-001-003
     concept: coffee
     term: caffè
@@ -24,7 +25,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Mi piace il caffè al mattino.
-    exampleTranslation: Would you like coffee?
+    exampleTranslation: I like coffee in the morning.
   - id: it-IT-A1-FOOD-001-004
     concept: milk
     term: latte
@@ -40,7 +41,7 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: Mangio una mela ogni giorno.
-    exampleTranslation: I eat an apple.
+    exampleTranslation: I eat an apple every day.
   - id: it-IT-A1-FOOD-001-006
     concept: food
     term: cibo
