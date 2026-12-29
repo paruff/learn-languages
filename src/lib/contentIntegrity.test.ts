@@ -10,6 +10,7 @@ import {
   checkPairAlignment,
   checkGlossMatchesConcept,
   checkImageCredits,
+  checkTranslatedExamples,
   glossOf,
   normaliseGloss,
   type ConceptRef,
@@ -370,5 +371,31 @@ describe('gloss matches concept (spec C3, C9; #309)', () => {
     it('has no more than the 17 exceptions counted on 2026-12-25', () => {
       expect(exceptions.length).toBeLessThanOrEqual(17);
     });
+  });
+});
+
+describe('checkTranslatedExamples (#330)', () => {
+  const ref = (lang: string, example: string, nodeId = 'B1-TEST-001') => ({
+    file: `realisations/${lang}/b1-test-001.yaml`,
+    nodeId,
+    lang,
+    items: [{ id: `${lang}-B1-TEST-001-001`, example }],
+  });
+
+  it('passes when the example is in the item’s own language', () => {
+    const refs = [ref('en-GB', 'I took notes.'), ref('it-IT', 'Ho preso appunti.')];
+    expect(checkTranslatedExamples(refs)).toEqual([]);
+  });
+
+  it('flags a non-English example identical to an en-GB one in the same node', () => {
+    const refs = [ref('en-GB', 'I took notes.'), ref('it-IT', 'I took notes. ')];
+    expect(checkTranslatedExamples(refs)).toEqual([
+      'it-IT-B1-TEST-001-001: example is the en-GB sentence, not it-IT (realisations/it-IT/b1-test-001.yaml)',
+    ]);
+  });
+
+  it('ignores en-GB sentences from other nodes', () => {
+    const refs = [ref('en-GB', 'Taxi!', 'A1-OTHER-001'), ref('it-IT', 'Taxi!')];
+    expect(checkTranslatedExamples(refs)).toEqual([]);
   });
 });

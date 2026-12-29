@@ -6,41 +6,41 @@ vocabulary:
     term: un'istruzione
     translation: an instruction
     partOfSpeech: noun
-    example: Follow each instruction carefully.
-    exampleTranslation: Follow each instruction carefully.
+    example: Ogni passaggio è un'istruzione da seguire con attenzione.
+    exampleTranslation: Each step is an instruction to follow carefully.
   - id: it-IT-B1-INSTRUCT-001-002
     concept: detailed-directions
     term: indicazioni dettagliate
     translation: detailed directions
     partOfSpeech: phrase
-    example: The guide gave detailed directions.
+    example: La guida dava indicazioni dettagliate.
     exampleTranslation: The guide gave detailed directions.
   - id: it-IT-B1-INSTRUCT-001-003
     concept: a-user-manual
     term: un manuale utente
     translation: a user manual
     partOfSpeech: phrase
-    example: The user manual explains the setup.
-    exampleTranslation: The user manual explains the setup.
+    example: Un manuale utente spiega l'installazione.
+    exampleTranslation: A user manual explains the setup.
   - id: it-IT-B1-INSTRUCT-001-004
     concept: to-follow-a-procedure
     term: seguire una procedura
     translation: to follow a procedure
     partOfSpeech: phrase
-    example: Follow the procedure described on the phone.
-    exampleTranslation: Follow the procedure described on the phone.
+    example: Devi seguire una procedura descritta al telefono.
+    exampleTranslation: You have to follow a procedure described on the phone.
   - id: it-IT-B1-INSTRUCT-001-005
     concept: step-by-step
     term: passo dopo passo
     translation: step by step
     partOfSpeech: phrase
-    example: He explained the process step by step.
+    example: Ha spiegato il processo passo dopo passo.
     exampleTranslation: He explained the process step by step.
   - id: it-IT-B1-INSTRUCT-001-006
     concept: common-equipment
     term: attrezzatura comune
     translation: common equipment
     partOfSpeech: phrase
-    example: The instructions cover common equipment.
+    example: Le istruzioni riguardano l'attrezzatura comune.
     exampleTranslation: The instructions cover common equipment.
 grammar: []

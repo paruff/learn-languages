@@ -6,41 +6,41 @@ vocabulary:
     term: un articolo difettoso
     translation: a defective item
     partOfSpeech: phrase
-    example: I would like to return a defective item.
+    example: Vorrei restituire un articolo difettoso.
     exampleTranslation: I would like to return a defective item.
   - id: it-IT-B1-SERVICE-001-002
     concept: to-make-a-complaint
     term: fare un reclamo
     translation: to make a complaint
     partOfSpeech: phrase
-    example: She made a complaint about the service.
-    exampleTranslation: She made a complaint about the service.
+    example: Ha dovuto fare un reclamo per il servizio.
+    exampleTranslation: She had to make a complaint about the service.
   - id: it-IT-B1-SERVICE-001-003
     concept: a-refund
     term: un rimborso
     translation: a refund
     partOfSpeech: noun
-    example: They offered me a refund.
+    example: Mi hanno offerto un rimborso.
     exampleTranslation: They offered me a refund.
   - id: it-IT-B1-SERVICE-001-004
     concept: the-post-office
     term: l'ufficio postale
     translation: the post office
     partOfSpeech: phrase
-    example: The parcel is at the post office.
-    exampleTranslation: The parcel is at the post office.
+    example: L'ufficio postale conserva il pacco fino a venerdì.
+    exampleTranslation: The post office is holding the parcel until Friday.
   - id: it-IT-B1-SERVICE-001-005
     concept: a-bank-branch
     term: una filiale bancaria
     translation: a bank branch
     partOfSpeech: phrase
-    example: The nearest bank branch closes at six.
-    exampleTranslation: The nearest bank branch closes at six.
+    example: Una filiale bancaria qui vicino chiude alle sei.
+    exampleTranslation: A bank branch near here closes at six.
   - id: it-IT-B1-SERVICE-001-006
     concept: to-sort-it-out
     term: risolverlo
     translation: to sort it out
     partOfSpeech: phrase
-    example: I managed to sort it out at the counter.
+    example: Sono riuscito a risolverlo allo sportello.
     exampleTranslation: I managed to sort it out at the counter.
 grammar: []
