@@ -41,6 +41,7 @@ vocabulary:
     gender: n/a
     example: 'Sie ergriff die Initiative und sprach ein neues Thema an.'
     exampleTranslation: 'She took the initiative to introduce a new subject.'
+  # REVIEW #316 (C): "mit begrenzter Genauigkeit" and its example are a literal rendering of "with limited precision". Consider: nicht ganz genau.
   - id: de-DE-B1-CONSULT-001-006
     concept: 'with-limited-precision'
     term: 'mit begrenzter Genauigkeit'

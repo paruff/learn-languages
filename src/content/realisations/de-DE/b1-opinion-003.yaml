@@ -21,15 +21,15 @@ vocabulary:
     concept: 'on-the-one-hand'
     term: 'einerseits'
     translation: 'on the one hand'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Einerseits ist es gut, andererseits...'
-    exampleTranslation: 'On the one hand it is good...'
+    exampleTranslation: 'On the one hand it is good, on the other hand...'
   - id: de-DE-B1-OPINION-003-004
     concept: 'on-the-other-hand'
     term: 'andererseits'
     translation: 'on the other hand'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Einerseits ist es teuer. Andererseits ist es gut.'
     exampleTranslation: 'On the one hand it is expensive. On the other hand it is good.'

@@ -1,6 +1,7 @@
 nodeId: B1-SOCIAL-004
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): Term is the noun "Meinung", but the example uses the verb "meinen". Consider: Was ist deine Meinung dazu?.
   - id: de-DE-B1-SOCIAL-004-001
     concept: 'opinion'
     term: 'Meinung'
@@ -27,7 +28,7 @@ vocabulary:
     exampleTranslation: 'I invite you for coffee.'
   - id: de-DE-B1-SOCIAL-004-004
     concept: 'to-converse'
-    term: 'unterhalten'
+    term: 'sich unterhalten'
     translation: 'to converse'
     partOfSpeech: verb
     gender: n/a
@@ -49,6 +50,7 @@ vocabulary:
     gender: feminine
     example: 'Deine Reaktion war gut.'
     exampleTranslation: 'Your reaction was good.'
+  # REVIEW #316 (C): "um eine Meinung bitten" is marked for a check in de-cefr-mapping.md. It reads correct to the auditor.
   - id: de-DE-B1-SOCIAL-004-007
     concept: 'to-invite-opinion'
     term: 'um eine Meinung bitten'

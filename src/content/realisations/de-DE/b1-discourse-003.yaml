@@ -13,7 +13,7 @@ vocabulary:
     concept: 'therefore'
     term: 'deshalb'
     translation: 'therefore'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Es regnete. Deshalb blieb ich zu Hause.'
     exampleTranslation: 'It was raining. Therefore, I stayed home.'
@@ -21,10 +21,11 @@ vocabulary:
     concept: 'consequently'
     term: 'folglich'
     translation: 'consequently'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Er war krank. Folglich konnte er nicht kommen.'
     exampleTranslation: 'He was sick. Consequently, he could not come.'
+  # REVIEW #316 (B): The example does not use the term "führen zu" (it uses "verursacht"), and rain "causing the traffic" is odd. Consider: Der starke Regen führte zu Staus.
   - id: de-DE-B1-DISCOURSE-003-004
     concept: 'to-lead-to'
     term: 'führen zu'

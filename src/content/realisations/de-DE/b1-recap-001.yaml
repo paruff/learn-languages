@@ -33,6 +33,7 @@ vocabulary:
     gender: masculine
     example: 'Der Dokumentarfilm handelte vom Ozean.'
     exampleTranslation: 'The documentary was about the ocean.'
+  # REVIEW #316 (C): "der Kern der Sache" is used here for "the gist" and in C1-MEDIATION-001-011 for "the heart of the matter". Consider: das Wesentliche.
   - id: de-DE-B1-RECAP-001-005
     concept: 'the-gist'
     term: 'der Kern der Sache'

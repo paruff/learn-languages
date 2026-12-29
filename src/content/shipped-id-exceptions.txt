@@ -29,3 +29,7 @@ es-ES-C2-MODALITY-003-003
 # Retired: one card held both "I know how to" and its opposite; split into two items with new IDs (#342).
 es-ES-A1-CAPAB-001-003
 pt-PT-A1-CAPAB-001-003
+# de-DE casing and reflexive-pronoun fixes from the #316 audit (same word); for the owner to confirm in the PR.
+de-DE-B1-OPINION-002-006
+de-DE-B1-SOCIAL-003-002
+de-DE-B1-SOCIAL-004-004

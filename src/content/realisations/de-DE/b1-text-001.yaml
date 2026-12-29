@@ -57,6 +57,7 @@ vocabulary:
     gender: masculine
     example: 'Ich habe einen sachlichen Artikel über die deutsche Wirtschaft gelesen.'
     exampleTranslation: 'I read a factual article about the German economy.'
+  # REVIEW #316 (C): "Thema von Interesse" is a literal rendering of "topic of interest". Consider: ein interessantes Thema.
   - id: de-DE-B1-TEXT-001-008
     concept: 'topic-of-interest'
     term: 'Thema von Interesse'

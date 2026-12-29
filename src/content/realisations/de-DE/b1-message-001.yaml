@@ -41,6 +41,7 @@ vocabulary:
     gender: n/a
     example: 'Diese Nachricht enthält dringende Informationen.'
     exampleTranslation: 'This message carries urgent information.'
+  # REVIEW #316 (B): Example "Lass die Kernpunkte hervortreten." is unnatural. Consider: Hebe die Kernpunkte hervor.
   - id: de-DE-B1-MESSAGE-001-006
     concept: 'the-key-points'
     term: 'die Kernpunkte'

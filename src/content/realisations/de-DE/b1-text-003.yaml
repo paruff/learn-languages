@@ -39,7 +39,7 @@ vocabulary:
     translation: 'field of work'
     partOfSpeech: noun
     gender: masculine
-    example: 'In welchem Arbeitsbereich tätig?'
+    example: 'In welchem Arbeitsbereich sind Sie tätig?'
     exampleTranslation: 'In which field are you active?'
   - id: de-DE-B1-TEXT-003-006
     concept: 'to-check'

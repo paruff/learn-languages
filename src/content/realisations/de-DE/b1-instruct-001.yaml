@@ -25,6 +25,7 @@ vocabulary:
     gender: n/a
     example: 'Die Bedienungsanleitung erklärt die Einrichtung.'
     exampleTranslation: 'The user manual explains the setup.'
+  # REVIEW #316 (B): "einem Verfahren folgen" looks like a calque of "to follow a procedure". Consider: ein Verfahren befolgen / nach einem Verfahren vorgehen.
   - id: de-DE-B1-INSTRUCT-001-004
     concept: 'to-follow-a-procedure'
     term: 'einem Verfahren folgen'

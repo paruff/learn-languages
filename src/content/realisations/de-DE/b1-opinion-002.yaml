@@ -17,6 +17,7 @@ vocabulary:
     gender: n/a
     example: 'Ich bin derselben Meinung wie Sie.'
     exampleTranslation: 'I share your opinion.'
+  # REVIEW #316 (C): Example breaks off at "denn...", so it shows no reason.
   - id: de-DE-B1-OPINION-002-003
     concept: 'i-see-it-differently'
     term: 'Das sehe ich anders'
@@ -43,9 +44,9 @@ vocabulary:
     exampleTranslation: 'I am not sure if that is true.'
   - id: de-DE-B1-OPINION-002-006
     concept: 'however'
-    term: 'Allerdings'
+    term: 'allerdings'
     translation: 'however'
-    partOfSpeech: conjunction
+    partOfSpeech: adverb
     gender: n/a
     example: 'Allerdings gibt es auch andere Möglichkeiten.'
     exampleTranslation: 'However, there are also other possibilities.'

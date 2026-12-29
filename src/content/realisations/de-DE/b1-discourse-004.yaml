@@ -17,6 +17,7 @@ vocabulary:
     gender: feminine
     example: 'Die Zeitfolge ist wichtig.'
     exampleTranslation: 'The temporal sequence is important.'
+  # REVIEW #316 (B): Term is the noun "Geschehen" (what is going on) glossed "events / occurrences"; the example uses the verb "geschehen" instead. Consider: die Ereignisse, with a new example.
   - id: de-DE-B1-DISCOURSE-004-003
     concept: 'events'
     term: 'Geschehen'
