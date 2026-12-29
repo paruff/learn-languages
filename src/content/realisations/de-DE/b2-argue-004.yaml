@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich muss die These mit stichhaltigen Argumenten stützen.'
     exampleTranslation: 'I need to sustain the thesis with solid arguments.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-004-008
     concept: 'to-present-supporting-data'
     term: 'belegende Daten vorlegen'
@@ -25,6 +26,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist wichtig, die Argumentation klar darzulegen.'
     exampleTranslation: 'It is important to set out the argument clearly.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-004-010
     concept: 'to-use-concrete-examples'
     term: 'konkrete Beispiele verwenden'
@@ -41,6 +43,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist sinnvoll, die Position mit weiteren Belegen zu untermauern.'
     exampleTranslation: 'It is useful to reinforce the position with more evidence.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-004-012
     concept: 'to-write-an-essay'
     term: 'einen Aufsatz schreiben'

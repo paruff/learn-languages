@@ -33,6 +33,7 @@ vocabulary:
     gender: n/a
     example: 'Der Vortragende passte sich spontan an die Reaktion des Publikums an.'
     exampleTranslation: 'The presenter adapted spontaneously to the audience reaction.'
+  # REVIEW #316 (C): The example uses "in Kontakt treten", not the term "interagieren".
   - id: de-DE-B2-SPOKEN-005-005
     concept: 'to-engage-with-the-audience'
     term: 'mit dem Publikum interagieren'
@@ -41,6 +42,7 @@ vocabulary:
     gender: n/a
     example: 'Gute Redner treten ganz natürlich mit ihrem Publikum in Kontakt.'
     exampleTranslation: 'Good speakers engage with their audience naturally.'
+  # REVIEW #316 (C): "schlagfertig sein" (quick with a reply) is marked for a check in de-cefr-mapping.md. It reads acceptable to the auditor. Consider: aus dem Stegreif reagieren.
   - id: de-DE-B2-SPOKEN-005-006
     concept: 'to-think-on-one-s-feet'
     term: 'schlagfertig sein'

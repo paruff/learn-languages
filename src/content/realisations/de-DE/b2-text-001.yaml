@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich kann zu vertrauten Themen selbstständig lesen.'
     exampleTranslation: 'I can read with independence on familiar topics.'
+  # REVIEW #316 (C): Example "Ich werde Texte mittleren Schwierigkeitsgrads verstehen." is unnatural.
   - id: de-DE-B2-TEXT-001-008
     concept: 'to-understand-texts-of-medium-difficulty'
     term: 'Texte mittleren Schwierigkeitsgrads verstehen'
@@ -25,6 +26,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist wichtig, die Hauptgedanken des Textes zu erkennen.'
     exampleTranslation: 'It is important to identify the main ideas of the text.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-TEXT-001-010
     concept: 'to-use-reading-strategies'
     term: 'Lesestrategien anwenden'
@@ -41,6 +43,7 @@ vocabulary:
     gender: n/a
     example: 'Ich muss kritisch lesen, um zu beurteilen.'
     exampleTranslation: 'I need to read critically to evaluate.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-TEXT-001-012
     concept: 'to-adapt-the-reading-pace'
     term: 'das Lesetempo anpassen'

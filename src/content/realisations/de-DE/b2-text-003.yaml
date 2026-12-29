@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich kann die Argumentationslinie des Autors erkennen.'
     exampleTranslation: "I can recognise the author's line of argument."
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-TEXT-003-008
     concept: 'to-analyse-the-text-structure'
     term: 'den Textaufbau analysieren'
@@ -33,6 +34,7 @@ vocabulary:
     gender: n/a
     example: 'Ich muss die Stärke des vorgebrachten Arguments beurteilen.'
     exampleTranslation: 'I need to evaluate the strength of the presented argument.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-TEXT-003-011
     concept: 'to-recognise-assumptions'
     term: 'Annahmen erkennen'

@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich kann die Schlussfolgerungen argumentativer Texte verstehen.'
     exampleTranslation: 'I can understand conclusions of argumentative texts.'
+  # REVIEW #316 (C): I am not sure "Schlussmarker" is used for conclusion markers. Consider: Signalwörter für Schlussfolgerungen.
   - id: de-DE-B2-TEXT-004-008
     concept: 'to-identify-conclusion-markers'
     term: 'Schlussmarker erkennen'
@@ -17,6 +18,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist wichtig, Schlussmarker im Text zu erkennen.'
     exampleTranslation: 'It is important to identify conclusion markers in the text.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-TEXT-004-009
     concept: 'to-synthesise-the-main-ideas'
     term: 'die Hauptgedanken zusammenfassen'
@@ -25,6 +27,7 @@ vocabulary:
     gender: n/a
     example: 'Ich fasse die Hauptgedanken des Artikels zusammen.'
     exampleTranslation: 'I will synthesise the main ideas of the article.'
+  # REVIEW #316 (C): exampleTranslation "is sustained" for "begründet ist"; "justified" reads better. Consider: … whether the conclusion is justified.
   - id: de-DE-B2-TEXT-004-010
     concept: 'to-evaluate-the-conclusion'
     term: 'die Schlussfolgerung bewerten'
@@ -33,6 +36,7 @@ vocabulary:
     gender: n/a
     example: 'Ich muss bewerten, ob die Schlussfolgerung begründet ist.'
     exampleTranslation: 'I need to evaluate whether the conclusion is sustained.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-TEXT-004-011
     concept: 'to-relate-conclusion-with-premises'
     term: 'die Schlussfolgerung mit den Prämissen verknüpfen'
@@ -41,6 +45,7 @@ vocabulary:
     gender: n/a
     example: 'Ich verknüpfe die Schlussfolgerung mit den dargelegten Prämissen.'
     exampleTranslation: 'I will relate the conclusion with the presented premises.'
+  # REVIEW #316 (C): "Folgerungen ableiten" (draw conclusions) for "to extract implications" overlaps item 007. Consider: Implikationen ableiten.
   - id: de-DE-B2-TEXT-004-012
     concept: 'to-extract-implications'
     term: 'Folgerungen ableiten'

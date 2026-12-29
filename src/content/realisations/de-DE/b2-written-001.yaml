@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich kann klare und detaillierte Texte zu verschiedenen Themen schreiben.'
     exampleTranslation: 'I can write clear and detailed texts on various topics.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-WRITTEN-001-008
     concept: 'to-develop-the-writing'
     term: 'den Text ausbauen'
@@ -33,6 +34,7 @@ vocabulary:
     gender: n/a
     example: 'Ich muss Absätze logisch gliedern.'
     exampleTranslation: 'I need to structure paragraphs logically.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-WRITTEN-001-011
     concept: 'to-use-appropriate-connectors'
     term: 'passende Konnektoren verwenden'
@@ -41,6 +43,7 @@ vocabulary:
     gender: n/a
     example: 'Ich verwende passende Konnektoren, um Gedanken zu verbinden.'
     exampleTranslation: 'I will use appropriate connectors to connect ideas.'
+  # REVIEW #316 (C): "zur Verbesserung umschreiben" is a literal rendering of "to rewrite to improve". Consider: überarbeiten, um zu verbessern.
   - id: de-DE-B2-WRITTEN-001-012
     concept: 'to-rewrite-to-improve'
     term: 'zur Verbesserung umschreiben'

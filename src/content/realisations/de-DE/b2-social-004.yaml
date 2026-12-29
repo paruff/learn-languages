@@ -9,6 +9,7 @@ vocabulary:
     gender: n/a
     example: 'Ich kann deine Zweifel zu dem Thema ausräumen.'
     exampleTranslation: 'I can clarify your doubts about the subject.'
+  # REVIEW #316 (C): "die Erklärung ausführen" is an unusual pairing. Consider: die Erklärung genauer ausführen.
   - id: de-DE-B2-SOCIAL-004-008
     concept: 'to-detail-the-explanation'
     term: 'die Erklärung ausführen'
@@ -33,6 +34,7 @@ vocabulary:
     gender: n/a
     example: 'Ich kann es an realen Situationen veranschaulichen.'
     exampleTranslation: 'I can exemplify with real situations.'
+  # REVIEW #316 (A): Concept is "to reinterpret the idea"; "neu formulieren" means to rephrase, while the exampleTranslation says "reinterpret" (and adds "I will"). es-ES had the same doubt, so the concept itself may be the problem. Consider: die Idee neu deuten.
   - id: de-DE-B2-SOCIAL-004-011
     concept: 'to-reinterpret-the-idea'
     term: 'die Idee neu formulieren'

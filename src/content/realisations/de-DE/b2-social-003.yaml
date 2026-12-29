@@ -25,6 +25,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist wichtig, die Meinung mit Beispielen zu untermauern.'
     exampleTranslation: 'It is important to sustain the opinion with examples.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-SOCIAL-003-010
     concept: 'to-present-reasons'
     term: 'Gründe anführen'
@@ -33,6 +34,7 @@ vocabulary:
     gender: n/a
     example: 'Ich führe Gründe an, um mein Argument zu stützen.'
     exampleTranslation: 'I will present reasons to support my argument.'
+  # REVIEW #316 (C): "die Überlegung erklären": "Überlegung" is a consideration more than "reasoning". Consider: den Gedankengang erklären.
   - id: de-DE-B2-SOCIAL-003-011
     concept: 'to-explain-the-reasoning'
     term: 'die Überlegung erklären'

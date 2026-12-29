@@ -1,6 +1,7 @@
 nodeId: B2-ARGUE-001
 lang: de-DE
 vocabulary:
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-001-007
     concept: 'to-construct-a-chain-of-reasoning'
     term: 'eine Argumentationskette aufbauen'
@@ -41,6 +42,7 @@ vocabulary:
     gender: n/a
     example: 'Es ist nützlich, Konnektoren wie „deshalb“, „folglich“ und „somit“ zu verwenden.'
     exampleTranslation: 'It is useful to use connectors like therefore, thus, consequently.'
+  # REVIEW #316 (C): exampleTranslation adds a future ("I will") the German does not state.
   - id: de-DE-B2-ARGUE-001-012
     concept: 'to-structure-the-discourse'
     term: 'die Rede gliedern'
