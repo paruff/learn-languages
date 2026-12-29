@@ -269,7 +269,8 @@ jobs:
     name: Smoke Production
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    needs: deploy-production
+    needs: build # TEMPORARY PR PROBE
+    if: github.event_name == 'pull_request' # TEMPORARY PR PROBE
     # Same image as e2e-shard: browsers and OS libraries are baked in, so there is no
     # apt/CDN install step that can run past the timeout.
     container:
@@ -277,7 +278,7 @@ jobs:
       options: --ipc=host
     env:
       HOME: /root
-      LIVE_URL: ${{ needs.deploy-production.outputs.page_url }}
+      LIVE_URL: https://paruff.github.io/learn-languages/ # TEMPORARY PR PROBE
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
