@@ -23,7 +23,7 @@ Run before each wave of invitations (about 15 minutes). Automated checks cover l
 
 ## Sending the invitation
 
-Tell testers only: the link, "10 minutes, any time", "no instructions on purpose, tell me where you got stuck", and that **Progress → Share how it went** is how to send their results. Message them yourself on day 2 and day 7.
+Tell testers only: the link, "10 minutes, any time", "no instructions on purpose, tell me where you got stuck", and that **Progress → Share how it went** is how to send their results. Message them yourself on day 3 and day 7, not before (see `phase-1-learner-session-protocol.md`).
 
 ## Run log
 
