@@ -32,6 +32,7 @@ vocabulary:
     partOfSpeech: adverb
     example: Arrivo sempre in orario.
     exampleTranslation: I always arrive on time.
+  # REVIEW #317 (C): "prendo il pranzo fuori" is not idiomatic. Consider: A volte pranzo fuori.
   - id: it-IT-A2-JOB-002-005
     concept: sometimes
     term: a volte
