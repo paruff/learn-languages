@@ -162,6 +162,58 @@ test.describe('review session', () => {
     await expect(progress).toHaveText(`1 of ${newTotal}`);
   });
 
+  test('a new word that comes back says why; a first showing says nothing (L23c)', async ({
+    page,
+  }) => {
+    const why = page.locator('#review-repeat');
+    const back = page.locator('#review-back');
+    const grade = async (quality: number) => {
+      await page.locator('#review-reveal').click();
+      await page.locator(`#review-grades button[data-quality="${quality}"]`).click();
+    };
+    const first = await back.textContent();
+
+    // The first card returns after three others; none of those first showings has the line.
+    for (let i = 0; i < 4; i++) {
+      await expect(why).toBeHidden();
+      await grade(4);
+    }
+
+    await expect(back).toHaveText(first!);
+    await expect(why).toHaveText('New word: back to check you remember it.');
+  });
+
+  test('a known word graded Again says why when it comes back (L23c)', async ({ page }) => {
+    const why = page.locator('#review-repeat');
+    const back = page.locator('#review-back');
+    const grade = async (quality: number) => {
+      await page.locator('#review-reveal').click();
+      await page.locator(`#review-grades button[data-quality="${quality}"]`).click();
+    };
+    // Make the first card a known one that is due again.
+    const first = await back.textContent();
+    await grade(3);
+    await page.evaluate(() => {
+      const key = Object.keys(window.localStorage).find((k) => k.startsWith('srs:en-GB:pt-PT:'))!;
+      const card = JSON.parse(window.localStorage.getItem(key)!);
+      card.dueDate = '2000-01-01T00:00:00.000Z';
+      window.localStorage.setItem(key, JSON.stringify(card));
+    });
+    await page.reload();
+
+    await expect(back).toHaveText(first!);
+    await expect(why).toBeHidden();
+    await grade(1);
+    await page.locator('#review-correction-continue').click();
+    for (let i = 0; i < 3; i++) {
+      await expect(why).toBeHidden();
+      await grade(4);
+    }
+
+    await expect(back).toHaveText(first!);
+    await expect(why).toHaveText('Back once more: you chose Again.');
+  });
+
   test('states the Can-Do learning intention before the first card (L11)', async ({ page }) => {
     const intention = page.locator('#review-intention');
     await expect(intention).toBeVisible();

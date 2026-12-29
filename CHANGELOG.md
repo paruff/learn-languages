@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+### Added
+
+- A word shown again in the same review session says why: a new word is back to check you remember it, and a known word is back because you chose Again (L23c, #355).
+
 ### Changed
 
 - Card pictures now come from one shared index by concept, so German, Italian and English lessons, and their reviews in Picture prompt mode, show them too, and some Spanish and French words gain one (C7a, #345). Each picture has one alt text for every language.
