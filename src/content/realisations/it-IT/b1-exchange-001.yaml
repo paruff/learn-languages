@@ -29,6 +29,7 @@ vocabulary:
     partOfSpeech: phrase
     example: Puoi trasmettere un messaggio al tuo responsabile?
     exampleTranslation: Can you relay a message to your manager?
+  # REVIEW #317 (A): "essere sicuro" is "to be sure", not "to make sure". Consider: assicurarsi.
   - id: it-IT-B1-EXCHANGE-001-005
     concept: to-make-sure
     term: essere sicuro

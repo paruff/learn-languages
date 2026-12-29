@@ -17,7 +17,7 @@ vocabulary:
     exampleTranslation: Could you repeat that more slowly?
   - id: it-IT-B1-CLARIFY-001-003
     concept: to-rephrase
-    term: paraffrasare
+    term: parafrasare
     translation: to rephrase
     partOfSpeech: verb
     example: Mi lasci parafrasare quello che ha detto.

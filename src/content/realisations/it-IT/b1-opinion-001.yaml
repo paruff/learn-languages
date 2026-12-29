@@ -1,6 +1,7 @@
 nodeId: B1-OPINION-001
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (A): "in mia opinione" is a calque of the English. Consider: a mio parere / secondo me.
   - id: it-IT-B1-OPINION-001-001
     concept: in-my-opinion
     term: in mia opinione

@@ -1,6 +1,7 @@
 nodeId: B1-MEDIA-001
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (C): "bollettino di notizie" is literal. Consider: un notiziario.
   - id: it-IT-B1-MEDIA-001-001
     concept: a-news-bulletin
     term: un bollettino di notizie
@@ -15,6 +16,7 @@ vocabulary:
     partOfSpeech: phrase
     example: Una trasmissione radio ha parlato delle elezioni.
     exampleTranslation: A radio broadcast covered the election.
+  # REVIEW #317 (B): "documento registrato" reads as an officially registered document. Consider: una registrazione.
   - id: it-IT-B1-MEDIA-001-003
     concept: a-recorded-document
     term: un documento registrato

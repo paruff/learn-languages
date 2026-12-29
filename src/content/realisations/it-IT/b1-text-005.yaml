@@ -14,7 +14,7 @@ vocabulary:
     term: e-mail professionale
     translation: professional email
     partOfSpeech: phrase
-    gender: masculine
+    gender: feminine
     example: Ho inviato un'e-mail professionale al collega.
     exampleTranslation: I sent a professional email to the colleague.
   - id: it-IT-B1-TEXT-005-003
@@ -22,7 +22,7 @@ vocabulary:
     term: saluto
     translation: greeting
     partOfSpeech: noun
-    gender: feminine
+    gender: masculine
     example: Il saluto deve essere adatto al contesto.
     exampleTranslation: The greeting should be appropriate to the context.
   - id: it-IT-B1-TEXT-005-004
@@ -30,7 +30,7 @@ vocabulary:
     term: saluto finale
     translation: farewell
     partOfSpeech: noun
-    gender: feminine
+    gender: masculine
     example: Ho usato un saluto finale formale nella lettera.
     exampleTranslation: I used a formal closing in the letter.
   - id: it-IT-B1-TEXT-005-005

@@ -8,6 +8,7 @@ vocabulary:
     partOfSpeech: phrase
     example: Scrive una lettera personale ogni mese.
     exampleTranslation: She writes a personal letter every month.
+  # REVIEW #317 (C): "amico epistolare" is bookish. Consider: amico di penna.
   - id: it-IT-B1-CORRESPOND-001-002
     concept: a-pen-friend
     term: un amico epistolare

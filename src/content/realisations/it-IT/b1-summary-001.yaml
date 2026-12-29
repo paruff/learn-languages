@@ -8,6 +8,7 @@ vocabulary:
     partOfSpeech: verb
     example: Può riassumere i risultati principali, per favore?
     exampleTranslation: Can you summarise the main findings, please?
+  # REVIEW #317 (B): "una fonte di fatti" is a calque of "a factual source". Consider: una fonte attendibile.
   - id: it-IT-B1-SUMMARY-001-002
     concept: a-factual-source
     term: una fonte di fatti
@@ -24,7 +25,7 @@ vocabulary:
     exampleTranslation: You need to collate information from several documents.
   - id: it-IT-B1-SUMMARY-001-004
     concept: to-paraphrase
-    term: paraffrasare
+    term: parafrasare
     translation: to paraphrase
     partOfSpeech: verb
     example: Prova a parafrasare il brano con parole tue.

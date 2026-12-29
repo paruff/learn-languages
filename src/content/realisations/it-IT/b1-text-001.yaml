@@ -1,6 +1,7 @@
 nodeId: B1-TEXT-001
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (B): "articolo di attualità" is a current-affairs article, not a factual article. Consider: articolo informativo.
   - id: it-IT-B1-TEXT-001-001
     concept: factual-article
     term: articolo di attualità

@@ -15,6 +15,7 @@ vocabulary:
     partOfSpeech: phrase
     example: La mia impressione è che sia andata bene.
     exampleTranslation: My impression is that it went well.
+  # REVIEW #317 (A): "una domanda di chiarimento" is a clarifying question, not a follow-up question. Consider: una domanda di approfondimento.
   - id: it-IT-B1-RECAP-001-003
     concept: a-follow-up-question
     term: una domanda di chiarimento
@@ -29,6 +30,7 @@ vocabulary:
     partOfSpeech: noun
     example: Ho visto un documentario sull'oceano.
     exampleTranslation: I watched a documentary about the ocean.
+  # REVIEW #317 (B): "l'essenza" is "the essence". Consider: il succo.
   - id: it-IT-B1-RECAP-001-005
     concept: the-gist
     term: l'essenza

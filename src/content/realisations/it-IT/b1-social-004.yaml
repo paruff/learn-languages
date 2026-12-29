@@ -1,6 +1,7 @@
 nodeId: B1-SOCIAL-004
 lang: it-IT
 vocabulary:
+  # REVIEW #317 (A): "invitare un'opinione" is a calque; "invitare" takes a person. Consider: chiedere un'opinione.
   - id: it-IT-B1-SOCIAL-004-001
     concept: to-invite-opinion
     term: invitare un'opinione

@@ -14,7 +14,7 @@ vocabulary:
     term: campo professionale
     translation: professional field
     partOfSpeech: phrase
-    gender: feminine
+    gender: masculine
     example: Lavoro in un campo professionale specifico.
     exampleTranslation: I work in a specific professional field.
   - id: it-IT-B1-TEXT-003-003
