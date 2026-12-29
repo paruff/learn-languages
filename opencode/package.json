@@ -8,5 +8,11 @@
     "opencode-auto-fallback": "0.4.59",
     "opencode-tui-model-router": "1.0.0",
     "superpowers": "git+https://github.com/obra/superpowers.git#8ca22dba9a94f28898bbce59f2537ff4d87c747d"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1",
+    "toml": "5.0.1",
+    "zod": "4.6.6",
+    "effect": "4.0.0-beta.103"
   }
 }
