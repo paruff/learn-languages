@@ -7,7 +7,7 @@ vocabulary:
     translation: What is your name?
     partOfSpeech: phrase
     example: Come ti chiami?
-    exampleTranslation: Excuse me, what is your name?
+    exampleTranslation: What is your name?
   - id: it-IT-A1-INTRO-002-002
     concept: how-old-are-you
     term: quanti anni hai?
@@ -28,7 +28,7 @@ vocabulary:
     translation: I am a student
     partOfSpeech: phrase
     example: Sono uno studente di medicina.
-    exampleTranslation: I am a student at the university.
+    exampleTranslation: I am a medical student.
   - id: it-IT-A1-INTRO-002-005
     concept: i-work-as
     term: lavoro come
@@ -42,5 +42,5 @@ vocabulary:
     translation: Do you speak English?
     partOfSpeech: phrase
     example: Parli inglese?
-    exampleTranslation: Excuse me, do you speak English?
+    exampleTranslation: Do you speak English?
 grammar: []

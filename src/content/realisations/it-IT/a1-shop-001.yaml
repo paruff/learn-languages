@@ -8,7 +8,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Il negozio apre alle nove.
-    exampleTranslation: The shop closes at seven in the evening.
+    exampleTranslation: The shop opens at nine.
   - id: it-IT-A1-SHOP-001-002
     concept: money
     term: denaro
@@ -16,7 +16,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Ho poco denaro oggi.
-    exampleTranslation: I do not have money with me.
+    exampleTranslation: I have little money today.
   - id: it-IT-A1-SHOP-001-003
     concept: price
     term: prezzo
@@ -24,7 +24,7 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Qual è il prezzo?
-    exampleTranslation: What is the price of this coat?
+    exampleTranslation: What is the price?
   - id: it-IT-A1-SHOP-001-004
     concept: euro
     term: euro
@@ -32,14 +32,14 @@ vocabulary:
     partOfSpeech: noun
     gender: masculine
     example: Costa venti euro.
-    exampleTranslation: It costs ten euros.
+    exampleTranslation: It costs twenty euros.
   - id: it-IT-A1-SHOP-001-005
     concept: to-pay
     term: pagare
     translation: to pay
     partOfSpeech: verb
     example: Devo pagare alla cassa.
-    exampleTranslation: Can I pay by card?
+    exampleTranslation: I have to pay at the till.
   - id: it-IT-A1-SHOP-001-006
     concept: till
     term: cassa
@@ -47,5 +47,5 @@ vocabulary:
     partOfSpeech: noun
     gender: feminine
     example: Vado alla cassa.
-    exampleTranslation: The queue at the till is long.
+    exampleTranslation: I am going to the till.
 grammar: []

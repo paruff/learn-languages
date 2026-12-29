@@ -7,7 +7,7 @@ vocabulary:
     translation: My name is
     partOfSpeech: phrase
     example: Mi chiamo Luca.
-    exampleTranslation: My name is Thomas.
+    exampleTranslation: My name is Luca.
   - id: it-IT-A1-INTRO-001-002
     concept: nice-to-meet-you
     term: piacere di conoscerti
@@ -21,26 +21,27 @@ vocabulary:
     translation: I am from
     partOfSpeech: phrase
     example: Vengo da Roma.
-    exampleTranslation: I am from England.
+    exampleTranslation: I am from Rome.
   - id: it-IT-A1-INTRO-001-004
     concept: i-live-in
     term: abito a
     translation: I live in
     partOfSpeech: phrase
     example: Abito a Firenze.
-    exampleTranslation: I live in Berlin.
+    exampleTranslation: I live in Florence.
+  # REVIEW #317 (B): "ho anni" leaves no gap for the number, so as an answer it is not a phrase. Consider: ho … anni.
   - id: it-IT-A1-INTRO-001-005
     concept: i-am-years-old
     term: ho anni
     translation: I am ... years old
     partOfSpeech: phrase
     example: Ho ventidue anni.
-    exampleTranslation: I am 25 years old.
+    exampleTranslation: I am twenty-two years old.
   - id: it-IT-A1-INTRO-001-006
     concept: i-speak
     term: parlo
     translation: I speak
     partOfSpeech: verb
     example: Parlo inglese e italiano.
-    exampleTranslation: I speak English and a little German.
+    exampleTranslation: I speak English and Italian.
 grammar: []

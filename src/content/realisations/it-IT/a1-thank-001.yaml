@@ -7,42 +7,45 @@ vocabulary:
     translation: Thank you
     partOfSpeech: phrase
     example: Grazie mille per l’aiuto.
-    exampleTranslation: Thank you for your help.
+    exampleTranslation: Thank you very much for your help.
   - id: it-IT-A1-THANK-001-002
     concept: thank-you-very-much
     term: grazie mille
     translation: Thank you very much
     partOfSpeech: phrase
     example: Grazie mille, sei gentile.
-    exampleTranslation: Thank you very much for the gift!
+    exampleTranslation: Thank you very much, you are kind.
   - id: it-IT-A1-THANK-001-003
     concept: you-re-welcome
     term: prego
     translation: You're welcome
     partOfSpeech: phrase
     example: Prego, è stato un piacere.
-    exampleTranslation: "- Thank you! - You're welcome!"
+    exampleTranslation: "You're welcome, it was a pleasure."
+  # REVIEW #317 (C): "di niente" is informal, but the concept is the polite "you're welcome". Consider: si figuri / non c'è di che.
   - id: it-IT-A1-THANK-001-004
     concept: you-re-welcome-polite
     term: di niente
     translation: You're welcome (polite)
     partOfSpeech: phrase
     example: Di niente, sono felice di aiutarti.
-    exampleTranslation: "- Thank you very much! - You're welcome!"
+    exampleTranslation: "You're welcome, I'm happy to help you."
   - id: it-IT-A1-THANK-001-005
     concept: thanks
     term: grazie
     translation: Thanks (informal)
     partOfSpeech: phrase
     example: Grazie per il tuo tempo.
-    exampleTranslation: Thanks for everything.
+    exampleTranslation: Thanks for your time.
+  # REVIEW #317 (B): "ringraziamenti" is the noun "thanks, acknowledgements", not a phrase for thanking someone; the example uses "vi ringrazio". Consider: La ringrazio.
   - id: it-IT-A1-THANK-001-006
     concept: thanks-formal
     term: ringraziamenti
     translation: Thanks (formal)
     partOfSpeech: phrase
     example: Vi ringrazio molto per l’aiuto.
-    exampleTranslation: Thank you for your time.
+    exampleTranslation: Thank you very much for your help.
+  # REVIEW #317 (B): Italian "grazie" does not change with the speaker's gender, so the "(female speaker)" gloss misleads. Consider: drop the item or reword the gloss.
   - concept: thank-you-female-speaker
     term: Grazie
     translation: Thank you (female speaker)
