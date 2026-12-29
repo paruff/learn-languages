@@ -5,6 +5,7 @@ import { languageName } from '../../../lib/languageNames';
 import { getCollection } from 'astro:content';
 import { getString } from '../../../lib/strings';
 import { withBase } from '../../../lib/urls';
+import { orderLessons } from '../../../lib/path';
 
 export async function getStaticPaths() {
   const pairs = await getAvailablePairs();
@@ -45,9 +46,14 @@ for (const r of await getCollection('realisations')) {
 }
 const canDoByNode: Record<string, string> = {};
 const pairNodeIds = new Set(items.map((i) => i.nodeId));
-for (const n of await getCollection('cefr-nodes')) {
-  if (pairNodeIds.has(n.data.nodeId)) canDoByNode[n.data.nodeId] = n.data.canDo;
-}
+const pairNodes = (await getCollection('cefr-nodes'))
+  .map((n) => n.data)
+  .filter((n) => pairNodeIds.has(n.nodeId));
+for (const n of pairNodes) canDoByNode[n.nodeId] = n.canDo;
+// The same A1 path ContinueCard recommends from, so both name one next lesson (J1).
+const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
+  ({ nodeId, prerequisiteNodes }) => ({ nodeId, prerequisiteNodes })
+);
 ---
 
 <BaseLayout
@@ -89,7 +95,7 @@ for (const n of await getCollection('cefr-nodes')) {
     {getString(sourceLang, 'reviewNoStudied')}{' '}
     <a
       id="review-first-lesson"
-      href={withBase(`/${sourceLang}/${targetLang}/lessons/${items[0]?.nodeId ?? ''}/`)}
+      href={withBase(`/${sourceLang}/${targetLang}/lessons/${a1Path[0]?.nodeId ?? ''}/`)}
       >{getString(sourceLang, 'lessonsStartHere')}</a
     >
   </p>
@@ -165,6 +171,9 @@ for (const n of await getCollection('cefr-nodes')) {
       {getString(sourceLang, 'reviewNextHeading')}
     </p>
     <div class="review-next__actions">
+      <a id="review-next-lesson" class="btn btn--primary" hidden
+        >{getString(sourceLang, 'reviewContinueButton')}</a
+      >
       <button id="review-practice-more" type="button" class="btn btn--primary">
         {getString(sourceLang, 'reviewPracticeMore')}
       </button>
@@ -217,10 +226,14 @@ for (const n of await getCollection('cefr-nodes')) {
   <script
     type="application/json"
     id="review-data"
-    set:html={JSON.stringify({ sourceLang, targetLang, items, grammarByNode, canDoByNode }).replace(
-      /</g,
-      '\\u003c'
-    )}
+    set:html={JSON.stringify({
+      sourceLang,
+      targetLang,
+      items,
+      grammarByNode,
+      canDoByNode,
+      a1Path,
+    }).replace(/</g, '\\u003c')}
   />
 </BaseLayout>
 
@@ -417,6 +430,7 @@ for (const n of await getCollection('cefr-nodes')) {
   } from '../../../lib/reviewSession';
   import { localDay } from '../../../lib/localDay';
   import { withBase } from '../../../lib/urls';
+  import { recommendNext } from '../../../lib/path';
   import { computeOverallMastery } from '../../../lib/progress';
   import {
     saveIntention,
@@ -448,7 +462,7 @@ for (const n of await getCollection('cefr-nodes')) {
   }
 
   const dataEl = document.getElementById('review-data');
-  const { sourceLang, targetLang, items, grammarByNode, canDoByNode } = JSON.parse(
+  const { sourceLang, targetLang, items, grammarByNode, canDoByNode, a1Path } = JSON.parse(
     dataEl?.textContent ?? '{}'
   ) as {
     sourceLang: string;
@@ -456,6 +470,7 @@ for (const n of await getCollection('cefr-nodes')) {
     items: PairItem[];
     grammarByNode: Record<string, { point: string; explanation: string }>;
     canDoByNode: Record<string, string>;
+    a1Path: { nodeId: string; prerequisiteNodes?: string[] }[];
   };
 
   let direction: ReviewDirection = loadDirectionPreference(sourceLang, targetLang);
@@ -489,6 +504,7 @@ for (const n of await getCollection('cefr-nodes')) {
   const summaryEl = document.getElementById('review-summary')!;
   const nextEl = document.getElementById('review-next')!;
   const practiceMoreBtn = document.getElementById('review-practice-more')!;
+  const nextLessonLink = document.getElementById('review-next-lesson') as HTMLAnchorElement;
   const progressEl = document.getElementById('review-progress')!;
   const imageEl = document.getElementById('review-image') as HTMLImageElement;
   const frontEl = document.getElementById('review-front')!;
@@ -668,11 +684,23 @@ for (const n of await getCollection('cefr-nodes')) {
     masteryBefore = snapshotMasteryPercent();
   }
 
+  // J1: the next unstudied lesson is the main action; with none left, Practise more is.
+  function showNextActions(): void {
+    const i = recommendNext(a1Path, loadStudied(sourceLang, targetLang));
+    nextLessonLink.hidden = i === -1;
+    if (i !== -1) {
+      nextLessonLink.href = withBase(`/${sourceLang}/${targetLang}/lessons/${a1Path[i].nodeId}/`);
+    }
+    practiceMoreBtn.classList.toggle('btn--primary', i === -1);
+    practiceMoreBtn.classList.toggle('btn--secondary', i !== -1);
+    nextEl.hidden = false;
+  }
+
   function showCard(): void {
     const item = queue[0];
     if (!item) {
       cardEl.hidden = true;
-      nextEl.hidden = false;
+      showNextActions();
       summaryEl.hidden = false;
       const masteryAfter = snapshotMasteryPercent();
       const masteryDelta = masteryAfter - masteryBefore;
@@ -781,7 +809,7 @@ for (const n of await getCollection('cefr-nodes')) {
     if (queue.length === 0) {
       cardEl.hidden = true;
       summaryEl.hidden = true;
-      nextEl.hidden = false;
+      showNextActions();
       hideReflection();
       const nothingStudied =
         loadStudied(sourceLang, targetLang).size === 0 &&

@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+### Changed
+
+- After a review session, the main button opens the next unstudied lesson, the same one as Continue on Home; Practise more is the second button, and stays the main one when no lesson is left. Before any lesson, "start here" on the review page now opens the first lesson in teaching order (J1, #354).
+
 ### Fixed
 
 - Italian B1 and B2 words now show Italian example sentences: 328 items had the English sentence, and the B2 ones had Portuguese or French as its translation. `validate:content` fails when a non-English example is identical to the en-GB one (C3, L10, L24, #330). The sentences are an AI draft that no speaker has reviewed yet.
