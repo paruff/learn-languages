@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+### Added
+
+- A word shown again in the same review session says why: a new word is back to check you remember it, and a known word is back because you chose Again (L23c, #355).
+
 ### Changed
 
 - After a review session, the main button opens the next unstudied lesson, the same one as Continue on Home; Practise more is the second button, and stays the main one when no lesson is left. Before any lesson, "start here" on the review page now opens the first lesson in teaching order (J1, #354).

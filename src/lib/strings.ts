@@ -40,6 +40,8 @@ export type StringKey =
   | 'reviewModeType'
   | 'reviewModePicture'
   | 'reviewProgress'
+  | 'reviewRepeatNew'
+  | 'reviewRepeatMissed'
   | 'reviewHintRevealLabel'
   | 'reviewHintRevealText'
   | 'reviewHintTypeLabel'
@@ -139,6 +141,8 @@ const EN_GB: Dictionary = {
   reviewModeType: 'Type the answer',
   reviewModePicture: 'Picture prompt',
   reviewProgress: '{current} of {total}',
+  reviewRepeatNew: 'New word: back to check you remember it.',
+  reviewRepeatMissed: 'Back once more: you chose Again.',
   reviewHintRevealLabel: 'Reveal',
   reviewHintRevealText: 'shows the answer with a tap — faster, good for early practice.',
   reviewHintTypeLabel: 'Type answer',
@@ -244,6 +248,8 @@ const ES_ES: Dictionary = {
   reviewModeType: 'Modo: Escribir respuesta',
   reviewModePicture: 'Modo: Indicación con imagen',
   reviewProgress: '{current} de {total}',
+  reviewRepeatNew: 'Palabra nueva: vuelve para comprobar que la recuerdas.',
+  reviewRepeatMissed: 'Vuelve una vez más: elegiste «Otra vez».',
   reviewHintRevealLabel: 'Revelar',
   reviewHintRevealText:
     'muestra la respuesta con un toque — más rápido, ideal para practicar al principio.',
@@ -352,6 +358,8 @@ const PT_PT: Dictionary = {
   reviewModeType: 'Modo: Escrever resposta',
   reviewModePicture: 'Modo: Prompt com imagem',
   reviewProgress: '{current} de {total}',
+  reviewRepeatNew: 'Palavra nova: volta para confirmar que se lembra dela.',
+  reviewRepeatMissed: 'Volta mais uma vez: escolheu «Outra vez».',
   reviewHintRevealLabel: 'Revelar',
   reviewHintRevealText: 'mostra a resposta com um toque — mais rápido, bom para a prática inicial.',
   reviewHintTypeLabel: 'Escrever resposta',
@@ -458,6 +466,8 @@ const DE_DE: Dictionary = {
   reviewModeType: 'Modus: Antwort eintippen',
   reviewModePicture: 'Modus: Bildaufforderung',
   reviewProgress: '{current} von {total}',
+  reviewRepeatNew: 'Neues Wort: Es kommt zurück, damit du prüfst, ob du es noch weißt.',
+  reviewRepeatMissed: 'Noch einmal: Du hast „Nochmal“ gewählt.',
   reviewHintRevealLabel: 'Aufdecken',
   reviewHintRevealText: 'zeigt die Antwort mit einem Tipp — schneller, gut zum frühen Üben.',
   reviewHintTypeLabel: 'Antwort eintippen',
@@ -565,6 +575,8 @@ const FR_FR: Dictionary = {
   reviewModeType: 'Mode : Taper la réponse',
   reviewModePicture: 'Mode : Image indicatrice',
   reviewProgress: '{current} sur {total}',
+  reviewRepeatNew: 'Mot nouveau : il revient pour vérifier que vous le retenez.',
+  reviewRepeatMissed: 'Encore une fois : vous avez choisi « Encore ».',
   reviewHintRevealLabel: 'Révéler',
   reviewHintRevealText:
     "affiche la réponse d'un simple geste — plus rapide, idéal pour les débuts.",

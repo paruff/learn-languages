@@ -101,6 +101,7 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
   </p>
   <div id="review-card" class="review-card card" hidden>
     <p id="review-progress" class="review-card__progress"></p>
+    <p id="review-repeat" class="review-card__repeat" hidden></p>
     <p id="save-failed" class="review-save-failed" role="alert" hidden>
       {getString(sourceLang, 'saveFailed')}
       <a href={withBase(`/${sourceLang}/${targetLang}/progress/#backup`)}
@@ -257,7 +258,8 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
     align-items: center;
     gap: calc(var(--spacing-unit) * 2);
   }
-  .review-card__progress {
+  .review-card__progress,
+  .review-card__repeat {
     color: var(--color-text-muted);
     font-size: 0.875rem;
     margin: 0;
@@ -506,6 +508,7 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
   const practiceMoreBtn = document.getElementById('review-practice-more')!;
   const nextLessonLink = document.getElementById('review-next-lesson') as HTMLAnchorElement;
   const progressEl = document.getElementById('review-progress')!;
+  const repeatEl = document.getElementById('review-repeat')!;
   const imageEl = document.getElementById('review-image') as HTMLImageElement;
   const frontEl = document.getElementById('review-front')!;
   const backEl = document.getElementById('review-back')!;
@@ -730,6 +733,13 @@ const a1Path = orderLessons(pairNodes.filter((n) => n.cefrLevel === 'A1')).map(
       current: reviewed + 1,
       total: reviewed + queue.length,
     });
+    // L23c: a card back in the same session says why. New words are the ones
+    // held to the recall criterion; any other repeat followed an "Again".
+    repeatEl.hidden = !requeuedIds.has(item.target.id);
+    repeatEl.textContent = getString(
+      sourceLang,
+      criterionLeft.has(item.target.id) ? 'reviewRepeatNew' : 'reviewRepeatMissed'
+    );
     const image = imageOf(item);
     if (image?.imageUrl) {
       imageEl.src = withBase(`/vocab-images/${image.imageUrl}`);
