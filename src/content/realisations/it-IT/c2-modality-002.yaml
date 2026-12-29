@@ -9,6 +9,7 @@ vocabulary:
     gender: feminine
     example: 'Presento una descrizione scorrevole e strutturata di qualsiasi argomento.'
     exampleTranslation: 'I present a smooth-flowing and structured description of any subject.'
+  # REVIEW #317 (C): "Adatto lo stile appropriato al contesto" is odd. Consider: Scelgo uno stile appropriato al contesto.
   - id: it-IT-C2-MODALITY-002-002
     concept: appropriate-style
     term: 'stile appropriato'

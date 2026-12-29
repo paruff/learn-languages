@@ -9,6 +9,7 @@ vocabulary:
     gender: masculine
     example: 'Faccio un riassunto conciso di informazioni molto estese.'
     exampleTranslation: 'I make a concise summary of extensive information.'
+  # REVIEW #317 (C): "fonti estese" is odd for "extended sources". Consider: fonti ampie.
   - id: it-IT-C2-SUMMARY-001-002
     concept: extended-sources
     term: 'fonti estese'

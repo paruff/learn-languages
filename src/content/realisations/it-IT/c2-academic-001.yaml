@@ -8,7 +8,7 @@ vocabulary:
     partOfSpeech: phrase
     gender: feminine
     example: 'Padroneggio la scrittura accademica avanzata in italiano.'
-    exampleTranslation: 'I master advanced academic writing in English.'
+    exampleTranslation: 'I master advanced academic writing in Italian.'
   - id: it-IT-C2-ACADEMIC-001-002
     concept: coherent-and-convincing-text
     term: 'testo coerente e convincente'
@@ -25,6 +25,7 @@ vocabulary:
     gender: feminine
     example: 'I miei testi hanno sempre una struttura chiara e logica.'
     exampleTranslation: 'My texts always have a clear and logical structure.'
+  # REVIEW #317 (B): "gamma di linguaggio" is unidiomatic. Consider: ampia gamma espressiva.
   - id: it-IT-C2-ACADEMIC-001-004
     concept: wide-range-of-language
     term: 'ampia gamma di linguaggio'
