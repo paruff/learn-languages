@@ -7,48 +7,48 @@ vocabulary:
     translation: 'to recognise the line of argument'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: "I can recognise the author's line of argument."
-    exampleTranslation: 'Consigo reconhecer a linha de argumentação do autor.'
+    example: 'So riconoscere la linea argomentativa dell’autore.'
+    exampleTranslation: "I can recognise the author's line of argument."
   - id: it-IT-B2-TEXT-003-002
     concept: 'to-analyse-the-text-structure'
     term: 'analizzare la struttura del testo'
     translation: 'to analyse the text structure'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'I will analyse the text structure to understand better.'
-    exampleTranslation: 'Vou analisar a estrutura do texto para compreender melhor.'
+    example: 'Vorrei analizzare la struttura del testo per capire meglio.'
+    exampleTranslation: 'I would like to analyse the text structure to understand better.'
   - id: it-IT-B2-TEXT-003-003
     concept: 'to-identify-premises-and-conclusions'
     term: 'identificare premesse e conclusioni'
     translation: 'to identify premises and conclusions'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'It is important to identify premises and conclusions in the argument.'
-    exampleTranslation: 'É importante identificar premissas e conclusões no argumento.'
+    example: 'È importante identificare premesse e conclusioni nell’argomento.'
+    exampleTranslation: 'It is important to identify premises and conclusions in the argument.'
   - id: it-IT-B2-TEXT-003-004
     concept: 'to-evaluate-the-strength-of-the-argument'
     term: 'valutare la forza dell’argomento'
     translation: 'to evaluate the strength of the argument'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'I need to evaluate the strength of the presented argument.'
-    exampleTranslation: 'Preciso de avaliar a força do argumento apresentado.'
+    example: 'Devo valutare la forza dell’argomento presentato.'
+    exampleTranslation: 'I need to evaluate the strength of the presented argument.'
   - id: it-IT-B2-TEXT-003-005
     concept: 'to-recognise-assumptions'
     term: 'riconoscere le presupposizioni'
     translation: 'to recognise assumptions'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: "I will recognise the author's assumptions."
-    exampleTranslation: 'Vou reconhecer os pressupostos do autor.'
+    example: 'Cerco di riconoscere le presupposizioni dell’autore.'
+    exampleTranslation: "I try to recognise the author's assumptions."
   - id: it-IT-B2-TEXT-003-006
     concept: 'to-draw-conclusions'
     term: 'trarre conclusioni'
     translation: 'to draw conclusions'
     partOfSpeech: 'phrase'
     gender: 'n/a'
-    example: 'I can draw conclusions from the text.'
-    exampleTranslation: 'Posso extrair ilações a partir do texto.'
+    example: 'Posso trarre conclusioni dal testo.'
+    exampleTranslation: 'I can draw conclusions from the text.'
 grammar:
   - id: it-IT-B2-TEXT-003-G01
     point: 'Complex conditional sentences in analysis'

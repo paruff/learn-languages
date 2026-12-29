@@ -6,41 +6,41 @@ vocabulary:
     term: riassumere
     translation: to summarise
     partOfSpeech: verb
-    example: Please summarise the main findings.
-    exampleTranslation: Please summarise the main findings.
+    example: Può riassumere i risultati principali, per favore?
+    exampleTranslation: Can you summarise the main findings, please?
   - id: it-IT-B1-SUMMARY-001-002
     concept: a-factual-source
     term: una fonte di fatti
     translation: a factual source
     partOfSpeech: phrase
-    example: Check every factual source before writing.
-    exampleTranslation: Check every factual source before writing.
+    example: Cerca una fonte di fatti prima di scrivere.
+    exampleTranslation: Look for a factual source before writing.
   - id: it-IT-B1-SUMMARY-001-003
     concept: to-collate-information
     term: raccogliere informazioni
     translation: to collate information
     partOfSpeech: phrase
-    example: Collate information from several documents.
-    exampleTranslation: Collate information from several documents.
+    example: Devi raccogliere informazioni da vari documenti.
+    exampleTranslation: You need to collate information from several documents.
   - id: it-IT-B1-SUMMARY-001-004
     concept: to-paraphrase
     term: paraffrasare
     translation: to paraphrase
     partOfSpeech: verb
-    example: Paraphrase the passage in your own words.
-    exampleTranslation: Paraphrase the passage in your own words.
+    example: Prova a parafrasare il brano con parole tue.
+    exampleTranslation: Try to paraphrase the passage in your own words.
   - id: it-IT-B1-SUMMARY-001-005
     concept: in-my-view
     term: a mio parere
     translation: in my view
     partOfSpeech: phrase
-    example: In my view, the report is convincing.
+    example: A mio parere, il rapporto è convincente.
     exampleTranslation: In my view, the report is convincing.
   - id: it-IT-B1-SUMMARY-001-006
     concept: to-draw-a-conclusion
     term: trarre una conclusione
     translation: to draw a conclusion
     partOfSpeech: phrase
-    example: The essay draws a clear conclusion.
-    exampleTranslation: The essay draws a clear conclusion.
+    example: Il saggio riesce a trarre una conclusione chiara.
+    exampleTranslation: The essay manages to draw a clear conclusion.
 grammar: []

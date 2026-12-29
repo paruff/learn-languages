@@ -7,7 +7,7 @@ vocabulary:
     translation: to a certain extent
     partOfSpeech: phrase
     gender: n/a
-    example: To a certain extent, I am right.
+    example: In certa misura, ho ragione.
     exampleTranslation: To a certain extent, I am right.
   - id: it-IT-B1-DISCOURSE-004-002
     concept: depending-on
@@ -15,7 +15,7 @@ vocabulary:
     translation: depending on
     partOfSpeech: phrase
     gender: n/a
-    example: Depending on the weather, we will go to the park.
+    example: A seconda di che tempo farà, andremo al parco.
     exampleTranslation: Depending on the weather, we will go to the park.
   - id: it-IT-B1-DISCOURSE-004-003
     concept: up-to-a-point
@@ -23,7 +23,7 @@ vocabulary:
     translation: up to a point
     partOfSpeech: phrase
     gender: n/a
-    example: Up to a point, I agree with the analysis.
+    example: Fino a un certo punto sono d'accordo con l'analisi.
     exampleTranslation: Up to a point, I agree with the analysis.
   - id: it-IT-B1-DISCOURSE-004-004
     concept: in-practice
@@ -31,7 +31,7 @@ vocabulary:
     translation: in practice
     partOfSpeech: phrase
     gender: n/a
-    example: In practice, things are different.
+    example: Nella pratica le cose sono diverse.
     exampleTranslation: In practice, things are different.
   - id: it-IT-B1-DISCOURSE-004-005
     concept: in-my-experience
@@ -39,7 +39,7 @@ vocabulary:
     translation: in my experience
     partOfSpeech: phrase
     gender: n/a
-    example: In my experience, this works well.
+    example: In mia esperienza, questo funziona bene.
     exampleTranslation: In my experience, this works well.
   - id: it-IT-B1-DISCOURSE-004-006
     concept: in-general-terms
@@ -47,7 +47,7 @@ vocabulary:
     translation: in general terms
     partOfSpeech: phrase
     gender: n/a
-    example: In general terms, the project was a success.
+    example: In termini generali, il progetto è stato un successo.
     exampleTranslation: In general terms, the project was a success.
 grammar:
   - id: B1-GRAMMAR-013

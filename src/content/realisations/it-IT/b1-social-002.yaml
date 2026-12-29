@@ -7,7 +7,7 @@ vocabulary:
     translation: familiar topics
     partOfSpeech: phrase
     gender: n/a
-    example: I like to talk about familiar topics like work and hobbies.
+    example: Mi piace parlare di argomenti familiari come il lavoro e gli hobby.
     exampleTranslation: I like to talk about familiar topics like work and hobbies.
   - id: it-IT-B1-SOCIAL-002-002
     concept: to-deepen-the-conversation
@@ -15,7 +15,7 @@ vocabulary:
     translation: to deepen the conversation
     partOfSpeech: phrase
     gender: n/a
-    example: We can deepen the conversation about this topic.
+    example: Possiamo approfondire la conversazione su questo tema.
     exampleTranslation: We can deepen the conversation about this topic.
   - id: it-IT-B1-SOCIAL-002-003
     concept: to-give-my-opinion
@@ -23,7 +23,7 @@ vocabulary:
     translation: to give my opinion
     partOfSpeech: phrase
     gender: n/a
-    example: Can I give my opinion on this topic?
+    example: Posso dare la mia opinione su questo tema?
     exampleTranslation: Can I give my opinion on this topic?
   - id: it-IT-B1-SOCIAL-002-004
     concept: to-listen-actively
@@ -31,7 +31,7 @@ vocabulary:
     translation: to listen actively
     partOfSpeech: phrase
     gender: n/a
-    example: It is important to listen actively when someone is speaking.
+    example: È importante ascoltare in modo attivo quando qualcuno parla.
     exampleTranslation: It is important to listen actively when someone is speaking.
   - id: it-IT-B1-SOCIAL-002-005
     concept: to-rephrase-what-was-heard
@@ -39,15 +39,15 @@ vocabulary:
     translation: to rephrase what was heard
     partOfSpeech: phrase
     gender: n/a
-    example: Can I rephrase what I heard to confirm I understood?
-    exampleTranslation: Can I rephrase what I heard to confirm I understood?
+    example: Vorrei parafrasare ciò che è stato ascoltato per essere sicuro di aver capito.
+    exampleTranslation: I would like to rephrase what was heard to make sure I understood.
   - id: it-IT-B1-SOCIAL-002-006
     concept: to-confirm-understanding
     term: confermare la comprensione
     translation: to confirm understanding
     partOfSpeech: phrase
     gender: n/a
-    example: I want to confirm understanding before continuing.
+    example: Voglio confermare la comprensione prima di continuare.
     exampleTranslation: I want to confirm understanding before continuing.
 grammar:
   - id: B1-GRAMMAR-003

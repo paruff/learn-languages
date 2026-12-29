@@ -11,6 +11,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ### Fixed
 
+- Italian B1 and B2 words now show Italian example sentences: 328 items had the English sentence, and the B2 ones had Portuguese or French as its translation. `validate:content` fails when a non-English example is identical to the en-GB one (C3, L10, L24, #330). The sentences are an AI draft that no speaker has reviewed yet.
 - Progress names one next lesson, the same one as Home and Lessons. The separate "Next up" card, which could point somewhere else, is gone (J1, #353).
 - The Can-Do checklist and level bars on Progress are styled again: each statement's marks sit on their own line, smaller and muted (J3, #339).
 - Three cards no longer pair words with different meanings (C9, C13, #342, #307). "Com licença" and "Con permiso" are prompted by "Excuse me (to pass by)", not "Excuse me (formal)". "Sei... / Não sei..." and "Sé... / No sé...", which held a phrase and its opposite, are each split into "I know how to..." and "I don't know how to...". Spanish "sabor hispánico" is prompted by "Hispanic flavour". Progress on the two retired cards stays in backups but is no longer used.
