@@ -13,9 +13,10 @@ Don't recruit people who already know Portuguese — the point is testing whethe
 
 ## Before you start
 
-- **Screen:** an adult, not already a Portuguese speaker, with 5–15 minutes free on a phone or laptop they own, who is willing to be observed once and emailed on day 2 and day 7. Recruit through your own contacts; the observer is the owner or someone they name.
-- **Consent line (read aloud, once):** "I'm watching how the site works, not testing you. I'll note what you do and say, and I'll email you in two days and a week. Nothing is recorded; you can stop any time."
+- **Screen:** an adult, not already a Portuguese speaker, with 5–15 minutes free on a phone or laptop they own, who is willing to be observed once and emailed on day 3 and day 7. Recruit through your own contacts, a beginners' class intake or groups whose rules allow it, and ask about eight so that about five take part (#358); the observer is the owner or someone they name.
+- **Consent line (read aloud, once):** "I'm watching how the site works, not testing you. I'll note what you do and say, and I'll email you in a few days and again in about a week. The second time I may ask you to try a few words from memory, to check the site, not you. Nothing is recorded; you can stop any time."
 - **Anonymity:** label learners L1, L2, L3… in everything written down and posted on #21. No names, emails, ages or employers in the issue.
+- **pt-PT A1** has a named human reviewer and date (plans row D.9).
 - **Device checklist** (`docs/tester-readiness.md`) is run and logged first (plans row T1.2). It includes the S8 iOS Safari storage check and the regional-voice check.
 
 ## What to give them
@@ -33,11 +34,15 @@ Observer script: "Please use this to start learning some Portuguese. Say out lou
 
 ## What to record
 
-| Learner | Persona match | Completed unaided? | Abandoned at | Notable friction (severity 1–3) | Returned day 2 unprompted? | Returned day 7 (±1 day)? | Report received? |
-| ------- | ------------- | ------------------ | ------------ | ------------------------------- | -------------------------- | ------------------------ | ---------------- |
-|         |               |                    |              |                                 |                            |                          |                  |
+| Learner | Persona match | Completed unaided? | Abandoned at | Notable friction (severity 1–3) | Returned day 2 unprompted? | Returned day 7 (±1 day)? | Report received? | Day-7 recall (right/asked) |
+| ------- | ------------- | ------------------ | ------------ | ------------------------------- | -------------------------- | ------------------------ | ---------------- | -------------------------- |
+|         |               |                    |              |                                 |                            |                          |                  |                            |
 
-On day 2 and day 7, email the learner a neutral "did you use it?" note only if they haven't already. Ask them to open Progress → "Share how it went" and email you the text; paste it, anonymised, into the table row. "Returned" means a graded card on that day, as shown in their report. Friction severity: 1 = stopped them, 2 = slowed them, 3 = they only mentioned it.
+**Don't prompt the day-2 return (SIG2).** Send nothing before day 3, and say "in a few days", not a date.
+
+On day 3 and day 7, email the learner a neutral "did you use it?" note only if they haven't already. Ask them to open Progress → "Share how it went" and email you the text; paste it, anonymised, into the table row. "Returned" means a graded card on that day, as shown in their report. Friction severity: 1 = stopped them, 2 = slowed them, 3 = they only mentioned it.
+
+**Day-7 recall (SIG6).** After the day-7 report arrives, send the English for up to ten words you saw the learner study in session 1. Ask them to write the Portuguese from memory, without opening the site. Record how many are right out of how many asked. It does not change the decision rule.
 
 ## Decision rule (n = 3–5)
 
